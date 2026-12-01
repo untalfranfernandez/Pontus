@@ -30,11 +30,19 @@ data class Nft(
 enum class TokenStandard { Erc721, Erc1155, Other }
 
 /** Fiat worth as the vendor reports it. No arithmetic happens on it. */
-data class FiatValue(val amount: String, val currency: String)
+data class FiatValue(
+    val amount: String,
+    val currency: String,
+)
 
 /** An opaque vendor cursor. Only the adapter that produced it knows what it means. */
 @JvmInline
-value class PageCursor(val value: String)
+value class PageCursor(
+    val value: String,
+)
 
 /** One page of [items], plus the cursor for the next page when there is one. */
-data class Page<T>(val items: List<T>, val next: PageCursor?)
+data class Page<T>(
+    val items: List<T>,
+    val next: PageCursor?,
+)

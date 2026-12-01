@@ -4,6 +4,7 @@ import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget
 plugins {
     id("org.jetbrains.kotlin.multiplatform")
     id("com.android.kotlin.multiplatform.library")
+    id("com.android.lint")
 }
 
 val libs = extensions.getByType<VersionCatalogsExtension>().named("libs")
@@ -14,11 +15,32 @@ kotlin {
     android {
         namespace = "io.github.untalfranfernandez.pontus" + project.path.replace(':', '.').replace('-', '_')
         compileSdk {
-            version = release(libs.findVersion("android-compileSdk").get().requiredVersion.toInt()) {
-                minorApiLevel = libs.findVersion("android-compileSdkMinor").get().requiredVersion.toInt()
-            }
+            version =
+                release(
+                    libs
+                        .findVersion("android-compileSdk")
+                        .get()
+                        .requiredVersion
+                        .toInt(),
+                ) {
+                    minorApiLevel =
+                        libs
+                            .findVersion("android-compileSdkMinor")
+                            .get()
+                            .requiredVersion
+                            .toInt()
+                }
         }
-        minSdk = libs.findVersion("android-minSdk").get().requiredVersion.toInt()
+        lint {
+            warningsAsErrors = true
+            disable += setOf("AndroidGradlePluginVersion", "NewerVersionAvailable", "GradleDependency")
+        }
+        minSdk =
+            libs
+                .findVersion("android-minSdk")
+                .get()
+                .requiredVersion
+                .toInt()
         compilerOptions {
             jvmTarget = JvmTarget.JVM_11
         }

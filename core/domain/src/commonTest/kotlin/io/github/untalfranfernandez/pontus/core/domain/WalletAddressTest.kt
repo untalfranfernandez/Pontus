@@ -6,12 +6,12 @@ import kotlin.test.assertFailsWith
 import kotlin.test.assertIs
 
 class WalletAddressTest {
-
-    private val sampleWallets = listOf(
-        "0x14c8959F87ae2daef4161dBB667e4000244d9cCC",
-        "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
-        "0x869f114c48cc2d7aa5c35d0566dcf90690cc3488",
-    )
+    private val sampleWallets =
+        listOf(
+            "0x14c8959F87ae2daef4161dBB667e4000244d9cCC",
+            "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+            "0x869f114c48cc2d7aa5c35d0566dcf90690cc3488",
+        )
 
     @Test
     fun sampleWalletsParseToLowercaseAddresses() {
@@ -42,14 +42,15 @@ class WalletAddressTest {
 
     @Test
     fun invalidInputsReportTheFirstFailingReason() {
-        val cases = listOf(
-            "" to InvalidAddressReason.Empty,
-            "   " to InvalidAddressReason.Empty,
-            "vitalik.eth" to InvalidAddressReason.MissingPrefix,
-            "0x123" to InvalidAddressReason.WrongLength,
-            "0x" + "a".repeat(41) to InvalidAddressReason.WrongLength,
-            "0x" + "g".repeat(40) to InvalidAddressReason.NonHex,
-        )
+        val cases =
+            listOf(
+                "" to InvalidAddressReason.Empty,
+                "   " to InvalidAddressReason.Empty,
+                "vitalik.eth" to InvalidAddressReason.MissingPrefix,
+                "0x123" to InvalidAddressReason.WrongLength,
+                "0x" + "a".repeat(41) to InvalidAddressReason.WrongLength,
+                "0x" + "g".repeat(40) to InvalidAddressReason.NonHex,
+            )
 
         for ((input, reason) in cases) {
             val result = WalletAddress.parse(input)

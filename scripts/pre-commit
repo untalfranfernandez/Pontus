@@ -1,0 +1,19 @@
+#!/bin/sh
+# Format staged Kotlin files with Spotless and re-stage them.
+root=$(git rev-parse --show-toplevel) && cd "$root" || exit 1
+# Hooks dir is shared by sibling worktrees; skip on branches that predate Spotless.
+[ -f build-logic/convention/src/main/kotlin/pontus.lint.gradle.kts ] || exit 0
+files=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR -- '*.kt' '*.kts')
+[ -z "$files" ] && exit 0
+# Re-staging a whole file would also stage its unstaged hunks, so refuse instead.
+partial=$(printf '%s\n' "$files" | while IFS= read -r f; do git diff --quiet -- "$f" || echo "  $f"; done)
+if [ -n "$partial" ]; then
+  printf 'pre-commit: these files have staged and unstaged changes; stage or stash all of each, then retry:\n%s\n' "$partial" >&2
+  exit 1
+fi
+# spotlessIdeHook formats one file per invocation, in every project that owns it.
+# shortcut: spotlessIdeHook is not a task input, so an UP-TO-DATE Spotless task can skip a file; make lint still catches it.
+printf '%s\n' "$files" | while IFS= read -r f; do
+  ./gradlew --quiet spotlessApply -PspotlessIdeHook="$root/$f" </dev/null || exit 1
+  git add -- "$f"
+done

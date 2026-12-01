@@ -1,0 +1,35 @@
+build:
+  maxIssues: 0 # any finding fails the build (1.23 equivalent of warningsAsErrors)
+
+# Defaults plus Compose rules (io.nlopez.compose.rules) are layered via buildUponDefaultConfig.
+style:
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview']
+  MagicNumber:
+    excludes: ['**/*Test/**', '**/*Test.kt']
+naming:
+  # expect/actual files are named Platform.<target>.kt by convention, never after their one class.
+  MatchingDeclarationName:
+    active: true
+    excludes: ['**/*.android.kt', '**/*.ios.kt', '**/*.jvm.kt']
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+Compose:
+  ComposableAnnotationNaming:
+    active: true
+  ModifierMissing:
+    active: true
+  ModifierNotUsedAtRoot:
+    active: true
+  ModifierReused:
+    active: true
+  ModifierWithoutDefault:
+    active: true
+  ModifierClickableOrder:
+    active: true
+  ContentEmitterReturningValues:
+    active: true
+  ComposableNaming:
+    active: true
+  PreviewPublic:
+    active: true

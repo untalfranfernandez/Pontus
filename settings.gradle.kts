@@ -1,6 +1,7 @@
 rootProject.name = "Pontus"
 
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             mavenContent {
@@ -29,3 +30,10 @@ dependencyResolutionManagement {
 
 include(":androidApp")
 include(":shared")
+include(":core:domain")
+include(":core:data")
+include(":core:network")
+include(":core:designsystem")
+include(":vendor:opensea")
+include(":feature:search")
+include(":feature:wallet")

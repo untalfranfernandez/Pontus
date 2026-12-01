@@ -3,6 +3,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 plugins {
     alias(libs.plugins.androidApplication)
     alias(libs.plugins.composeCompiler)
+    id("pontus.opensea.api.key.check")
 }
 
 kotlin {
@@ -20,11 +21,15 @@ dependencies {
 }
 
 android {
-    namespace = "com.example.pontus"
-    compileSdk = libs.versions.android.compileSdk.get().toInt()
+    namespace = "io.github.untalfranfernandez.pontus"
+    compileSdk {
+        version = release(libs.versions.android.compileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
-        applicationId = "com.example.pontus"
+        applicationId = "io.github.untalfranfernandez.pontus"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1

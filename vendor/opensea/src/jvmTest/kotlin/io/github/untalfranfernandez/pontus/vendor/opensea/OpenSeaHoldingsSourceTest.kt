@@ -44,18 +44,17 @@ private fun engineOf(
     body: String,
     status: HttpStatusCode = HttpStatusCode.OK,
     extraHeaders: Map<String, String> = emptyMap(),
-): MockEngine =
-    MockEngine {
-        val headers =
-            Headers.build {
-                appendAll(jsonHeaders)
-                extraHeaders.forEach { (name, value) ->
-                    remove(name) // envelope fixtures repeat content-type; keep one of each
-                    append(name, value)
-                }
+): MockEngine {
+    val headers =
+        Headers.build {
+            appendAll(jsonHeaders)
+            extraHeaders.forEach { (name, value) ->
+                remove(name) // envelope fixtures repeat content-type; keep one of each
+                append(name, value)
             }
-        respond(body, status, headers)
-    }
+        }
+    return MockEngine { respond(body, status, headers) }
+}
 
 /** Serves an `{status, headers, body}` envelope fixture. */
 private fun envelopeEngine(path: String): MockEngine {
@@ -128,7 +127,7 @@ class OpenSeaHoldingsSourceTest {
             assertTrue(tokens.items.isEmpty())
             assertNull(tokens.next)
 
-            val nfts = sourceOn(engineOf(fixture("empty/nfts-base.json"))).nfts(small, Chains.Base, null)
+            val nfts = sourceOn(engineOf(fixture("empty/nfts-base.json"))).nfts(empty, Chains.Base, null)
             assertTrue(nfts.items.isEmpty())
             assertNull(nfts.next)
         }
@@ -199,6 +198,7 @@ class OpenSeaHoldingsSourceTest {
             val source = sourceOn(engine)
             Chains.all.forEach { source.nfts(small, it, null) }
 
+            assertEquals(expectedChainSlugs.size, engine.requestHistory.size)
             engine.requestHistory.zip(expectedChainSlugs).forEach { (request, slug) ->
                 assertEquals(
                     "/api/v2/chain/$slug/account/${small.value}/nfts",

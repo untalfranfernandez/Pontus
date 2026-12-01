@@ -24,6 +24,7 @@ import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.advanceTimeBy
 import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.yield
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
@@ -119,6 +120,9 @@ class HoldingsRepositoryTest {
         val first = startCollecting(repo, mutableListOf())
         advanceUntilIdle()
 
+        first.cancel()
+        advanceUntilIdle()
+
         advanceTimeBy(30_000)
         val states = mutableListOf<HoldingsState>()
         val second = startCollecting(repo, states)
@@ -128,14 +132,14 @@ class HoldingsRepositoryTest {
         assertEquals(Chains.all.size, source.nftCalls.size)
         assertEquals(SectionState.Loaded(listOf(token("A")), null), states.last().tokens)
 
-        first.cancel()
         second.cancel()
     }
 
     @Test
     fun readAfterTtlShowsStaleItemsThenTheFreshValue() = runTest {
         var page = Page(listOf(token("A")), null)
-        val source = FakeSource(tokensPage = { page })
+        // a real source suspends here; without the hop StateFlow conflates the refreshing state away
+        val source = FakeSource(tokensPage = { yield(); page })
         val repo = repository(source)
         val first = startCollecting(repo, mutableListOf())
         advanceUntilIdle()
@@ -243,6 +247,8 @@ class HoldingsRepositoryTest {
         page = Page(listOf(token("B")), null)
         repo.refresh(address)
         advanceUntilIdle()
+        first.cancel()
+        advanceUntilIdle()
 
         val states = mutableListOf<HoldingsState>()
         val second = startCollecting(repo, states)
@@ -251,7 +257,6 @@ class HoldingsRepositoryTest {
         assertEquals(2, source.tokensCalls.size)
         assertEquals(SectionState.Loaded(listOf(token("B")), null), states.last().tokens)
 
-        first.cancel()
         second.cancel()
     }
 
@@ -358,6 +363,7 @@ class HoldingsRepositoryTest {
         val pageOneGate = CompletableDeferred<Unit>()
         val cursorGate = CompletableDeferred<Unit>()
         var pageOnes = 0
+        var cursorCancelled = false
         val source = FakeSource(
             tokensPage = { cursor ->
                 when {
@@ -367,7 +373,12 @@ class HoldingsRepositoryTest {
                         Page(listOf(token("C")), PageCursor("c2"))
                     }
                     else -> {
-                        cursorGate.await()
+                        try {
+                            cursorGate.await()
+                        } catch (e: CancellationException) {
+                            cursorCancelled = true
+                            throw e
+                        }
                         Page(listOf(token("B")), null)
                     }
                 }
@@ -386,10 +397,71 @@ class HoldingsRepositoryTest {
 
         pageOneGate.complete(Unit)
         advanceUntilIdle()
+        assertTrue(cursorCancelled, "page 1 completion left the cursor call running")
         cursorGate.complete(Unit)
         advanceUntilIdle()
 
         assertEquals(SectionState.Loaded(listOf(token("C")), PageCursor("c2")), states.last().tokens)
+
+        job.cancel()
+    }
+
+    @Test
+    fun anNftPageThatArrivesAfterPageOneWasReplacedIsDropped() = runTest {
+        val pageOneGate = CompletableDeferred<Unit>()
+        val cursorGate = CompletableDeferred<Unit>()
+        var pageOnes = 0
+        var cursorCancelled = false
+        val source = FakeSource(
+            nftsPage = { chain, cursor ->
+                if (chain != Chains.Ethereum) {
+                    Page(emptyList(), null)
+                } else {
+                    when {
+                        cursor == null && pageOnes++ == 0 -> {
+                            Page(listOf(nft(chain, "1")), PageCursor("c1"))
+                        }
+                        cursor == null -> {
+                            pageOneGate.await()
+                            Page(listOf(nft(chain, "3")), PageCursor("c3"))
+                        }
+                        else -> {
+                            try {
+                                cursorGate.await()
+                            } catch (e: CancellationException) {
+                                cursorCancelled = true
+                                throw e
+                            }
+                            Page(listOf(nft(chain, "2")), null)
+                        }
+                    }
+                }
+            },
+        )
+        val repo = repository(source)
+        val states = mutableListOf<HoldingsState>()
+        val job = startCollecting(repo, states)
+        advanceUntilIdle()
+        assertEquals(
+            SectionState.Loaded(listOf(nft(Chains.Ethereum, "1")), PageCursor("c1")),
+            states.last().nfts[Chains.Ethereum],
+        )
+
+        repo.refresh(address)
+        advanceUntilIdle()
+        repo.loadMore(address, Chains.Ethereum)
+        advanceUntilIdle()
+
+        pageOneGate.complete(Unit)
+        advanceUntilIdle()
+        assertTrue(cursorCancelled, "page 1 completion left the cursor call running")
+        cursorGate.complete(Unit)
+        advanceUntilIdle()
+
+        assertEquals(
+            SectionState.Loaded(listOf(nft(Chains.Ethereum, "3")), PageCursor("c3")),
+            states.last().nfts[Chains.Ethereum],
+        )
 
         job.cancel()
     }
@@ -450,7 +522,7 @@ class HoldingsRepositoryTest {
         second.cancel()
         advanceUntilIdle()
 
-        advanceTimeBy(301_000)
+        advanceTimeBy(240_000)
         val third = startCollecting(repo, mutableListOf())
         advanceUntilIdle()
         assertEquals(Chains.all.size * 2, source.nftCalls.size)
@@ -461,8 +533,9 @@ class HoldingsRepositoryTest {
     @Test
     fun aFailedRefreshKeepsTheStaleItems() = runTest {
         var failing = false
+        // a real source suspends here; without the hop StateFlow conflates the refreshing state away
         val source = FakeSource(
-            tokensPage = { if (failing) throw HoldingsError.Server() else Page(listOf(token("A")), null) },
+            tokensPage = { yield(); if (failing) throw HoldingsError.Server() else Page(listOf(token("A")), null) },
         )
         val repo = repository(source)
         val states = mutableListOf<HoldingsState>()

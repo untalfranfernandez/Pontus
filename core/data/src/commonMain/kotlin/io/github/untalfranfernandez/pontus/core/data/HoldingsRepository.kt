@@ -5,17 +5,13 @@ import io.github.untalfranfernandez.pontus.core.domain.Chains
 import io.github.untalfranfernandez.pontus.core.domain.HoldingsError
 import io.github.untalfranfernandez.pontus.core.domain.HoldingsSource
 import io.github.untalfranfernandez.pontus.core.domain.Nft
-import io.github.untalfranfernandez.pontus.core.domain.Page
-import io.github.untalfranfernandez.pontus.core.domain.PageCursor
 import io.github.untalfranfernandez.pontus.core.domain.Token
 import io.github.untalfranfernandez.pontus.core.domain.WalletAddress
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -30,7 +26,10 @@ import kotlin.time.Duration.Companion.seconds
 private val TOKENS_TTL = 60.seconds
 private val NFTS_TTL = 300.seconds
 
-/** Loads holdings for one address, caches them and shares one session between its collectors. */
+/**
+ * Loads holdings for one address and caches them. A collector shares one session with the others, and a session runs
+ * at most one load per section, so identical requests from it are single-flight by construction.
+ */
 class HoldingsRepository(
     private val source: HoldingsSource,
     private val cache: HoldingsCache,
@@ -127,7 +126,6 @@ class HoldingsRepository(
 
         private val job = SupervisorJob()
         private val scope = CoroutineScope(job + confined)
-        private val inFlight = mutableMapOf<Pair<HoldingsKey, PageCursor?>, Deferred<Page<*>>>()
         private val sectionJobs = mutableMapOf<HoldingsKey, Job>()
         private val loadMoreJobs = mutableMapOf<HoldingsKey, Job>()
 
@@ -140,7 +138,7 @@ class HoldingsRepository(
 
         fun loadTokens(force: Boolean) {
             val key = HoldingsKey(address, chains.toSet(), AssetKind.Tokens)
-            startSection(key, force) {
+            startSection(key) {
                 val cached = cache.get<Token>(key)
                 if (cached != null && !force && clock.now() - cached.fetchedAt < TOKENS_TTL) {
                     _state.update { it.copy(tokens = SectionState.Loaded(cached.items, cached.next)) }
@@ -157,7 +155,7 @@ class HoldingsRepository(
                 }
                 try {
                     // revalidation replaces the whole entry: a kept tail would sit behind a cursor that no longer matches it
-                    val page = fetch(key, null) { source.tokens(address, key.chains, null) }
+                    val page = source.tokens(address, key.chains, null)
                     loadMoreJobs.remove(key)?.cancel()
                     cache.put(key, CachedPages(page.items, page.next, clock.now()))
                     _state.update { it.copy(tokens = SectionState.Loaded(page.items, page.next)) }
@@ -181,7 +179,7 @@ class HoldingsRepository(
 
         fun loadNfts(chain: Chain, force: Boolean) {
             val key = HoldingsKey(address, setOf(chain), AssetKind.Nfts)
-            startSection(key, force) {
+            startSection(key) {
                 val cached = cache.get<Nft>(key)
                 if (cached != null && !force && clock.now() - cached.fetchedAt < NFTS_TTL) {
                     setNfts(chain, SectionState.Loaded(cached.items, cached.next))
@@ -196,7 +194,7 @@ class HoldingsRepository(
                     },
                 )
                 try {
-                    val page = fetch(key, null) { source.nfts(address, chain, null) }
+                    val page = source.nfts(address, chain, null)
                     loadMoreJobs.remove(key)?.cancel()
                     cache.put(key, CachedPages(page.items, page.next, clock.now()))
                     setNfts(chain, SectionState.Loaded(page.items, page.next))
@@ -228,7 +226,7 @@ class HoldingsRepository(
             loadMoreJobs.remove(key)?.cancel()
             loadMoreJobs[key] = scope.launch {
                 try {
-                    val page = fetch(key, cursor) { source.tokens(address, key.chains, cursor) }
+                    val page = source.tokens(address, key.chains, cursor)
                     val current = _state.value.tokens
                     // a page 1 load since this one started replaced the cursor: the page belongs to no list anymore
                     if (current is SectionState.Loaded && current.next == cursor) {
@@ -266,7 +264,7 @@ class HoldingsRepository(
             loadMoreJobs.remove(key)?.cancel()
             loadMoreJobs[key] = scope.launch {
                 try {
-                    val page = fetch(key, cursor) { source.nfts(address, chain, cursor) }
+                    val page = source.nfts(address, chain, cursor)
                     val current = _state.value.nfts[chain]
                     // a page 1 load since this one started replaced the cursor: the page belongs to no list anymore
                     if (current is SectionState.Loaded && current.next == cursor) {
@@ -299,35 +297,11 @@ class HoldingsRepository(
             _state.update { it.copy(nfts = it.nfts + (chain to value)) }
         }
 
-        /**
-         * Launch a page-1 load, cancelling whatever was still running for that section.
-         * [force] also cancels its in-flight source calls.
-         */
-        private fun startSection(key: HoldingsKey, force: Boolean, block: suspend () -> Unit) {
+        /** Launch a page-1 load, cancelling whatever was still running for that section. */
+        private fun startSection(key: HoldingsKey, block: suspend () -> Unit) {
             sectionJobs.remove(key)?.cancel()
             loadMoreJobs.remove(key)?.cancel()
-            if (force) {
-                // a forced refetch must not share a call with the load it replaces
-                inFlight.keys.filter { it.first == key }.forEach { inFlight.remove(it)?.cancel() }
-            }
             sectionJobs[key] = scope.launch { block() }
-        }
-
-        /** Concurrent identical requests share one source call. */
-        private suspend fun <T> fetch(
-            key: HoldingsKey,
-            cursor: PageCursor?,
-            call: suspend () -> Page<T>,
-        ): Page<T> {
-            val flight = key to cursor
-            inFlight[flight]?.let { @Suppress("UNCHECKED_CAST") return it.await() as Page<T> }
-            val deferred = scope.async { call() }
-            inFlight[flight] = deferred
-            try {
-                return deferred.await()
-            } finally {
-                inFlight.remove(flight)
-            }
         }
     }
 }

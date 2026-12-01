@@ -7,6 +7,7 @@ import io.github.untalfranfernandez.pontus.core.domain.HoldingsSource
 import io.github.untalfranfernandez.pontus.core.domain.Nft
 import io.github.untalfranfernandez.pontus.core.domain.Token
 import io.github.untalfranfernandez.pontus.core.domain.WalletAddress
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
@@ -116,6 +117,8 @@ class HoldingsRepository(
         }
     }
 
+    private fun Throwable.asHoldingsError(): HoldingsError = this as? HoldingsError ?: HoldingsError.Unexpected(this)
+
     private inner class Session(
         private val address: WalletAddress,
     ) {
@@ -161,6 +164,7 @@ class HoldingsRepository(
                             },
                     )
                 }
+                @Suppress("TooGenericExceptionCaught") // trust boundary: an adapter may throw anything
                 try {
                     // revalidation replaces the whole entry: a kept tail would sit behind a cursor
                     // that no longer matches it
@@ -168,7 +172,9 @@ class HoldingsRepository(
                     loadMoreJobs.remove(key)?.cancel()
                     cache.put(key, CachedPages(page.items, page.next, clock.now()))
                     _state.update { it.copy(tokens = SectionState.Loaded(page.items, page.next)) }
-                } catch (cause: HoldingsError) {
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (cause: Throwable) {
                     // a failed refresh keeps what the section shows now, it does not roll back to the cached page 1
                     _state.update { current ->
                         val tokens = current.tokens
@@ -177,7 +183,7 @@ class HoldingsRepository(
                                 if (tokens is SectionState.Loaded) {
                                     tokens.copy(refreshing = false)
                                 } else {
-                                    SectionState.Failed(cause)
+                                    SectionState.Failed(cause.asHoldingsError())
                                 },
                         )
                     }
@@ -204,12 +210,15 @@ class HoldingsRepository(
                         SectionState.Loaded(cached.items, cached.next, refreshing = true)
                     },
                 )
+                @Suppress("TooGenericExceptionCaught") // trust boundary: an adapter may throw anything
                 try {
                     val page = source.nfts(address, chain, null)
                     loadMoreJobs.remove(key)?.cancel()
                     cache.put(key, CachedPages(page.items, page.next, clock.now()))
                     setNfts(chain, SectionState.Loaded(page.items, page.next))
-                } catch (cause: HoldingsError) {
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (cause: Throwable) {
                     // a failed refresh keeps what the section shows now, it does not roll back to the cached page 1
                     _state.update { current ->
                         val nfts = current.nfts[chain]
@@ -220,7 +229,7 @@ class HoldingsRepository(
                                         if (nfts is SectionState.Loaded) {
                                             nfts.copy(refreshing = false)
                                         } else {
-                                            SectionState.Failed(cause)
+                                            SectionState.Failed(cause.asHoldingsError())
                                         }
                                 ),
                         )
@@ -238,6 +247,7 @@ class HoldingsRepository(
             loadMoreJobs.remove(key)?.cancel()
             loadMoreJobs[key] =
                 scope.launch {
+                    @Suppress("TooGenericExceptionCaught") // trust boundary: an adapter may throw anything
                     try {
                         val page = source.tokens(address, key.chains, cursor)
                         val current = _state.value.tokens
@@ -251,12 +261,14 @@ class HoldingsRepository(
                                 it.copy(tokens = current.copy(items = items, next = page.next, loadingMore = false))
                             }
                         }
-                    } catch (cause: HoldingsError) {
+                    } catch (e: CancellationException) {
+                        throw e
+                    } catch (cause: Throwable) {
                         _state.update { current ->
                             val tokens = current.tokens
                             if (tokens is SectionState.Loaded) {
                                 current.copy(
-                                    tokens = tokens.copy(loadingMore = false, loadMoreError = cause),
+                                    tokens = tokens.copy(loadingMore = false, loadMoreError = cause.asHoldingsError()),
                                 )
                             } else {
                                 current
@@ -275,6 +287,7 @@ class HoldingsRepository(
             loadMoreJobs.remove(key)?.cancel()
             loadMoreJobs[key] =
                 scope.launch {
+                    @Suppress("TooGenericExceptionCaught") // trust boundary: an adapter may throw anything
                     try {
                         val page = source.nfts(address, chain, cursor)
                         val current = _state.value.nfts[chain]
@@ -285,7 +298,9 @@ class HoldingsRepository(
                             cache.put(key, CachedPages(items, page.next, cache.get<Nft>(key)?.fetchedAt ?: clock.now()))
                             setNfts(chain, current.copy(items = items, next = page.next, loadingMore = false))
                         }
-                    } catch (cause: HoldingsError) {
+                    } catch (e: CancellationException) {
+                        throw e
+                    } catch (cause: Throwable) {
                         _state.update { current ->
                             val nfts = current.nfts[chain]
                             if (nfts is SectionState.Loaded) {
@@ -295,7 +310,7 @@ class HoldingsRepository(
                                             chain to
                                                 nfts.copy(
                                                     loadingMore = false,
-                                                    loadMoreError = cause,
+                                                    loadMoreError = cause.asHoldingsError(),
                                                 )
                                         ),
                                 )

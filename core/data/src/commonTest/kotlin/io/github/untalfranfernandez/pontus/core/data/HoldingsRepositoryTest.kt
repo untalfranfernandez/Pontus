@@ -91,6 +91,7 @@ private class FakeSource(
 }
 
 @OptIn(ExperimentalCoroutinesApi::class)
+@Suppress("LargeClass") // one scenario list per interaction; the shared fake is not worth scattering
 class HoldingsRepositoryTest {
     private fun TestScope.repository(source: HoldingsSource): HoldingsRepository =
         HoldingsRepository(
@@ -318,6 +319,33 @@ class HoldingsRepositoryTest {
             assertEquals(2, source.nftCalls.count { it.first == Chains.Base })
             assertEquals(Chains.all.size + 1, source.nftCalls.size)
             assertIs<SectionState.Failed>(states.last().nfts[Chains.Base])
+
+            job.cancel()
+        }
+
+    @Test
+    fun aChainThatThrowsSomethingOtherThanAHoldingsErrorFailsThatSectionAsUnexpected() =
+        runTest {
+            val source =
+                FakeSource(
+                    nftsPage = { chain, _ ->
+                        if (chain == Chains.Base) error("adapter bug")
+                        Page(listOf(nft(chain, "1")), null)
+                    },
+                )
+            val repo = repository(source)
+            val states = mutableListOf<HoldingsState>()
+            val job = startCollecting(repo, states)
+            advanceUntilIdle()
+
+            val nfts = states.last().nfts
+            val failed = assertIs<SectionState.Failed>(nfts[Chains.Base])
+            assertIs<HoldingsError.Unexpected>(failed.error)
+            assertEquals(
+                Chains.all.filter { it != Chains.Base }.toSet(),
+                nfts.filterValues { it is SectionState.Loaded }.keys,
+            )
+            assertIs<SectionState.Loaded<Token>>(states.last().tokens)
 
             job.cancel()
         }

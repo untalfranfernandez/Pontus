@@ -20,7 +20,6 @@ data class CachedPages<T>(val items: List<T>, val next: PageCursor?, val fetched
 interface HoldingsCache {
     fun <T> get(key: HoldingsKey): CachedPages<T>?
     fun <T> put(key: HoldingsKey, value: CachedPages<T>)
-    fun remove(key: HoldingsKey)
 }
 
 class InMemoryHoldingsCache : HoldingsCache {
@@ -32,10 +31,6 @@ class InMemoryHoldingsCache : HoldingsCache {
 
     override fun <T> put(key: HoldingsKey, value: CachedPages<T>) {
         entries[key] = value
-    }
-
-    override fun remove(key: HoldingsKey) {
-        entries.remove(key)
     }
 }
 

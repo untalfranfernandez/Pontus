@@ -13,6 +13,7 @@ import io.github.untalfranfernandez.pontus.core.domain.TokenAmount
 import io.github.untalfranfernandez.pontus.core.domain.TokenStandard
 import io.github.untalfranfernandez.pontus.core.domain.WalletAddress
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.awaitCancellation
@@ -76,12 +77,9 @@ private class FakeSource(
 @OptIn(ExperimentalCoroutinesApi::class)
 class HoldingsRepositoryTest {
 
-    private fun TestScope.repository(
-        source: HoldingsSource,
-        cache: HoldingsCache = InMemoryHoldingsCache(),
-    ): HoldingsRepository = HoldingsRepository(
+    private fun TestScope.repository(source: HoldingsSource): HoldingsRepository = HoldingsRepository(
         source = source,
-        cache = cache,
+        cache = InMemoryHoldingsCache(),
         clock = object : Clock {
             override fun now(): Instant = Instant.fromEpochMilliseconds(testScheduler.currentTime)
         },
@@ -141,6 +139,8 @@ class HoldingsRepositoryTest {
         val repo = repository(source)
         val first = startCollecting(repo, mutableListOf())
         advanceUntilIdle()
+        first.cancel()
+        advanceUntilIdle()
 
         advanceTimeBy(61_000)
         page = Page(listOf(token("B")), null)
@@ -155,7 +155,59 @@ class HoldingsRepositoryTest {
         )
         assertEquals(SectionState.Loaded(listOf(token("B")), null), states.last().tokens)
 
+        second.cancel()
+    }
+
+    @Test
+    fun aSecondCollectorJoinsThePagesAlreadyLoaded() = runTest {
+        val source = FakeSource(
+            tokensPage = { cursor ->
+                if (cursor == null) Page(listOf(token("A")), PageCursor("c1")) else Page(listOf(token("B")), null)
+            },
+        )
+        val repo = repository(source)
+        val first = startCollecting(repo, mutableListOf())
+        advanceUntilIdle()
+        repo.loadMoreTokens(address)
+        advanceUntilIdle()
+
+        val states = mutableListOf<HoldingsState>()
+        val second = startCollecting(repo, states)
+        advanceUntilIdle()
+
+        assertEquals(2, source.tokensCalls.size)
+        assertEquals(SectionState.Loaded(listOf(token("A"), token("B")), null), states.last().tokens)
+
         first.cancel()
+        second.cancel()
+    }
+
+    @Test
+    fun aNewCollectorAfterTheLastOneLeftSeesTheAppendedPages() = runTest {
+        val source = FakeSource(
+            tokensPage = { cursor ->
+                if (cursor == null) {
+                    Page(listOf(token("A")), PageCursor("c1"))
+                } else {
+                    Page(listOf(token("B")), PageCursor("c2"))
+                }
+            },
+        )
+        val repo = repository(source)
+        val first = startCollecting(repo, mutableListOf())
+        advanceUntilIdle()
+        repo.loadMoreTokens(address)
+        advanceUntilIdle()
+        first.cancel()
+        advanceUntilIdle()
+
+        val states = mutableListOf<HoldingsState>()
+        val second = startCollecting(repo, states)
+        advanceUntilIdle()
+
+        assertEquals(2, source.tokensCalls.size)
+        assertEquals(SectionState.Loaded(listOf(token("A"), token("B")), PageCursor("c2")), states.last().tokens)
+
         second.cancel()
     }
 
@@ -302,6 +354,71 @@ class HoldingsRepositoryTest {
     }
 
     @Test
+    fun aPageThatArrivesAfterPageOneWasReplacedIsDropped() = runTest {
+        val pageOneGate = CompletableDeferred<Unit>()
+        val cursorGate = CompletableDeferred<Unit>()
+        var pageOnes = 0
+        val source = FakeSource(
+            tokensPage = { cursor ->
+                when {
+                    cursor == null && pageOnes++ == 0 -> Page(listOf(token("A")), PageCursor("c1"))
+                    cursor == null -> {
+                        pageOneGate.await()
+                        Page(listOf(token("C")), PageCursor("c2"))
+                    }
+                    else -> {
+                        cursorGate.await()
+                        Page(listOf(token("B")), null)
+                    }
+                }
+            },
+        )
+        val repo = repository(source)
+        val states = mutableListOf<HoldingsState>()
+        val job = startCollecting(repo, states)
+        advanceUntilIdle()
+        assertEquals(SectionState.Loaded(listOf(token("A")), PageCursor("c1")), states.last().tokens)
+
+        repo.refresh(address)
+        advanceUntilIdle()
+        repo.loadMoreTokens(address)
+        advanceUntilIdle()
+
+        pageOneGate.complete(Unit)
+        advanceUntilIdle()
+        cursorGate.complete(Unit)
+        advanceUntilIdle()
+
+        assertEquals(SectionState.Loaded(listOf(token("C")), PageCursor("c2")), states.last().tokens)
+
+        job.cancel()
+    }
+
+    @Test
+    fun aFailedLoadMoreKeepsTheItemsAndReportsTheError() = runTest {
+        val source = FakeSource(
+            tokensPage = { cursor ->
+                if (cursor == null) Page(listOf(token("A")), PageCursor("c1")) else throw HoldingsError.Network()
+            },
+        )
+        val repo = repository(source)
+        val states = mutableListOf<HoldingsState>()
+        val job = startCollecting(repo, states)
+        advanceUntilIdle()
+
+        repo.loadMoreTokens(address)
+        advanceUntilIdle()
+
+        val tokens = assertIs<SectionState.Loaded<Token>>(states.last().tokens)
+        assertEquals(listOf(token("A")), tokens.items)
+        assertEquals(PageCursor("c1"), tokens.next)
+        assertFalse(tokens.loadingMore)
+        assertIs<HoldingsError.Network>(tokens.loadMoreError)
+
+        job.cancel()
+    }
+
+    @Test
     fun loadMoreMakesNoCallWhenThereIsNoNextPage() = runTest {
         val source = FakeSource(tokensPage = { Page(listOf(token("A")), null) })
         val repo = repository(source)
@@ -312,6 +429,113 @@ class HoldingsRepositoryTest {
         advanceUntilIdle()
 
         assertEquals(1, source.tokensCalls.size)
+
+        job.cancel()
+    }
+
+    @Test
+    fun nftsAreRevalidatedOnlyAfterTheirOwnTtl() = runTest {
+        val source = FakeSource(nftsPage = { chain, _ -> Page(listOf(nft(chain, "1")), null) })
+        val repo = repository(source)
+        val first = startCollecting(repo, mutableListOf())
+        advanceUntilIdle()
+        assertEquals(Chains.all.size, source.nftCalls.size)
+        first.cancel()
+        advanceUntilIdle()
+
+        advanceTimeBy(61_000)
+        val second = startCollecting(repo, mutableListOf())
+        advanceUntilIdle()
+        assertEquals(Chains.all.size, source.nftCalls.size)
+        second.cancel()
+        advanceUntilIdle()
+
+        advanceTimeBy(301_000)
+        val third = startCollecting(repo, mutableListOf())
+        advanceUntilIdle()
+        assertEquals(Chains.all.size * 2, source.nftCalls.size)
+
+        third.cancel()
+    }
+
+    @Test
+    fun aFailedRefreshKeepsTheStaleItems() = runTest {
+        var failing = false
+        val source = FakeSource(
+            tokensPage = { if (failing) throw HoldingsError.Server() else Page(listOf(token("A")), null) },
+        )
+        val repo = repository(source)
+        val states = mutableListOf<HoldingsState>()
+        val job = startCollecting(repo, states)
+        advanceUntilIdle()
+
+        failing = true
+        repo.refresh(address)
+        advanceUntilIdle()
+
+        assertEquals(2, source.tokensCalls.size)
+        assertEquals(SectionState.Loaded(listOf(token("A")), null), states.last().tokens)
+        assertTrue(
+            states.any { it.tokens == SectionState.Loaded(listOf(token("A")), null, refreshing = true) },
+            "expected a refreshing state first, got $states",
+        )
+
+        job.cancel()
+    }
+
+    @Test
+    fun retryIsANoOpUnlessTheSectionFailed() = runTest {
+        val source = FakeSource(
+            tokensPage = { Page(listOf(token("A")), null) },
+            nftsPage = { chain, _ -> Page(listOf(nft(chain, "1")), null) },
+        )
+        val repo = repository(source)
+        val job = startCollecting(repo, mutableListOf())
+        advanceUntilIdle()
+        assertEquals(1, source.tokensCalls.size)
+        assertEquals(Chains.all.size, source.nftCalls.size)
+
+        repo.retry(address, Chains.Ethereum)
+        repo.retryTokens(address)
+        advanceUntilIdle()
+
+        assertEquals(1, source.tokensCalls.size)
+        assertEquals(Chains.all.size, source.nftCalls.size)
+
+        job.cancel()
+    }
+
+    @Test
+    fun refreshCancelsTheInFlightSourceCall() = runTest {
+        var cancelled = false
+        var first = true
+        val source = FakeSource(
+            tokensPage = {
+                if (first) {
+                    first = false
+                    try {
+                        awaitCancellation()
+                    } catch (e: CancellationException) {
+                        cancelled = true
+                        throw e
+                    }
+                } else {
+                    Page(listOf(token("C")), null)
+                }
+            },
+        )
+        val repo = repository(source)
+        val states = mutableListOf<HoldingsState>()
+        val job = startCollecting(repo, states)
+        advanceUntilIdle()
+        assertEquals(1, source.tokensCalls.size)
+
+        repo.refresh(address)
+        advanceUntilIdle()
+
+        assertTrue(cancelled, "refresh left the in-flight source call running")
+        assertEquals(2, source.tokensCalls.size)
+        assertEquals(SectionState.Loaded(listOf(token("C")), null), states.last().tokens)
 
         job.cancel()
     }

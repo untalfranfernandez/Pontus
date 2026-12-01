@@ -16,7 +16,6 @@ import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
-import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -45,11 +44,10 @@ class HoldingsRepository(
     private val actions = CoroutineScope(SupervisorJob() + confined)
     private val sessions = mutableMapOf<WalletAddress, Session>()
 
-    /** Everything loaded so far for [address]; each collector starts whatever its section is missing. */
+    /** Everything loaded so far for [address]; the session loads it once and later collectors join it. */
     fun holdings(address: WalletAddress): Flow<HoldingsState> = flow {
         val session = acquire(address)
         try {
-            session.start()
             emitAll(session.state)
         } finally {
             release(address, session)
@@ -91,8 +89,18 @@ class HoldingsRepository(
         actions.launch { sessions[address]?.loadMoreTokens() }
     }
 
-    private fun acquire(address: WalletAddress): Session =
-        sessions.getOrPut(address) { Session(address) }.also { it.collectors++ }
+    private fun acquire(address: WalletAddress): Session {
+        val existing = sessions[address]
+        if (existing != null) {
+            existing.collectors++
+            return existing
+        }
+        val session = Session(address)
+        session.collectors = 1
+        sessions[address] = session
+        session.start()
+        return session
+    }
 
     private fun release(address: WalletAddress, session: Session) {
         if (--session.collectors == 0) {
@@ -150,17 +158,20 @@ class HoldingsRepository(
                 try {
                     // revalidation replaces the whole entry: a kept tail would sit behind a cursor that no longer matches it
                     val page = fetch(key, null) { source.tokens(address, key.chains, null) }
+                    loadMoreJobs.remove(key)?.cancel()
                     cache.put(key, CachedPages(page.items, page.next, clock.now()))
                     _state.update { it.copy(tokens = SectionState.Loaded(page.items, page.next)) }
                 } catch (e: CancellationException) {
                     throw e
                 } catch (cause: Throwable) {
-                    _state.update {
-                        it.copy(
-                            tokens = if (cached == null) {
-                                SectionState.Failed(cause.asHoldingsError())
+                    // a failed refresh keeps what the section shows now, it does not roll back to the cached page 1
+                    _state.update { current ->
+                        val tokens = current.tokens
+                        current.copy(
+                            tokens = if (tokens is SectionState.Loaded) {
+                                tokens.copy(refreshing = false)
                             } else {
-                                SectionState.Loaded(cached.items, cached.next)
+                                SectionState.Failed(cause.asHoldingsError())
                             },
                         )
                     }
@@ -186,19 +197,23 @@ class HoldingsRepository(
                 )
                 try {
                     val page = fetch(key, null) { source.nfts(address, chain, null) }
+                    loadMoreJobs.remove(key)?.cancel()
                     cache.put(key, CachedPages(page.items, page.next, clock.now()))
                     setNfts(chain, SectionState.Loaded(page.items, page.next))
                 } catch (e: CancellationException) {
                     throw e
                 } catch (cause: Throwable) {
-                    setNfts(
-                        chain,
-                        if (cached == null) {
-                            SectionState.Failed(cause.asHoldingsError())
-                        } else {
-                            SectionState.Loaded(cached.items, cached.next)
-                        },
-                    )
+                    // a failed refresh keeps what the section shows now, it does not roll back to the cached page 1
+                    _state.update { current ->
+                        val nfts = current.nfts[chain]
+                        current.copy(
+                            nfts = current.nfts + (chain to if (nfts is SectionState.Loaded) {
+                                nfts.copy(refreshing = false)
+                            } else {
+                                SectionState.Failed(cause.asHoldingsError())
+                            }),
+                        )
+                    }
                 }
             }
         }
@@ -214,18 +229,14 @@ class HoldingsRepository(
             loadMoreJobs[key] = scope.launch {
                 try {
                     val page = fetch(key, cursor) { source.tokens(address, key.chains, cursor) }
-                    _state.update { current ->
-                        val tokens = current.tokens
-                        if (tokens is SectionState.Loaded) {
-                            current.copy(
-                                tokens = tokens.copy(
-                                    items = tokens.items + page.items,
-                                    next = page.next,
-                                    loadingMore = false,
-                                ),
-                            )
-                        } else {
-                            current
+                    val current = _state.value.tokens
+                    // a page 1 load since this one started replaced the cursor: the page belongs to no list anymore
+                    if (current is SectionState.Loaded && current.next == cursor) {
+                        val items = current.items + page.items
+                        // write through, keeping the page-1 fetch time so load-more does not extend the TTL
+                        cache.put(key, CachedPages(items, page.next, cache.get<Token>(key)?.fetchedAt ?: clock.now()))
+                        _state.update {
+                            it.copy(tokens = current.copy(items = items, next = page.next, loadingMore = false))
                         }
                     }
                 } catch (e: CancellationException) {
@@ -256,19 +267,13 @@ class HoldingsRepository(
             loadMoreJobs[key] = scope.launch {
                 try {
                     val page = fetch(key, cursor) { source.nfts(address, chain, cursor) }
-                    _state.update { current ->
-                        val nfts = current.nfts[chain]
-                        if (nfts is SectionState.Loaded) {
-                            current.copy(
-                                nfts = current.nfts + (chain to nfts.copy(
-                                    items = nfts.items + page.items,
-                                    next = page.next,
-                                    loadingMore = false,
-                                )),
-                            )
-                        } else {
-                            current
-                        }
+                    val current = _state.value.nfts[chain]
+                    // a page 1 load since this one started replaced the cursor: the page belongs to no list anymore
+                    if (current is SectionState.Loaded && current.next == cursor) {
+                        val items = current.items + page.items
+                        // write through, keeping the page-1 fetch time so load-more does not extend the TTL
+                        cache.put(key, CachedPages(items, page.next, cache.get<Nft>(key)?.fetchedAt ?: clock.now()))
+                        setNfts(chain, current.copy(items = items, next = page.next, loadingMore = false))
                     }
                 } catch (e: CancellationException) {
                     throw e
@@ -294,11 +299,16 @@ class HoldingsRepository(
             _state.update { it.copy(nfts = it.nfts + (chain to value)) }
         }
 
-        /** Launch a page-1 load; [force] drops the cached entry and any in-flight work for that section. */
+        /**
+         * Launch a page-1 load, cancelling whatever was still running for that section.
+         * [force] also cancels its in-flight source calls.
+         */
         private fun startSection(key: HoldingsKey, force: Boolean, block: suspend () -> Unit) {
+            sectionJobs.remove(key)?.cancel()
+            loadMoreJobs.remove(key)?.cancel()
             if (force) {
-                sectionJobs.remove(key)?.cancel()
-                loadMoreJobs.remove(key)?.cancel()
+                // a forced refetch must not share a call with the load it replaces
+                inFlight.keys.filter { it.first == key }.forEach { inFlight.remove(it)?.cancel() }
             }
             sectionJobs[key] = scope.launch { block() }
         }

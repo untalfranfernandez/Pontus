@@ -1,4 +1,4 @@
-# screenshots: T9. Everything else runs here.
+# Everything runs here. Screenshot goldens change only through screenshots-record.
 GRADLE := ./gradlew
 
 .PHONY: verify verify-ios lint test test-ios screenshots-record screenshots-verify hooks
@@ -22,8 +22,14 @@ lint:
 	swiftlint lint --strict iosApp
 	$(GRADLE) --continue detekt lint
 
-screenshots-record screenshots-verify:
-	@echo "$@: stub, nothing to run yet"
+SCREENSHOT_TASKS := :core:designsystem:testAndroidHostTest :core:designsystem:iosSimulatorArm64Test
+
+# Writes the goldens on this Mac (arm64) for Android and iOS.
+screenshots-record:
+	$(GRADLE) -Pscreenshots=record $(SCREENSHOT_TASKS)
+
+screenshots-verify:
+	$(GRADLE) $(SCREENSHOT_TASKS)
 
 hooks:
 	install -m 755 scripts/pre-commit "$$(git rev-parse --git-path hooks)/pre-commit"

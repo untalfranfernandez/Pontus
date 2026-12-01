@@ -37,34 +37,36 @@ fun PontusNavHost(backStack: NavBackStack<NavKey>) {
     NavDisplay(
         backStack = backStack,
         onBack = backStack::popUnlessRoot,
-        entryDecorators = listOf(
-            rememberSaveableStateHolderNavEntryDecorator(),
-            rememberViewModelStoreNavEntryDecorator(),
-        ),
-        entryProvider = entryProvider {
-            entry<Search> {
-                val viewModel = koinViewModel<SearchViewModel>()
-                PlaceholderScreen("Search", viewModel, "Open Wallet", null) {
-                    backStack.add(Wallet("0x0000000000000000000000000000000000000000"))
+        entryDecorators =
+            listOf(
+                rememberSaveableStateHolderNavEntryDecorator(),
+                rememberViewModelStoreNavEntryDecorator(),
+            ),
+        entryProvider =
+            entryProvider {
+                entry<Search> {
+                    val viewModel = koinViewModel<SearchViewModel>()
+                    PlaceholderScreen("Search", viewModel, "Open Wallet", null) {
+                        backStack.add(Wallet("0x0000000000000000000000000000000000000000"))
+                    }
                 }
-            }
-            entry<Wallet> { route ->
-                val viewModel = koinViewModel<WalletViewModel>()
-                PlaceholderScreen("Wallet ${route.address}", viewModel, "Open NFT", backStack::popUnlessRoot) {
-                    backStack.add(NftDetail("ethereum", "0x0", "1"))
+                entry<Wallet> { route ->
+                    val viewModel = koinViewModel<WalletViewModel>()
+                    PlaceholderScreen("Wallet ${route.address}", viewModel, "Open NFT", backStack::popUnlessRoot) {
+                        backStack.add(NftDetail("ethereum", "0x0", "1"))
+                    }
                 }
-            }
-            entry<NftDetail> { route ->
-                val viewModel = koinViewModel<NftDetailViewModel>()
-                PlaceholderScreen(
-                    "NFT ${route.chain}/${route.contract}/${route.tokenId}",
-                    viewModel,
-                    null,
-                    backStack::popUnlessRoot,
-                    null,
-                )
-            }
-        },
+                entry<NftDetail> { route ->
+                    val viewModel = koinViewModel<NftDetailViewModel>()
+                    PlaceholderScreen(
+                        "NFT ${route.chain}/${route.contract}/${route.tokenId}",
+                        viewModel,
+                        null,
+                        backStack::popUnlessRoot,
+                        null,
+                    )
+                }
+            },
     )
 }
 

@@ -11,18 +11,26 @@ import kotlinx.serialization.modules.subclass
 data object Search : NavKey
 
 @Serializable
-data class Wallet(val address: String) : NavKey
+data class Wallet(
+    val address: String,
+) : NavKey
 
 @Serializable
-data class NftDetail(val chain: String, val contract: String, val tokenId: String) : NavKey
+data class NftDetail(
+    val chain: String,
+    val contract: String,
+    val tokenId: String,
+) : NavKey
 
 // Every route must be registered here or save/restore of the back stack fails.
-val routesSavedStateConfiguration = SavedStateConfiguration {
-    serializersModule = SerializersModule {
-        polymorphic(NavKey::class) {
-            subclass(Search::class)
-            subclass(Wallet::class)
-            subclass(NftDetail::class)
-        }
+val routesSavedStateConfiguration =
+    SavedStateConfiguration {
+        serializersModule =
+            SerializersModule {
+                polymorphic(NavKey::class) {
+                    subclass(Search::class)
+                    subclass(Wallet::class)
+                    subclass(NftDetail::class)
+                }
+            }
     }
-}

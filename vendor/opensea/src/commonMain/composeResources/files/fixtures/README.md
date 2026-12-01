@@ -4,8 +4,8 @@ Real OpenSea API v2 responses for the three sample wallets, plus hand-made edge 
 They feed fixture mode (ADR-0003): the real OpenSea adapter runs on a fake HTTP engine
 that serves these files instead of the network.
 
-**Recorded:** 2026-12-01, with `scripts/record-fixtures.sh` (run from the repo root, reads
-`opensea.apiKey` from `local.properties`). Re-record with:
+**Recorded:** 2026-12-01, with `scripts/record-fixtures.sh` (it finds the repo root itself
+and reads `opensea.apiKey` from `local.properties`). Re-record with:
 
 ```sh
 scripts/record-fixtures.sh
@@ -15,9 +15,13 @@ The script rewrites the three wallet folders from scratch (so re-running it is s
 never touches `edge/`, which is hand-made. Recorded bodies are pretty-printed JSON; the API
 key and every response header are stripped.
 
-Re-recording keeps the file names but not the bytes: `/tokens` is sorted by USD value, so
+Re-recording keeps the naming scheme but not the bytes (the number of `tokens-page*.json`
+files follows the live row count): `/tokens` is sorted by USD value, so
 live price moves also reshuffle which rows land on which `tokens-page*.json`. Tests must use
 the committed files, never re-record to make a test pass.
+
+After re-recording, update the recording date and the counts in this README (token and NFT
+pages per wallet), since neither is derived from the files at test time.
 
 ## Request → file mapping
 
@@ -37,6 +41,17 @@ chains repeated as `chains=ethereum&chains=polygon&chains=base&chains=arbitrum&c
 NFT requests use `limit=50`. Pagination: tokens page N>1 is fetched with `cursor=<previous next>`;
 NFTs page N>1 with `next=<previous next>`.
 
+## Cursors that are not recorded
+
+The last recorded page of `vitalik/nfts-polygon.json`, `vitalik/nfts-base.json`,
+`vitalik/nfts-optimism.json`, `vitalik/nfts-ethereum-page2.json` and
+`edge/tokens-with-next.json` still carries a non-null `next`, and no file serves that cursor.
+That is deliberate: NFTs are recorded one page per chain (two on ethereum), not to
+exhaustion. Per issue #13 (T12), a request no fixture covers returns a 404-style failure and
+is logged; it never falls through to a live call. `edge/tokens-with-next.json` exists only to
+assert that the adapter exposes a non-null cursor — tests must not treat it as having a
+follow-up page.
+
 ## Wallets
 
 | Folder | Address | Content |
@@ -51,6 +66,11 @@ Error envelopes have the shape `{"status": <int>, "headers": {...}, "body": <jso
 fixture engine reads `status`/`headers` from the envelope and returns `body` as the response
 body. Plain-200 files are the raw body, copied from a real recorded object and edited so the
 shape stays real.
+
+The names carry the rule: files ending in `-<status>.json` (`400`, `429`, `500`) are
+`{status, headers, body}` envelopes, `*malformed*` is invalid JSON on purpose, and every
+other file is a raw 200 body. Edge files are loaded by name in adapter tests (T7); whether
+fixture mode also triggers them by request path is T12's decision.
 
 | File | Covers |
 |---|---|

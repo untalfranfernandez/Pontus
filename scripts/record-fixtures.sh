@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Records live OpenSea responses for the three sample wallets into the committed test
-# fixtures. The API key is read from local.properties and fed to curl on stdin, so it
-# never lands in argv, in a file or in a recorded response. Safe to re-run: the recorded
-# wallet folders are rewritten from scratch, `edge/` (hand-made cases) is left alone.
+# fixtures. The API key is read from local.properties and piped to curl's header stdin
+# (`-H @-`), so it never lands in argv, on disk (no here-string temp file on bash 3.2) or in
+# a recorded response. Safe to re-run: the recorded wallet folders are rewritten from
+# scratch, `edge/` (hand-made cases) is left alone.
 set -euo pipefail
 
 root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
@@ -31,8 +32,9 @@ trap 'rm -rf "$tmp"' EXIT
 fetch() {
   local url=$1 dest=$2
   shift 2
-  curl -sS --fail-with-body --retry 4 --retry-delay 5 -G -H @- "$url" "$@" \
-    -o "$tmp/body.json" -w '%{http_code}' <<<"x-api-key: $api_key" >"$tmp/status" ||
+  printf 'x-api-key: %s\n' "$api_key" |
+    curl -sS --fail --connect-timeout 10 --max-time 60 --retry 4 --retry-delay 5 -G -H @- "$url" "$@" \
+      -o "$tmp/body.json" -w '%{http_code}' >"$tmp/status" ||
     die "request failed: $url"
   [[ $(cat "$tmp/status") == 200 ]] || die "HTTP $(cat "$tmp/status") from $url"
   python3 -c 'import json, sys

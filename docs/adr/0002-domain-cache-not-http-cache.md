@@ -4,7 +4,7 @@ status: accepted
 
 # One in-memory domain cache, no HTTP cache
 
-Holdings are cached once, in memory, in `core:data`, keyed by (wallet address, chain, asset kind), with single-flight request coalescing and stale-while-revalidate. We do not install Ktor `HttpCache`, although OpenSea sends `cache-control: public, max-age=60` on `/tokens` and `max-age=300` on `/nfts`.
+Holdings are cached once, in memory, in `core:data`, keyed by (wallet address, chain set, asset kind), with single-flight request coalescing and stale-while-revalidate. An NFT key holds one chain; the token key holds the chain set the request asked for. We do not install Ktor `HttpCache`, although OpenSea sends `cache-control: public, max-age=60` on `/tokens` and `max-age=300` on `/nfts`.
 
 ## Considered Options
 

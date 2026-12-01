@@ -1,0 +1,113 @@
+{
+  "nfts": [
+    {
+      "identifier": "5061",
+      "collection": "smilee-beras",
+      "contract": "0x136798606e85fb4086001ab065e5298fa0c37904",
+      "token_standard": "erc721",
+      "name": "Smilee Beras #5061",
+      "description": "Enter in the Smilee Beras world and become a Generator of Awesome Yield!\nCollect one of them to earn exclusive privileges in Smilee, the most powerful hyper-leveraged trading platform thoon on Berachain. The hype train begins - choo choo!",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x136798606e85fb4086001ab065e5298fa0c37904/a1635d23fdd6cc32b7e8cd93c2a6d6/7ca1635d23fdd6cc32b7e8cd93c2a6d6.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x136798606e85fb4086001ab065e5298fa0c37904/a1635d23fdd6cc32b7e8cd93c2a6d6/7ca1635d23fdd6cc32b7e8cd93c2a6d6.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeihed7weq4dk4hth6bsdkc4yc5uvbpacb37o5lptagnghvqg5lgzre/5061",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x136798606e85fb4086001ab065e5298fa0c37904/5061",
+      "updated_at": "2026-12-01T22:48:16.876673",
+      "is_disabled": false,
+      "is_nsfw": true,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Crazy Eye"
+        },
+        {
+          "trait_type": "Head",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dildo Ears"
+        },
+        {
+          "trait_type": "Kinks",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dominant Kink"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cummie"
+        },
+        {
+          "trait_type": "Nails",
+          "display_type": null,
+          "max_value": null,
+          "value": "White Nails"
+        },
+        {
+          "trait_type": "Colors",
+          "display_type": null,
+          "max_value": null,
+          "value": "Fucsia"
+        },
+        {
+          "trait_type": "Ground",
+          "display_type": null,
+          "max_value": null,
+          "value": "Shadow Ground"
+        },
+        {
+          "trait_type": "Shadow",
+          "display_type": null,
+          "max_value": null,
+          "value": "Outer Shadow"
+        },
+        {
+          "trait_type": "Throat",
+          "display_type": null,
+          "max_value": null,
+          "value": "Throat"
+        },
+        {
+          "trait_type": "Tongue",
+          "display_type": null,
+          "max_value": null,
+          "value": "Tongue"
+        },
+        {
+          "trait_type": "Lineart",
+          "display_type": null,
+          "max_value": null,
+          "value": "Lineart"
+        },
+        {
+          "trait_type": "Panties",
+          "display_type": null,
+          "max_value": null,
+          "value": "Strapon"
+        },
+        {
+          "trait_type": "Backdrop",
+          "display_type": null,
+          "max_value": null,
+          "value": "Pride Flag"
+        },
+        {
+          "trait_type": "Specials",
+          "display_type": null,
+          "max_value": null,
+          "value": "No Special"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": null
+}

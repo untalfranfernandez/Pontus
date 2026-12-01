@@ -1,0 +1,6 @@
+{
+  "token_balances": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "chain": "ethereum",
+      "symbol": "ETH"

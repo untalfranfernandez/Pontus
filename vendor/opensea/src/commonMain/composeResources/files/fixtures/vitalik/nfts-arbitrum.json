@@ -1,0 +1,807 @@
+{
+  "nfts": [
+    {
+      "identifier": "72",
+      "collection": "vip-hyperl-bonuses-credential",
+      "contract": "0xdb69cc61a5854e3a6718bf20333af767296d8f8c",
+      "token_standard": "erc721",
+      "name": "Premium HyperL Benefits License #72",
+      "description": "A unique NFT document produced for wallet address 0x57A701D0E2Ba615d8c88B4f081DDd99542F0C3B5.\n\nGenerated on: 2025-11-14\nActive until: November 15, 2025",
+      "image_url": "https://i2c.seadn.io/arbitrum/0xdb69cc61a5854e3a6718bf20333af767296d8f8c/21d0cd7dcb5fe7a5a73f37cb875f23/7b21d0cd7dcb5fe7a5a73f37cb875f23.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0xdb69cc61a5854e3a6718bf20333af767296d8f8c/21d0cd7dcb5fe7a5a73f37cb875f23/7b21d0cd7dcb5fe7a5a73f37cb875f23.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ifscpn.com/0x4BFF7f77cDAe416477A1960E5567e70FA0Ed6277/72",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0xdb69cc61a5854e3a6718bf20333af767296d8f8c/72",
+      "updated_at": "2026-12-01T22:48:16.876611",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://ifscpn.com/image/0x4BFF7f77cDAe416477A1960E5567e70FA0Ed6277/72",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Access Pass"
+        },
+        {
+          "trait_type": "State",
+          "display_type": null,
+          "max_value": null,
+          "value": "Valid"
+        },
+        {
+          "trait_type": "Format",
+          "display_type": null,
+          "max_value": null,
+          "value": "Token"
+        },
+        {
+          "trait_type": "Holder",
+          "display_type": null,
+          "max_value": null,
+          "value": "0x57A7...C3B5"
+        },
+        {
+          "trait_type": "Status",
+          "display_type": null,
+          "max_value": null,
+          "value": "Premium"
+        },
+        {
+          "trait_type": "Edition",
+          "display_type": null,
+          "max_value": null,
+          "value": "Anniversary"
+        },
+        {
+          "trait_type": "Network",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mainnet"
+        },
+        {
+          "trait_type": "Campaign",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rewards Program"
+        },
+        {
+          "trait_type": "Verified",
+          "display_type": null,
+          "max_value": null,
+          "value": "Yes"
+        },
+        {
+          "trait_type": "Issue Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025-11-14"
+        },
+        {
+          "trait_type": "Holder Tier",
+          "display_type": null,
+          "max_value": null,
+          "value": "VIP"
+        },
+        {
+          "trait_type": "Available Until",
+          "display_type": null,
+          "max_value": null,
+          "value": "November 15, 2025"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "75",
+      "collection": "spiral-lullaby",
+      "contract": "0x4efa69a7c8ac367a8809c28d886b2d9e5ca87dcf",
+      "token_standard": "erc721",
+      "name": "#75",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x4efa69a7c8ac367a8809c28d886b2d9e5ca87dcf/75",
+      "updated_at": "2026-12-01T22:48:16.876620",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "42",
+      "collection": "priority-digital-dollar-handout-certification",
+      "contract": "0x48f8b313821f482c8bfefa0f708c82f735729ff9",
+      "token_standard": "erc721",
+      "name": "VIP Dollar Token Payment Credential #42",
+      "description": "A bespoke NFT document showing your USDC allocation eligibility for wallet address 0xd8da6bf26964af9d7eed9e03e53415d37aa96045.\n\nOriginated on: 2025-12-10\nEffective until: December 11, 2025",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x48f8b313821f482c8bfefa0f708c82f735729ff9/db9111bdd4dc1c9df68c572887d7d5/99db9111bdd4dc1c9df68c572887d7d5.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x48f8b313821f482c8bfefa0f708c82f735729ff9/db9111bdd4dc1c9df68c572887d7d5/99db9111bdd4dc1c9df68c572887d7d5.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ifscpn.com/0x66F4E49Bdc2372A2BA9657D8016e84A18dC6F1d3/42",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x48f8b313821f482c8bfefa0f708c82f735729ff9/42",
+      "updated_at": "2026-12-01T22:48:16.876625",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://ifscpn.com/image/0x66F4E49Bdc2372A2BA9657D8016e84A18dC6F1d3/42",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "Legitimate"
+        },
+        {
+          "trait_type": "Format",
+          "display_type": null,
+          "max_value": null,
+          "value": "On-Chain Asset"
+        },
+        {
+          "trait_type": "Series",
+          "display_type": null,
+          "max_value": null,
+          "value": "Genesis"
+        },
+        {
+          "trait_type": "Status",
+          "display_type": null,
+          "max_value": null,
+          "value": "Special"
+        },
+        {
+          "trait_type": "Grantee",
+          "display_type": null,
+          "max_value": null,
+          "value": "0xd8da...6045"
+        },
+        {
+          "trait_type": "Minted On",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025-12-10"
+        },
+        {
+          "trait_type": "Holder Tier",
+          "display_type": null,
+          "max_value": null,
+          "value": "Premium"
+        },
+        {
+          "trait_type": "Active Until",
+          "display_type": null,
+          "max_value": null,
+          "value": "December 11, 2025"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "101349",
+      "collection": "starlight-edition-1",
+      "contract": "0x598242e9b7148144243e8d8fb267ada178ce9f5a",
+      "token_standard": "erc721",
+      "name": "GoSleep: Starlight Edition #101349",
+      "description": "GoSleep: Starlight Edition, the second NFT release from GoSleep with a total supply of 5000.\nThis is the first round of the release, with more rounds coming soon.\nGoSleep is the first Web 3.0 app on Arbitrum that focuses on promoting healthy sleep, and is incubated and funded by Foresight.\nIn the GoSleep game, this NFT serves as a virtual room that enables players to earn tokens, stake their assets, and unlock additional benefits as they progress.",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x598242e9b7148144243e8d8fb267ada178ce9f5a/b45a2569a8dcccfbf0509cb12d46a8/1db45a2569a8dcccfbf0509cb12d46a8.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x598242e9b7148144243e8d8fb267ada178ce9f5a/b45a2569a8dcccfbf0509cb12d46a8/1db45a2569a8dcccfbf0509cb12d46a8.png",
+      "display_animation_url": null,
+      "metadata_url": "https://gosleep.pro/sec_nft_api/meta_info/101349/10",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x598242e9b7148144243e8d8fb267ada178ce9f5a/101349",
+      "updated_at": "2026-12-01T22:48:16.876629",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "bed",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 4"
+        },
+        {
+          "trait_type": "wall",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 1"
+        },
+        {
+          "trait_type": "wear",
+          "display_type": "BOOST_PERCENTAGE",
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "table",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 3"
+        },
+        {
+          "trait_type": "pillow",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 3"
+        },
+        {
+          "trait_type": "window",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 2"
+        },
+        {
+          "trait_type": "quality",
+          "display_type": null,
+          "max_value": null,
+          "value": "Common"
+        },
+        {
+          "trait_type": "decoration",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "bedside_table",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 4"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1111",
+      "collection": "canvas-161",
+      "contract": "0x32f279f94918f5eca6a75fb0f0a597d91319a111",
+      "token_standard": "erc1155",
+      "name": "CANVAS Arbitrum",
+      "description": "CANVAS\nMultichain Editable Media First NFT Collection\n\nInstead of the old standard artNFT collections, where rarity pre-set by collection creator, with meNFT CANVAS you can:\n1. Claim 50%+1 parts of ID and \"paint\"* it as you want, create unique ID\n& after that you can:\n2. \"Sell\"** remaining 50%-1 parts via Follow button to your Followers\n\nUsing this new Media Web4 standard Allmint, you can publish NFTs in the form of Content (GroupChat, News, Video, etc.) and monetize them through donations such as: Likes, CustomLikes**, Comments\\Reply, CustomComments** on your ID in Social Exchange Economy\n\n* Limited to 2 editable changes, subject to approval by the Creator Collection (rules: no illegal content).\n**Set your own price",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x32f279f94918f5eca6a75fb0f0a597d91319a111/3df6a940bd0cec07efdd44ac7d12de/783df6a940bd0cec07efdd44ac7d12de.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x32f279f94918f5eca6a75fb0f0a597d91319a111/3df6a940bd0cec07efdd44ac7d12de/783df6a940bd0cec07efdd44ac7d12de.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmPV2GAuifo72dAjTxNE4WhS2mggRokgtDSyuvBY7cc7Xq",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x32f279f94918f5eca6a75fb0f0a597d91319a111/1111",
+      "updated_at": "2026-12-01T22:48:16.876636",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmYFNnLmLBuJwHr77HomiHBQsTCNfAxgwfVbKc4nKwSjMt",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "property",
+          "display_type": null,
+          "max_value": null,
+          "value": "List"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 500001,
+      "quantity_string": "500001"
+    },
+    {
+      "identifier": "203",
+      "collection": "prets-bera-1",
+      "contract": "0x5554cd9e90106d3bfab1454bb138d45e828adef0",
+      "token_standard": "erc721",
+      "name": "Prets Bera #203",
+      "description": "Pretzel Build Official Collection.",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x5554cd9e90106d3bfab1454bb138d45e828adef0/aa62244e5cba4385ee53e542842784/59aa62244e5cba4385ee53e542842784.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x5554cd9e90106d3bfab1454bb138d45e828adef0/aa62244e5cba4385ee53e542842784/59aa62244e5cba4385ee53e542842784.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeidunpdz3hqdmn6sik3mbmranp246eu7rjez3xz7ofv7oz3p4xjlaa/203",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x5554cd9e90106d3bfab1454bb138d45e828adef0/203",
+      "updated_at": "2026-12-01T22:48:16.876641",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Hat",
+          "display_type": null,
+          "max_value": null,
+          "value": "Red_Backward"
+        },
+        {
+          "trait_type": "fur",
+          "display_type": null,
+          "max_value": null,
+          "value": "Brown"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Bloody"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "Pipe"
+        },
+        {
+          "trait_type": "Glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "SunGlasses"
+        },
+        {
+          "trait_type": "Clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hoodie"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dark_Blue"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "2",
+      "collection": "buddy-corner",
+      "contract": "0x84c9d454916cd4538629903cbacd9f6b6f69bd00",
+      "token_standard": "erc721",
+      "name": "Buddy Corner",
+      "description": "Buddy Corner is a lock created using contracts from Unlock Labs. Unlock is a protocol for memberships. https://unlock-protocol.com/",
+      "image_url": "https://raw2.seadn.io/arbitrum/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/cb4eeee9cf81981aec5bc69074c9bb/28cb4eeee9cf81981aec5bc69074c9bb.svg",
+      "display_image_url": "https://raw2.seadn.io/arbitrum/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/cb4eeee9cf81981aec5bc69074c9bb/28cb4eeee9cf81981aec5bc69074c9bb.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://locksmith.unlock-protocol.com/api/key/42161/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/2",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/2",
+      "updated_at": "2026-12-01T22:48:16.876647",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://locksmith.unlock-protocol.com/lock/0x84c9d454916cd4538629903cbaCd9f6B6f69Bd00/icon",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Minted",
+          "display_type": null,
+          "max_value": null,
+          "value": "1747244520"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "7351616",
+      "collection": "poap-30",
+      "contract": "0x22c1f6050e56d2876009903609a2cc3fef83b415",
+      "token_standard": "erc721",
+      "name": "EthStaker Challenge Coin - 2025",
+      "description": "Holders of an EthStaker Challenge Coin have provided important contributions to the Ethereum Staking community. This edition celebrates the 2025 contributors, highlighting their commitment to the health of the Beacon Chain and broader Ethereum staking ecosytem.",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x22c1f6050e56d2876009903609a2cc3fef83b415/0b4ae7a4a0dc84983c47e199f9749d/f20b4ae7a4a0dc84983c47e199f9749d.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x22c1f6050e56d2876009903609a2cc3fef83b415/0b4ae7a4a0dc84983c47e199f9749d/f20b4ae7a4a0dc84983c47e199f9749d.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.poap.tech/metadata/186089/7351616",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x22c1f6050e56d2876009903609a2cc3fef83b415/7351616",
+      "updated_at": "2026-12-01T22:48:16.876651",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://assets.poap.xyz/254034e4-1f02-485b-8d7a-736bc40cd7b4.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "endDate",
+          "display_type": null,
+          "max_value": null,
+          "value": "01-Jan-2026"
+        },
+        {
+          "trait_type": "eventURL",
+          "display_type": null,
+          "max_value": null,
+          "value": "https://ethstaker.cc"
+        },
+        {
+          "trait_type": "startDate",
+          "display_type": null,
+          "max_value": null,
+          "value": "01-Jan-2025"
+        },
+        {
+          "trait_type": "virtualEvent",
+          "display_type": null,
+          "max_value": null,
+          "value": "false"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10830",
+      "collection": "smol-brains",
+      "contract": "0xa7f1462e0ecdeebdee4faf6681148ca96db78777",
+      "token_standard": "erc721",
+      "name": "Smol #10830",
+      "description": "Smol Brains",
+      "image_url": "https://raw2.seadn.io/arbitrum/0xa7f1462e0ecdeebdee4faf6681148ca96db78777/5c1b415f80d427bdecd918261934bf/735c1b415f80d427bdecd918261934bf.svg",
+      "display_image_url": "https://raw2.seadn.io/arbitrum/0xa7f1462e0ecdeebdee4faf6681148ca96db78777/5c1b415f80d427bdecd918261934bf/735c1b415f80d427bdecd918261934bf.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/arbitrum/0xa7f1462e0ecdeebdee4faf6681148ca96db78777/10830",
+      "updated_at": "2026-12-01T22:48:16.876655",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "IQ",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Hat",
+          "display_type": null,
+          "max_value": null,
+          "value": "desert-hat"
+        },
+        {
+          "trait_type": "Body",
+          "display_type": null,
+          "max_value": null,
+          "value": "vitalik"
+        },
+        {
+          "trait_type": "Hair",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Gender",
+          "display_type": null,
+          "max_value": null,
+          "value": "male"
+        },
+        {
+          "trait_type": "Clothes",
+          "display_type": null,
+          "max_value": null,
+          "value": "sweater"
+        },
+        {
+          "trait_type": "Glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "sunglasses"
+        },
+        {
+          "trait_type": "Head Size",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "yellow"
+        },
+        {
+          "trait_type": "IQ Pending",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "619039",
+      "collection": "arbzukiswap",
+      "contract": "0x071126cbec1c5562530ab85fd80dd3e3a42a70b8",
+      "token_standard": "erc721",
+      "name": "Arbzukiswap",
+      "description": "Arbzukiswap: A collaboration between Arbitrum, Azuki, and Uniswap Labs.",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x071126cbec1c5562530ab85fd80dd3e3a42a70b8/29481b67c5263945e0e22f38146673/7a29481b67c5263945e0e22f38146673.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x071126cbec1c5562530ab85fd80dd3e3a42a70b8/29481b67c5263945e0e22f38146673/7a29481b67c5263945e0e22f38146673.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafkreic4utmjcx43ijwx2qnv5nuqax6sym5wgcddk53fdym2olmoq4bovu",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x071126cbec1c5562530ab85fd80dd3e3a42a70b8/619039",
+      "updated_at": "2026-12-01T22:48:16.876660",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeihvmm7dlfgcsaogmu7zywhryo6glfdfswivehgoy7bet32mlwb2ri",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "0",
+      "collection": "happybirthdayvitalik",
+      "contract": "0x3add791aa311c5d2944a163baac2d961eaee6a2a",
+      "token_standard": "erc721",
+      "name": "#HappyBirthdayVitalik",
+      "description": "Happy Birthday Vitalik!\r\nYour contribution to Web 3.0 is hard to underestimate.\r\nMain priorities - Decentralisation :: Openness :: Anonymity/Privacy.\r\nThanks for sticking to it.",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x3add791aa311c5d2944a163baac2d961eaee6a2a/21a9a780d6b082cf767be21bdf4ec3/b021a9a780d6b082cf767be21bdf4ec3.jpeg",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x3add791aa311c5d2944a163baac2d961eaee6a2a/21a9a780d6b082cf767be21bdf4ec3/b021a9a780d6b082cf767be21bdf4ec3.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafkreid62s3liz26dyd4ov3icxp2knfdpdskif4m26a7sri46yqxs4gewq",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x3add791aa311c5d2944a163baac2d961eaee6a2a/0",
+      "updated_at": "2026-12-01T22:48:16.876664",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeiahh6uv3a34xplj4y5xinx2aiyfjhcjfarmxhwqywgwdmrydqllba",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "31.01.2025"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "101831",
+      "collection": "starlight-edition-1",
+      "contract": "0x598242e9b7148144243e8d8fb267ada178ce9f5a",
+      "token_standard": "erc721",
+      "name": "GoSleep: Starlight Edition #101831",
+      "description": "GoSleep: Starlight Edition, the second NFT release from GoSleep with a total supply of 5000.\nThis is the first round of the release, with more rounds coming soon.\nGoSleep is the first Web 3.0 app on Arbitrum that focuses on promoting healthy sleep, and is incubated and funded by Foresight.\nIn the GoSleep game, this NFT serves as a virtual room that enables players to earn tokens, stake their assets, and unlock additional benefits as they progress.",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x598242e9b7148144243e8d8fb267ada178ce9f5a/00683a9246fdefbb9d17fc245f234d/9a00683a9246fdefbb9d17fc245f234d.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x598242e9b7148144243e8d8fb267ada178ce9f5a/00683a9246fdefbb9d17fc245f234d/9a00683a9246fdefbb9d17fc245f234d.png",
+      "display_animation_url": null,
+      "metadata_url": "https://gosleep.pro/sec_nft_api/meta_info/101831/10",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x598242e9b7148144243e8d8fb267ada178ce9f5a/101831",
+      "updated_at": "2026-12-01T22:48:16.876668",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "bed",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 3"
+        },
+        {
+          "trait_type": "wall",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 5"
+        },
+        {
+          "trait_type": "wear",
+          "display_type": "BOOST_PERCENTAGE",
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "table",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 5"
+        },
+        {
+          "trait_type": "pillow",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 2"
+        },
+        {
+          "trait_type": "window",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 2"
+        },
+        {
+          "trait_type": "quality",
+          "display_type": null,
+          "max_value": null,
+          "value": "Common"
+        },
+        {
+          "trait_type": "decoration",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "bedside_table",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dormitory 4"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "5061",
+      "collection": "smilee-beras",
+      "contract": "0x136798606e85fb4086001ab065e5298fa0c37904",
+      "token_standard": "erc721",
+      "name": "Smilee Beras #5061",
+      "description": "Enter in the Smilee Beras world and become a Generator of Awesome Yield!\nCollect one of them to earn exclusive privileges in Smilee, the most powerful hyper-leveraged trading platform thoon on Berachain. The hype train begins - choo choo!",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x136798606e85fb4086001ab065e5298fa0c37904/a1635d23fdd6cc32b7e8cd93c2a6d6/7ca1635d23fdd6cc32b7e8cd93c2a6d6.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x136798606e85fb4086001ab065e5298fa0c37904/a1635d23fdd6cc32b7e8cd93c2a6d6/7ca1635d23fdd6cc32b7e8cd93c2a6d6.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeihed7weq4dk4hth6bsdkc4yc5uvbpacb37o5lptagnghvqg5lgzre/5061",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x136798606e85fb4086001ab065e5298fa0c37904/5061",
+      "updated_at": "2026-12-01T22:48:16.876673",
+      "is_disabled": false,
+      "is_nsfw": true,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Crazy Eye"
+        },
+        {
+          "trait_type": "Head",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dildo Ears"
+        },
+        {
+          "trait_type": "Kinks",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dominant Kink"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cummie"
+        },
+        {
+          "trait_type": "Nails",
+          "display_type": null,
+          "max_value": null,
+          "value": "White Nails"
+        },
+        {
+          "trait_type": "Colors",
+          "display_type": null,
+          "max_value": null,
+          "value": "Fucsia"
+        },
+        {
+          "trait_type": "Ground",
+          "display_type": null,
+          "max_value": null,
+          "value": "Shadow Ground"
+        },
+        {
+          "trait_type": "Shadow",
+          "display_type": null,
+          "max_value": null,
+          "value": "Outer Shadow"
+        },
+        {
+          "trait_type": "Throat",
+          "display_type": null,
+          "max_value": null,
+          "value": "Throat"
+        },
+        {
+          "trait_type": "Tongue",
+          "display_type": null,
+          "max_value": null,
+          "value": "Tongue"
+        },
+        {
+          "trait_type": "Lineart",
+          "display_type": null,
+          "max_value": null,
+          "value": "Lineart"
+        },
+        {
+          "trait_type": "Panties",
+          "display_type": null,
+          "max_value": null,
+          "value": "Strapon"
+        },
+        {
+          "trait_type": "Backdrop",
+          "display_type": null,
+          "max_value": null,
+          "value": "Pride Flag"
+        },
+        {
+          "trait_type": "Specials",
+          "display_type": null,
+          "max_value": null,
+          "value": "No Special"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "3203",
+      "collection": "givnaut-by-givestation",
+      "contract": "0xdf33ae70b6ec9dd3873d5f221c8786b0c1597ce8",
+      "token_standard": "erc721",
+      "name": "GIVnaut by GiveStation",
+      "description": "GIVnaut is a NFT collection of 10,000 pioneers that powers the governance and development of a web3 grant application on Layer 2 Solutions. See the project at: app.givestation.org",
+      "image_url": "https://i2c.seadn.io/arbitrum/0xdf33ae70b6ec9dd3873d5f221c8786b0c1597ce8/a63fa1f9bb49768ef7a1de8e53e0ca/23a63fa1f9bb49768ef7a1de8e53e0ca.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0xdf33ae70b6ec9dd3873d5f221c8786b0c1597ce8/a63fa1f9bb49768ef7a1de8e53e0ca/23a63fa1f9bb49768ef7a1de8e53e0ca.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmPLRkuRN9CmWunNYtz42YaVrF2ku2UoZWiczz8q113SRa",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0xdf33ae70b6ec9dd3873d5f221c8786b0c1597ce8/3203",
+      "updated_at": "2026-12-01T22:48:16.876678",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Description",
+          "display_type": null,
+          "max_value": null,
+          "value": "Exclusive governance Arbitrum NFTs released by GiveStation"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": null
+}

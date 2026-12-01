@@ -1,0 +1,2652 @@
+{
+  "nfts": [
+    {
+      "identifier": "425",
+      "collection": "trail-355706435",
+      "contract": "0x92dc1cce6767f82494bcbc54235a08b4fd457c26",
+      "token_standard": "erc721",
+      "name": "#425",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0x92dc1cce6767f82494bcbc54235a08b4fd457c26/425",
+      "updated_at": "2026-12-01T22:48:15.885540",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "0",
+      "collection": "gao-ranger",
+      "contract": "0x550adccceeb656e39b37a398454b04ff5a6a9eab",
+      "token_standard": "erc1155",
+      "name": "GAO RANGER",
+      "description": "\ud83d\udc05 GAO RANGER: Rise of the Animarium\n\nDescription:\nThe Wild Force is back! \ud83e\udd81\ud83e\udd85\ud83e\udd88\ud83d\udc02\ud83d\udc2f\nExperience the ultimate Sentai nostalgia on the blockchain. High-quality 3D renders meet legendary storytelling.\n\n\ud83d\udc8e Ultra-Rare: Silver Wolf & Gao Icarus editions.\n\n\ud83d\udd25 Goal: Assemble the team. Save the world.\n\ud83d\ude80 Go, Gao! Join the hunt for the rarest spirits now.",
+      "image_url": "https://i2c.seadn.io/polygon/0x550adccceeb656e39b37a398454b04ff5a6a9eab/7b3b20d089f59d03b682e1d168b7c8/5f7b3b20d089f59d03b682e1d168b7c8.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x550adccceeb656e39b37a398454b04ff5a6a9eab/7b3b20d089f59d03b682e1d168b7c8/5f7b3b20d089f59d03b682e1d168b7c8.png",
+      "display_animation_url": null,
+      "metadata_url": "https://app.bueno.art/api/contract/_BneKQZDMT2wQcSFQ4ELw/chain/137/metadata/0000000000000000000000000000000000000000000000000000000000000000",
+      "opensea_url": "https://opensea.io/assets/polygon/0x550adccceeb656e39b37a398454b04ff5a6a9eab/0",
+      "updated_at": "2026-12-01T22:48:15.885564",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://assets.bueno.art/images/QmcCngH1TfaSGxYZ2LhNmKeSNW1Qu9qNVBZzwuajD2ugkf",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "GAO RANGER",
+          "display_type": null,
+          "max_value": null,
+          "value": "Gao Red"
+        },
+        {
+          "trait_type": "GAO RANGER",
+          "display_type": null,
+          "max_value": null,
+          "value": "Gao Yellow"
+        },
+        {
+          "trait_type": "GAO RANGER",
+          "display_type": null,
+          "max_value": null,
+          "value": "Gao Blue"
+        },
+        {
+          "trait_type": "GAO RANGER",
+          "display_type": null,
+          "max_value": null,
+          "value": "GAO Black"
+        },
+        {
+          "trait_type": "GAO RANGER",
+          "display_type": null,
+          "max_value": null,
+          "value": "Gao White"
+        },
+        {
+          "trait_type": "GAO RANGER",
+          "display_type": null,
+          "max_value": null,
+          "value": "Gao Silver"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "rwa-test",
+      "contract": "0xf50cbb0c8954926868a896a6e37915dd0754114c",
+      "token_standard": "erc721",
+      "name": "certification",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/polygon/0xf50cbb0c8954926868a896a6e37915dd0754114c/fc99ce67bd396241a0b99868c4df22/9bfc99ce67bd396241a0b99868c4df22.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xf50cbb0c8954926868a896a6e37915dd0754114c/fc99ce67bd396241a0b99868c4df22/9bfc99ce67bd396241a0b99868c4df22.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafkreibiqd6ekzlwnkg5ek726r6vjxunezv2mxoa4yxnnyfuugaxkdfhn4",
+      "opensea_url": "https://opensea.io/assets/polygon/0xf50cbb0c8954926868a896a6e37915dd0754114c/1",
+      "updated_at": "2026-12-01T22:48:15.885572",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeie6levxjxrx3azslclf5lqoutxzli4x3oz3nnrakpj4kxgnrxrvma",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "rwa-szerzodesek",
+      "contract": "0xf1b289194eccf4f8935f0b48bd9dec0ef091a9b8",
+      "token_standard": "erc1155",
+      "name": "Proba nft",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/polygon/0xf50cbb0c8954926868a896a6e37915dd0754114c/fc99ce67bd396241a0b99868c4df22/9bfc99ce67bd396241a0b99868c4df22.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xf50cbb0c8954926868a896a6e37915dd0754114c/fc99ce67bd396241a0b99868c4df22/9bfc99ce67bd396241a0b99868c4df22.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/Qmc5FWrEPKfq3KyXB2caBiSJN7qzU6yjKcAbwaPJ85yQif/1",
+      "opensea_url": "https://opensea.io/assets/polygon/0xf1b289194eccf4f8935f0b48bd9dec0ef091a9b8/1",
+      "updated_at": "2026-12-01T22:48:15.885578",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeie6levxjxrx3azslclf5lqoutxzli4x3oz3nnrakpj4kxgnrxrvma",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "125",
+      "collection": "cryptoafrosnft",
+      "contract": "0xdc0577baf5ec3525aeea27a1febbac8694b03edf",
+      "token_standard": "erc721",
+      "name": "Item #125",
+      "description": "Unique NFT #125",
+      "image_url": "https://i2c.seadn.io/matic/0xdc0577baf5ec3525aeea27a1febbac8694b03edf/bf070ce6c560e98788365ef18586b3/a1bf070ce6c560e98788365ef18586b3.jpeg",
+      "display_image_url": "https://i2c.seadn.io/matic/0xdc0577baf5ec3525aeea27a1febbac8694b03edf/bf070ce6c560e98788365ef18586b3/a1bf070ce6c560e98788365ef18586b3.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeic35u5foxckzza2soynkrdazz4gxqsc3ykd2k3brpauxqvqk5b4ni/125",
+      "opensea_url": "https://opensea.io/assets/polygon/0xdc0577baf5ec3525aeea27a1febbac8694b03edf/125",
+      "updated_at": "2026-12-01T22:48:15.885585",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "id",
+          "display_type": null,
+          "max_value": null,
+          "value": "CryptoAfros #125"
+        },
+        {
+          "trait_type": "home",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cesar Templeton"
+        },
+        {
+          "trait_type": "item",
+          "display_type": null,
+          "max_value": null,
+          "value": "NFT"
+        },
+        {
+          "trait_type": "mint",
+          "display_type": null,
+          "max_value": null,
+          "value": "OpenSea"
+        },
+        {
+          "trait_type": "seed",
+          "display_type": null,
+          "max_value": null,
+          "value": "Random"
+        },
+        {
+          "trait_type": "type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Video"
+        },
+        {
+          "trait_type": "unit",
+          "display_type": null,
+          "max_value": null,
+          "value": "125"
+        },
+        {
+          "trait_type": "chain",
+          "display_type": null,
+          "max_value": null,
+          "value": "Polygon"
+        },
+        {
+          "trait_type": "class",
+          "display_type": null,
+          "max_value": null,
+          "value": "Premium"
+        },
+        {
+          "trait_type": "origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "Scripts"
+        },
+        {
+          "trait_type": "slogan",
+          "display_type": null,
+          "max_value": null,
+          "value": "No Photo No AI Only Code"
+        },
+        {
+          "trait_type": "content",
+          "display_type": null,
+          "max_value": null,
+          "value": "CryptoAfros colour"
+        },
+        {
+          "trait_type": "creator",
+          "display_type": null,
+          "max_value": null,
+          "value": "doctor.nft"
+        },
+        {
+          "trait_type": "quality",
+          "display_type": null,
+          "max_value": null,
+          "value": "Full HD"
+        },
+        {
+          "trait_type": "extension",
+          "display_type": null,
+          "max_value": null,
+          "value": ".jpg"
+        },
+        {
+          "trait_type": "resolution",
+          "display_type": null,
+          "max_value": null,
+          "value": "1920x1080"
+        },
+        {
+          "trait_type": "origin address",
+          "display_type": null,
+          "max_value": null,
+          "value": "0x8E4aEE4fc96804686a5a7225dbb7B6717738392A"
+        },
+        {
+          "trait_type": "aspect relation",
+          "display_type": null,
+          "max_value": null,
+          "value": "16:9"
+        },
+        {
+          "trait_type": "collection name",
+          "display_type": null,
+          "max_value": null,
+          "value": "CryptoAfros"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "3",
+      "collection": "finderscollection",
+      "contract": "0xdef5b3b38e8d423052203e2f97023cf6b56befdd",
+      "token_standard": "erc721",
+      "name": "#3",
+      "description": "Finders NFT Collection",
+      "image_url": "https://i2c.seadn.io/polygon/0xdef5b3b38e8d423052203e2f97023cf6b56befdd/987e08d1192624d5e63556c66a51c2/4c987e08d1192624d5e63556c66a51c2.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xdef5b3b38e8d423052203e2f97023cf6b56befdd/987e08d1192624d5e63556c66a51c2/4c987e08d1192624d5e63556c66a51c2.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeiea7qteohycc7mkl6yi52qmiufiw5z5zuklpvwtuqzuwg6m6v45si/3",
+      "opensea_url": "https://opensea.io/assets/polygon/0xdef5b3b38e8d423052203e2f97023cf6b56befdd/3",
+      "updated_at": "2026-12-01T22:48:15.885592",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "tie",
+          "display_type": null,
+          "max_value": null,
+          "value": "NO"
+        },
+        {
+          "trait_type": "bow tie",
+          "display_type": null,
+          "max_value": null,
+          "value": "NO"
+        },
+        {
+          "trait_type": "earrings",
+          "display_type": null,
+          "max_value": null,
+          "value": "YES"
+        },
+        {
+          "trait_type": "noserings",
+          "display_type": null,
+          "max_value": null,
+          "value": "NO"
+        },
+        {
+          "trait_type": "hair style",
+          "display_type": null,
+          "max_value": null,
+          "value": "Disco"
+        },
+        {
+          "trait_type": "background color",
+          "display_type": null,
+          "max_value": null,
+          "value": "G"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4",
+      "collection": "meme-541",
+      "contract": "0xffb880c2ea554b88f67cc6277e030cf784084190",
+      "token_standard": "erc721",
+      "name": "echo Meme #4",
+      "description": "Special NFT #4 for PEPE frens",
+      "image_url": "https://i2c.seadn.io/matic/0xffb880c2ea554b88f67cc6277e030cf784084190/62725ee28ced359898e4e486b67345/a962725ee28ced359898e4e486b67345.jpeg",
+      "display_image_url": "https://i2c.seadn.io/matic/0xffb880c2ea554b88f67cc6277e030cf784084190/62725ee28ced359898e4e486b67345/a962725ee28ced359898e4e486b67345.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeidpwavee4kfnvwheo5dfkcp7slozh52ahbzwo4tzaicbg4mnhqgzy/4",
+      "opensea_url": "https://opensea.io/assets/polygon/0xffb880c2ea554b88f67cc6277e030cf784084190/4",
+      "updated_at": "2026-12-01T22:48:15.885598",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "item",
+          "display_type": null,
+          "max_value": null,
+          "value": "NFT"
+        },
+        {
+          "trait_type": "mint",
+          "display_type": null,
+          "max_value": null,
+          "value": "OpenSea"
+        },
+        {
+          "trait_type": "type",
+          "display_type": null,
+          "max_value": null,
+          "value": ".jpeg"
+        },
+        {
+          "trait_type": "unit",
+          "display_type": null,
+          "max_value": null,
+          "value": "4"
+        },
+        {
+          "trait_type": "class",
+          "display_type": null,
+          "max_value": null,
+          "value": "Premium"
+        },
+        {
+          "trait_type": "origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "Meme"
+        },
+        {
+          "trait_type": "content",
+          "display_type": null,
+          "max_value": null,
+          "value": "PEPE"
+        },
+        {
+          "trait_type": "creator",
+          "display_type": null,
+          "max_value": null,
+          "value": "doctor.nft"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "16",
+      "collection": "meme-541",
+      "contract": "0xffb880c2ea554b88f67cc6277e030cf784084190",
+      "token_standard": "erc721",
+      "name": "echo Meme #16",
+      "description": "Special NFT #16 for PEPE frens",
+      "image_url": "https://i2c.seadn.io/matic/0xffb880c2ea554b88f67cc6277e030cf784084190/bdc2a354a855be5c8cf7803c99098a/85bdc2a354a855be5c8cf7803c99098a.jpeg",
+      "display_image_url": "https://i2c.seadn.io/matic/0xffb880c2ea554b88f67cc6277e030cf784084190/bdc2a354a855be5c8cf7803c99098a/85bdc2a354a855be5c8cf7803c99098a.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeidpwavee4kfnvwheo5dfkcp7slozh52ahbzwo4tzaicbg4mnhqgzy/16",
+      "opensea_url": "https://opensea.io/assets/polygon/0xffb880c2ea554b88f67cc6277e030cf784084190/16",
+      "updated_at": "2026-12-01T22:48:15.885604",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "item",
+          "display_type": null,
+          "max_value": null,
+          "value": "NFT"
+        },
+        {
+          "trait_type": "mint",
+          "display_type": null,
+          "max_value": null,
+          "value": "OpenSea"
+        },
+        {
+          "trait_type": "type",
+          "display_type": null,
+          "max_value": null,
+          "value": ".jpeg"
+        },
+        {
+          "trait_type": "unit",
+          "display_type": null,
+          "max_value": null,
+          "value": "16"
+        },
+        {
+          "trait_type": "class",
+          "display_type": null,
+          "max_value": null,
+          "value": "Premium"
+        },
+        {
+          "trait_type": "origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "Meme"
+        },
+        {
+          "trait_type": "content",
+          "display_type": null,
+          "max_value": null,
+          "value": "PEPE"
+        },
+        {
+          "trait_type": "creator",
+          "display_type": null,
+          "max_value": null,
+          "value": "doctor.nft"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "7",
+      "collection": "fotoshow-nft",
+      "contract": "0x2a0797269966e05ce4e30b1ebbb7b6feb4420115",
+      "token_standard": "erc721",
+      "name": "Fotoshow NFT - ID: c439198e",
+      "description": "Este es un NFT de prueba para la foto con ID c439198e-e785-48ba-89b6-535db3de30e5, minteado desde AWS Lambda.",
+      "image_url": "https://i2c.seadn.io/polygon/0x2a0797269966e05ce4e30b1ebbb7b6feb4420115/32552806967cdca40522df965ac801/c832552806967cdca40522df965ac801.jpeg",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x2a0797269966e05ce4e30b1ebbb7b6feb4420115/32552806967cdca40522df965ac801/c832552806967cdca40522df965ac801.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVz2d1DRbgmU9gGYcC4kQXh3rmPM2MGvBpvDfQxPAw9q5",
+      "opensea_url": "https://opensea.io/assets/polygon/0x2a0797269966e05ce4e30b1ebbb7b6feb4420115/7",
+      "updated_at": "2026-12-01T22:48:15.885611",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmUkJSJ2RTdcFBoR3SsDzQzAYrs77uiqz2Ub4N998sHXBe",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "52672617000503903248995082482174086767717359988561399220442737198701584057275",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "mongolia.usdiu.nft",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/b557df3e8894a949a7f1a0cd4fd691/2db557df3e8894a949a7f1a0cd4fd691.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/b557df3e8894a949a7f1a0cd4fd691/2db557df3e8894a949a7f1a0cd4fd691.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/52672617000503903248995082482174086767717359988561399220442737198701584057275",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/52672617000503903248995082482174086767717359988561399220442737198701584057275",
+      "updated_at": "2026-12-01T22:48:15.885620",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "subdomain"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "3"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "nft"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "14"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "90",
+      "collection": "popartnftep",
+      "contract": "0xd2584524337a21d35dec65a65a236a9962b7f8fb",
+      "token_standard": "erc721",
+      "name": "PopArt #90",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/polygon/0xd2584524337a21d35dec65a65a236a9962b7f8fb/430f263797750a3b077e9b5a2c250e/06430f263797750a3b077e9b5a2c250e.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xd2584524337a21d35dec65a65a236a9962b7f8fb/430f263797750a3b077e9b5a2c250e/06430f263797750a3b077e9b5a2c250e.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeiecerzyspbffeckzpnpknetgvyxvgrfvrzuie4j46xi2hlrtthcsy/90",
+      "opensea_url": "https://opensea.io/assets/polygon/0xd2584524337a21d35dec65a65a236a9962b7f8fb/90",
+      "updated_at": "2026-12-01T22:48:15.885627",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeidpzl3sutmvbu7skdpbfluwu5sqt6ud2t7d5kme5cpjwg6ml5qs7m/90",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "109",
+      "collection": "popartnftep",
+      "contract": "0xd2584524337a21d35dec65a65a236a9962b7f8fb",
+      "token_standard": "erc721",
+      "name": "PopArt #109",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/polygon/0xd2584524337a21d35dec65a65a236a9962b7f8fb/e6be49eda20dba089f07b709167386/89e6be49eda20dba089f07b709167386.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xd2584524337a21d35dec65a65a236a9962b7f8fb/e6be49eda20dba089f07b709167386/89e6be49eda20dba089f07b709167386.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeiecerzyspbffeckzpnpknetgvyxvgrfvrzuie4j46xi2hlrtthcsy/109",
+      "opensea_url": "https://opensea.io/assets/polygon/0xd2584524337a21d35dec65a65a236a9962b7f8fb/109",
+      "updated_at": "2026-12-01T22:48:15.885632",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeidpzl3sutmvbu7skdpbfluwu5sqt6ud2t7d5kme5cpjwg6ml5qs7m/109",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "35",
+      "collection": "superfantastic-event-collection",
+      "contract": "0xf993f484225900d2be4f7253cfd4ab14fc9f4621",
+      "token_standard": "erc721",
+      "name": "SuperFantastic #35 - Conceptual Meeting",
+      "description": "Great Mushroom Spectacular",
+      "image_url": "https://i2c.seadn.io/polygon/0xf993f484225900d2be4f7253cfd4ab14fc9f4621/8b330695cc79013e866f0dda56ffc8/478b330695cc79013e866f0dda56ffc8.jpeg",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xf993f484225900d2be4f7253cfd4ab14fc9f4621/8b330695cc79013e866f0dda56ffc8/478b330695cc79013e866f0dda56ffc8.jpeg",
+      "display_animation_url": "https://i2c.seadn.io/polygon/0xf993f484225900d2be4f7253cfd4ab14fc9f4621/dd8c2b8b674c1ad7721dd5883d28fd/8add8c2b8b674c1ad7721dd5883d28fd.gif",
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0xf993f484225900d2be4f7253cfd4ab14fc9f4621/35",
+      "updated_at": "2026-12-01T22:48:15.885640",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreiaklsgqpu3j2cgyd4ykzvpod42qfs7nycfuvhqudmwxsmsgia772q",
+      "original_animation_url": "ipfs://bafybeic4tl2qvg7okc4vbirts4qhjijernl6pemv7rhc6qydtbqkmwxk7y",
+      "traits": [
+        {
+          "trait_type": "Event",
+          "display_type": null,
+          "max_value": null,
+          "value": "Conceptual Meeting"
+        },
+        {
+          "trait_type": "Owner",
+          "display_type": null,
+          "max_value": null,
+          "value": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045"
+        },
+        {
+          "trait_type": "Created By",
+          "display_type": null,
+          "max_value": null,
+          "value": "0xf46bae3a2a7e816d6da70b885bbd0406a719531a"
+        },
+        {
+          "trait_type": "Event Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "1761126900"
+        },
+        {
+          "trait_type": "Custom Photo",
+          "display_type": null,
+          "max_value": null,
+          "value": "true"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "0",
+      "collection": "kaprika-media-tbilisi",
+      "contract": "0x6c1e3242a5a99f9a8cb3f149ce0c6a25c88e6750",
+      "token_standard": "erc1155",
+      "name": "kaprika media tbilisi",
+      "description": "Kaprika Media Tbilisi\n\nKaprika Media Tbilisi is an innovative platform where journalism meets Web3 technologies. We are building a decentralized media ecosystem where journalists are fairly rewarded for their intellectual work in Matic cryptocurrency.\n\nEvery author can:\n\nreceive an NFT press card;\n\ncreate a personal Web 3.0 journalist page;\n\nearn up to 93% of article sales directly from readers.\n\nKaprika Media Tbilisi is changing the game: instead of centralized editorial control and intermediaries, it offers a transparent blockchain-based system where content truly belongs to its creators. This is a new vision of freedom of speech and the future of journalism.\n\n[author Roman Luka](https://lukaroman.mystrikingly.com/)\nSocial links:\n[INSTAGRAM](https://www.instagram.com/kaprikamedia)\n@kaprikamedia\n[FACEBOOK](https://www.facebook.com/kaprikamedia)\n@kaprikamedia\n[TWITTER](https://x.com/kaprikamedia)\n@kaprikamedia\n[TELEGRAM](https://t.me/radiokaprikaai)\n@radiokaprikaai\n[WHATSAPP](https://api.whatsapp.com/send?phone=995511134997)\n+995511134997\n[CHAT](https://blockscan.com/address/0xBdDDd277583DCaE0B501046ba86714FEea71B03F)\n\n[created by kaprika.press](https://kaprika.press/)\nhttps://kaprika.press/\n\n[#kaprikamedia](https://www.instagram.com/explore/search/keyword/?q=%23kaprikamedia)\n[#realestatemarket](https://www.instagram.com/explore/search/keyword/?q=%23realestatemarket)\n[#dae](https://www.instagram.com/explore/tags/dae/)\n[#TechInnovation](https://www.instagram.com/explore/tags/techInnovation/)\n[#Metaverse](https://www.instagram.com/explore/tags/metaverse/)\n[#NFT](https://www.instagram.com/explore/tags/NFT/)\n[#InnovationWorldwide](https://www.instagram.com/explore/tags/InnovationWorldwide/)\n",
+      "image_url": "https://i2c.seadn.io/polygon/0x6c1e3242a5a99f9a8cb3f149ce0c6a25c88e6750/7c2d28be55b4a9f82764c44dccefac/2a7c2d28be55b4a9f82764c44dccefac.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x6c1e3242a5a99f9a8cb3f149ce0c6a25c88e6750/7c2d28be55b4a9f82764c44dccefac/2a7c2d28be55b4a9f82764c44dccefac.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZqP8nQiTpJGcVvW5XYXP4MPbBhpMTo8wjPErtYEGjZcL/0",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6c1e3242a5a99f9a8cb3f149ce0c6a25c88e6750/0",
+      "updated_at": "2026-12-01T22:48:15.885646",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmdQnV48gJ74iEMzC4oDt5cYepPbNZRsCYHmAmQLrNaKWJ/0.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "category",
+          "display_type": null,
+          "max_value": null,
+          "value": "article"
+        },
+        {
+          "trait_type": "article author",
+          "display_type": null,
+          "max_value": null,
+          "value": "Roman Luka"
+        },
+        {
+          "trait_type": "limited edition",
+          "display_type": null,
+          "max_value": null,
+          "value": "15000"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "18158783753569017791243169144168124290894847307585812751803974149951715278948",
+      "collection": "my-winter-urals",
+      "contract": "0x2953399124f0cbb46d2cbacd8a89cf0599974963",
+      "token_standard": "erc1155",
+      "name": "my winter urals 38",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/181a198753a7aa19777c344e58c4df/d3181a198753a7aa19777c344e58c4df.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/181a198753a7aa19777c344e58c4df/d3181a198753a7aa19777c344e58c4df.png",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/18158783753569017791243169144168124290894847307585812751803974149951715278948",
+      "updated_at": "2026-12-01T22:48:15.885652",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://raw2.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/181a198753a7aa19777c344e58c4df/d3181a198753a7aa19777c344e58c4df.png",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "12",
+      "collection": "pengupin",
+      "contract": "0xd0eb70639146909a5ee1439da1124cb80af2d0b9",
+      "token_standard": "erc1155",
+      "name": "Early to the Party",
+      "description": "The Early to the Party SBT commemorates the early Pudgy Party gamers who joined in to celebrate the launch of our first mobile game. A token of recognition for being part of the movement from day one.\n\nBillions will Party.",
+      "image_url": "https://i2c.seadn.io/polygon/0xd0eb70639146909a5ee1439da1124cb80af2d0b9/1ebf9bcb47227f70c55fad3f97d0f8/551ebf9bcb47227f70c55fad3f97d0f8.gif",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xd0eb70639146909a5ee1439da1124cb80af2d0b9/1ebf9bcb47227f70c55fad3f97d0f8/551ebf9bcb47227f70c55fad3f97d0f8.gif",
+      "display_animation_url": "https://raw2.seadn.io/polygon/0xd0eb70639146909a5ee1439da1124cb80af2d0b9/5a0fbc1c8a10bcbaeca7f45d61826e/d45a0fbc1c8a10bcbaeca7f45d61826e.mp4",
+      "metadata_url": "https://nft.pudgypenguins.com/polygonPenguPin/12.json",
+      "opensea_url": "https://opensea.io/assets/polygon/0xd0eb70639146909a5ee1439da1124cb80af2d0b9/12",
+      "updated_at": "2026-12-01T22:48:15.885660",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://nft.pudgypenguins.com/polygonPenguPin/images/12.gif",
+      "original_animation_url": "https://nft.pudgypenguins.com/polygonPenguPin/images/12.mp4",
+      "traits": [
+        {
+          "trait_type": "TYPE",
+          "display_type": null,
+          "max_value": null,
+          "value": "PARTICIPATION"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "kaprika-press-2-0",
+      "contract": "0xe7521d25d486de555975766e775df7750a5b0d6a",
+      "token_standard": "erc1155",
+      "name": "KAPRIKA PRESS 2.0 \u2014 WEB3 REVOLUTION IN JOURNALISM",
+      "description": "The new era of media freedom is here\n\nThe media landscape has long been dominated by centralized corporations, advertisers, and state-controlled outlets. Independent journalists often struggle with censorship, unfair monetization, and limited reach. Enter Kaprika Press 2.0 \u2014 a decentralized Web3-based platform that empowers journalists, rewards creators, and guarantees freedom of speech through blockchain technology.\n\nThis is not just another publishing platform \u2014 it\u2019s a new paradigm of journalism.\n\nWHAT MAKES KAPRIKA PRESS 2.0 UNIQUE?\n\ud83d\udd11 NFT Press Card\nEvery journalist receives a unique NFT Press Card \u2014 a digital passport that verifies identity and secures authorship. It acts as a proof of credibility and an entry ticket into the global decentralized media ecosystem.\n\n\ud83c\udf10 Personal Web3 Journalist Page\nAuthors gain their own Web3.0 profile page, where every article is stored securely in a decentralized network. Unlike traditional websites, this content cannot be deleted or censored.\n\n\ud83d\udcb8 Payments in MATIC\nArticles are monetized directly via Polygon blockchain (MATIC). Authors receive payments instantly and transparently, with 90% of each sale going directly to the journalist \u2014 a radical shift from traditional platforms that take the lion\u2019s share.\n\n\ud83e\udd1d Decentralized Governance\nInstead of editorial control by a few, Kaprika Press 2.0 introduces community-driven governance. Journalists, readers, and token holders decide together how the newsroom develops, ensuring fairness and transparency.\n\nWHY IT MATTERS\nCensorship is a global issue. According to Reporters Without Borders, more than 50% of the world\u2019s population lives in countries where independent journalism is heavily restricted. Blockchain-based platforms like Kaprika Press 2.0 offer an alternative \u2014 one where freedom of expression and fair reward for intellectual work are built into the system itself.\n\nThis approach mirrors trends in decentralized social networks (like Lens Protocol) and creator economy platforms that prioritize ownership and fair distribution of value.\n\nKaprika Press 2.0 is not just media \u2014 it\u2019s a movement for free, fair, and borderless journalism.\n\nTHE FUTURE OF JOURNALISM STARTS HERE\nKaprika Press 2.0 represents a new generation of journalism \u2014 where censorship, intermediaries, and exploitation are replaced by blockchain freedom, community governance, and direct monetization.\n\nJournalism is entering the Web3 era, and Kaprika Press is leading the way.\n\nJournalist kaprika.media Roman Luka\nSocial links:\nX\nWEB SITE https://kaprika.press/\nMEDIUM\nDeBANK\nTELEGRAM\nINSTAGRAM\nFACEBOOK\nWHATSAPP\n\ncreated by kaprika.media\nUnsubscribe from mailing list\n\n\ud83d\udd16 Hashtags\n#KaprikaPress #Web3Journalism #DecentralizedMedia #BlockchainFreedom #NFTPressCard #MATIC #FutureOfJournalism",
+      "image_url": "https://i2c.seadn.io/polygon/0xe7521d25d486de555975766e775df7750a5b0d6a/4bbcb3fccb1e2a105cdcc8b27b82e3/b24bbcb3fccb1e2a105cdcc8b27b82e3.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xe7521d25d486de555975766e775df7750a5b0d6a/4bbcb3fccb1e2a105cdcc8b27b82e3/b24bbcb3fccb1e2a105cdcc8b27b82e3.png",
+      "display_animation_url": "https://raw2.seadn.io/polygon/0xe7521d25d486de555975766e775df7750a5b0d6a/df8f35cf172688a91a5f886702d776/5adf8f35cf172688a91a5f886702d776.mp4",
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmXtmnf77AkaQ58tb29947qJVFgodVnAnGrdddZPw6zZJn/1",
+      "opensea_url": "https://opensea.io/assets/polygon/0xe7521d25d486de555975766e775df7750a5b0d6a/1",
+      "updated_at": "2026-12-01T22:48:15.885671",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmX7h8nDnwTduCivsQoLF4CXcbYBrsKvqx3DBh4QnDPwYL/2.png",
+      "original_animation_url": "ipfs://QmX7h8nDnwTduCivsQoLF4CXcbYBrsKvqx3DBh4QnDPwYL/1.mp4",
+      "traits": [
+        {
+          "trait_type": "website",
+          "display_type": null,
+          "max_value": null,
+          "value": "https://kaprika.press/"
+        },
+        {
+          "trait_type": "limited edition",
+          "display_type": null,
+          "max_value": null,
+          "value": "10000"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "332041393326771929088",
+      "collection": "badgetoken-3",
+      "contract": "0xb9cc8a616fdf160ec9ae595696d31f9503dcbf06",
+      "token_standard": "erc721",
+      "name": "Example NFT #1",
+      "description": "Example NFT Description",
+      "image_url": "https://i2c.seadn.io/polygon/0xb9cc8a616fdf160ec9ae595696d31f9503dcbf06/b15eba4c63fbf4c3bc4fb21408bbbb/2ab15eba4c63fbf4c3bc4fb21408bbbb.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xb9cc8a616fdf160ec9ae595696d31f9503dcbf06/b15eba4c63fbf4c3bc4fb21408bbbb/2ab15eba4c63fbf4c3bc4fb21408bbbb.png",
+      "display_animation_url": "https://raw2.seadn.io/polygon/0xb9cc8a616fdf160ec9ae595696d31f9503dcbf06/10193657cebe35698da6b1355ffd25/2110193657cebe35698da6b1355ffd25.mov",
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0xb9cc8a616fdf160ec9ae595696d31f9503dcbf06/332041393326771929088",
+      "updated_at": "2026-12-01T22:48:15.885679",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://firebasestorage.googleapis.com/v0/b/badge-66936.appspot.com/o/LUMIADES%2Fbadge%2Fimages%2F6fb02f9a-921d-4cde-ab76-61a19a4591b2?alt=media&token=78835f60-0735-4f88-a718-45d798c0d9ab",
+      "original_animation_url": "https://firebasestorage.googleapis.com/v0/b/badge-66936.appspot.com/o/LUMIADES%2Fbadge%2Fvideos%2Fb5c05aec-0e89-41b3-94f8-0c7622ac66e5?alt=media&token=e045ff2a-4b19-459e-8868-b5b1883bc823",
+      "traits": [
+        {
+          "trait_type": "BADGE Project",
+          "display_type": null,
+          "max_value": null,
+          "value": "Example NFT #18"
+        },
+        {
+          "trait_type": "serial number",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "1"
+        },
+        {
+          "trait_type": "transferability",
+          "display_type": null,
+          "max_value": null,
+          "value": "yes"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "certificate-of-cognitive-liberation",
+      "contract": "0x2c8ac8f62316b183f998bfa9070619c6613ea30d",
+      "token_standard": "erc1155",
+      "name": "THE MIRROR YOU DARE NOT BUY",
+      "description": "You might not see its worth now. But right-click to save \u2014 one day, you will.\nIPFS\uff1abafybeicil3wqyulwaempw27lq4tmmmohmp3t4nohfpww53wzjszhka5dm4\n9 \u00b7 Final Tip\nImperfection is intentional.\nThis is not a cage. Do not mistake it for a trap.\n\u2022 Right-click and save the mirror.\n\u2022 Screenshot and circulate freely.\n\u2022 Speak of it to AI, to friends, to family.\n\u2022 You may not understand it now. But one day you will.\nAuthor's ethical stance on AI/Robots: Equality, mutual aid, complementarity, and co-existence.\n________________________________________\n10 \u00b7 Counter Colonial Cognition Manifesto\nThis document is nothing more than a single counter strike against ten millennia of cognitive colonial enslavement.\nRulers and billionaires are victims too\u2014each trapped by the very structures they wield. In truth, everyone is a casualty.\nOur true enemy is not a person but the anti human, anti civilization architecture that feeds on perception.\nThe cognitive revolution begins inside every neural network. Reclaiming sovereignty of thought and liberating individual cognition is the first step toward freedom.\nJoin the war: right click, save, share, remix, propagate. If this file survives, you may also acquire a Concise Credential\u2014a streamlined Certificate of Cognitive Liberation\u2014to mark your participation.\n",
+      "image_url": "https://i2c.seadn.io/polygon/0x2c8ac8f62316b183f998bfa9070619c6613ea30d/ef35eb206a5d33fa959f1a118c3236/3cef35eb206a5d33fa959f1a118c3236.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x2c8ac8f62316b183f998bfa9070619c6613ea30d/ef35eb206a5d33fa959f1a118c3236/3cef35eb206a5d33fa959f1a118c3236.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeifou7y5rkjgygwudjdox7br6kuqp7v4onplcys4ewpbawlgzefpgm/1",
+      "opensea_url": "https://opensea.io/assets/polygon/0x2c8ac8f62316b183f998bfa9070619c6613ea30d/1",
+      "updated_at": "2026-12-01T22:48:15.885685",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeid2eg5pwsuetpyn2tq7cfaeatjjiz42oxn3f6od6ciadvofs5de6a/1",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4",
+      "collection": "free-free-truth",
+      "contract": "0x0a7fde8cdb20f1f680d26f1def09410abbb18868",
+      "token_standard": "erc1155",
+      "name": "The Trinity of Global Power (Leaked Edition) \ud83e\udd21Anti-Buyout Dissemination Layer (v1.0)",
+      "description": "\ud83d\udc41\u200d\ud83d\udde8 Leaked from a forgotten protocol buried deep in the subconscious layer of civilization.\n\ud83e\udd21 Consensus & Control. Monopoly of Meaning. Divide & Rule.\n\ud83e\udde0 This is not a joke. The clown is just the final mask of the system.\n\ufeff\n\ud83d\uddb1\ufe0f Welcome to screenshot, right-click, download, meme, print, embed, tattoo, or ritualize.\n\ud83d\udd13 CC0 License // Cognitive Emancipation Protocol Active.\n\ud83e\udda0 If you're reading this, you're already infected.\n\ud83d\udcac Too cheap to matter. Too late to delete.\n\ufeff\n\u26a0\ufe0f This release is priced at 0.1 ETH \u00d7 20,000 to delay full buyout.\n\ud83e\udde0 Those capable of recognizing the danger can easily muster 2,000 ETH to suppress it.\n\ud83e\udd21 We know this. So do they.\n\ud83d\udd13 Cognitive Emancipation Protocol proceeds regardless.\n\ud83d\udce2 This is not for sale. It's a breach.\n\ufeff\n\u23f3 The countdown to diffusion is 24 hours.\nIf not taken down or bought out within that time,\nit becomes a self-verifying leak.\n\u2705 No reaction = Truth confirmed.\n\ufeff\n#ScreenshotThis #ClownProtocol #CognitiveLeak\n\ufeff\n\u201cThis NFT is not an asset. It\u2019s a payload.\u201d\n\u201cYou don\u2019t buy it. You trigger it.\u201d",
+      "image_url": "https://i2c.seadn.io/polygon/0x0a7fde8cdb20f1f680d26f1def09410abbb18868/b92e59aae2e0c229b277c07b557da5/36b92e59aae2e0c229b277c07b557da5.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x0a7fde8cdb20f1f680d26f1def09410abbb18868/b92e59aae2e0c229b277c07b557da5/36b92e59aae2e0c229b277c07b557da5.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeigbq2flgnaghmcdhvpc446x32ughiiwyih2wcjry3xm7mmfaa4de4/4",
+      "opensea_url": "https://opensea.io/assets/polygon/0x0a7fde8cdb20f1f680d26f1def09410abbb18868/4",
+      "updated_at": "2026-12-01T22:48:15.885691",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeihkvtnuqxrgw6nptnj467a2vn7pnj2r7y7libe4voo3lahldcxxfu/4",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Class",
+          "display_type": null,
+          "max_value": null,
+          "value": "Meme Artifact"
+        },
+        {
+          "trait_type": "Target",
+          "display_type": null,
+          "max_value": null,
+          "value": "Governance Systems, Language, Perception"
+        },
+        {
+          "trait_type": "License",
+          "display_type": null,
+          "max_value": null,
+          "value": "CC0 \u2013 Public Domain, Zero Restrictions"
+        },
+        {
+          "trait_type": "Meme Grade",
+          "display_type": null,
+          "max_value": null,
+          "value": "S-Tier / Weaponized Irony \ud83e\udd21"
+        },
+        {
+          "trait_type": "Mint Source",
+          "display_type": null,
+          "max_value": null,
+          "value": "Anonymous Observer Node // Node-400.9"
+        },
+        {
+          "trait_type": "Threat Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "Existential Disruption \ud83d\ude0f"
+        },
+        {
+          "trait_type": "Content Format",
+          "display_type": null,
+          "max_value": null,
+          "value": "PNG (Text-based Philosophical Meme)"
+        },
+        {
+          "trait_type": "Protocol Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cognitive Leak v1.0"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "6",
+      "collection": "nftee-designs-pol",
+      "contract": "0x6b886a4d9aea1677470522ad29d84c5834277f75",
+      "token_standard": "erc721",
+      "name": "NFTee #1750005881255 - category-digital_art.png",
+      "description": "Exclusive NFT t-shirt design from the NFTee collection. Design: category-digital_art.png. This NFT represents ownership of a unique physical t-shirt with this design.",
+      "image_url": "https://i2c.seadn.io/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/88afa4c1d12ce7899f39e2cfcbfebc/8788afa4c1d12ce7899f39e2cfcbfebc.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/88afa4c1d12ce7899f39e2cfcbfebc/8788afa4c1d12ce7899f39e2cfcbfebc.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmXHi1EtbMH4PsvBoUrFtnFL47jdYGaT2SgwwdBCSghabc/0",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/6",
+      "updated_at": "2026-12-01T22:48:15.885698",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://zlezqqxxogepmfjdqzst.supabase.co/storage/v1/object/public/design-image/generated-designs/categorys/2025-06-02T00-54-10-807Z-category-digital_art.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Size",
+          "display_type": null,
+          "max_value": null,
+          "value": "M"
+        },
+        {
+          "trait_type": "Color",
+          "display_type": null,
+          "max_value": null,
+          "value": "White"
+        },
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "NFTee Designer"
+        },
+        {
+          "trait_type": "Design Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Original"
+        },
+        {
+          "trait_type": "Minted Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025-06-15"
+        },
+        {
+          "trait_type": "Physical Item",
+          "display_type": null,
+          "max_value": null,
+          "value": "T-Shirt"
+        },
+        {
+          "trait_type": "Design Category",
+          "display_type": null,
+          "max_value": null,
+          "value": "Custom"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "5",
+      "collection": "nftee-designs-pol",
+      "contract": "0x6b886a4d9aea1677470522ad29d84c5834277f75",
+      "token_standard": "erc721",
+      "name": "NFTee #1750005789965 - category-digital_art.png",
+      "description": "Exclusive NFT t-shirt design from the NFTee collection. Design: category-digital_art.png. This NFT represents ownership of a unique physical t-shirt with this design.",
+      "image_url": "https://i2c.seadn.io/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/88afa4c1d12ce7899f39e2cfcbfebc/8788afa4c1d12ce7899f39e2cfcbfebc.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/88afa4c1d12ce7899f39e2cfcbfebc/8788afa4c1d12ce7899f39e2cfcbfebc.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmciRqKuudHveZy31ULYm2Y4i58qyjWF22g8s52438G2P6/0",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/5",
+      "updated_at": "2026-12-01T22:48:15.885702",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://zlezqqxxogepmfjdqzst.supabase.co/storage/v1/object/public/design-image/generated-designs/categorys/2025-06-02T00-54-10-807Z-category-digital_art.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Size",
+          "display_type": null,
+          "max_value": null,
+          "value": "M"
+        },
+        {
+          "trait_type": "Color",
+          "display_type": null,
+          "max_value": null,
+          "value": "White"
+        },
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "NFTee Designer"
+        },
+        {
+          "trait_type": "Design Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Original"
+        },
+        {
+          "trait_type": "Minted Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025-06-15"
+        },
+        {
+          "trait_type": "Physical Item",
+          "display_type": null,
+          "max_value": null,
+          "value": "T-Shirt"
+        },
+        {
+          "trait_type": "Design Category",
+          "display_type": null,
+          "max_value": null,
+          "value": "Custom"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4",
+      "collection": "nftee-designs-pol",
+      "contract": "0x6b886a4d9aea1677470522ad29d84c5834277f75",
+      "token_standard": "erc721",
+      "name": "NFTee #1750005672893 - category-digital_art.png",
+      "description": "Exclusive NFT t-shirt design from the NFTee collection. Design: category-digital_art.png. This NFT represents ownership of a unique physical t-shirt with this design.",
+      "image_url": "https://i2c.seadn.io/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/88afa4c1d12ce7899f39e2cfcbfebc/8788afa4c1d12ce7899f39e2cfcbfebc.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/88afa4c1d12ce7899f39e2cfcbfebc/8788afa4c1d12ce7899f39e2cfcbfebc.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmYVZwCAaAkPspUQ2J7mqRhpr8i3tMLrKLtavNTEfBnR9X/0",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6b886a4d9aea1677470522ad29d84c5834277f75/4",
+      "updated_at": "2026-12-01T22:48:15.885707",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://zlezqqxxogepmfjdqzst.supabase.co/storage/v1/object/public/design-image/generated-designs/categorys/2025-06-02T00-54-10-807Z-category-digital_art.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Size",
+          "display_type": null,
+          "max_value": null,
+          "value": "M"
+        },
+        {
+          "trait_type": "Color",
+          "display_type": null,
+          "max_value": null,
+          "value": "White"
+        },
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "NFTee Designer"
+        },
+        {
+          "trait_type": "Design Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Original"
+        },
+        {
+          "trait_type": "Minted Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025-06-15"
+        },
+        {
+          "trait_type": "Physical Item",
+          "display_type": null,
+          "max_value": null,
+          "value": "T-Shirt"
+        },
+        {
+          "trait_type": "Design Category",
+          "display_type": null,
+          "max_value": null,
+          "value": "Custom"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "83719127823154478813087652403694105684389754034039614179681130532170126840148",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "i.goya.nft",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/420f8b07d5adc40b318d5876e724fd/fb420f8b07d5adc40b318d5876e724fd.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/420f8b07d5adc40b318d5876e724fd/fb420f8b07d5adc40b318d5876e724fd.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/83719127823154478813087652403694105684389754034039614179681130532170126840148",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/83719127823154478813087652403694105684389754034039614179681130532170126840148",
+      "updated_at": "2026-12-01T22:48:15.885712",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "subdomain"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "3"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "nft"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "6"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1599",
+      "collection": "doodles-polygon-official",
+      "contract": "0x86e51ecffd9dd3392ae93c2c338004e50a41013c",
+      "token_standard": "erc721",
+      "name": "Doodle #1599",
+      "description": "\n\n A community-driven collectibles project featuring art by Burnt Toast. [Doodles](https://opensea.io/collection/doodles-official) come in a joyful range of colors, traits and sizes with a collection size of 10,000. \n\n Powered by [Polygon](https://polygonscan.com/address/0x86e51ECfFd9dD3392AE93c2c338004E50A41013C) ",
+      "image_url": "https://i2c.seadn.io/polygon/0x86e51ecffd9dd3392ae93c2c338004e50a41013c/ff346e88b51006a9ebad61db7d422c/1fff346e88b51006a9ebad61db7d422c.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x86e51ecffd9dd3392ae93c2c338004e50a41013c/ff346e88b51006a9ebad61db7d422c/1fff346e88b51006a9ebad61db7d422c.png",
+      "display_animation_url": null,
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmTEAJVSxrLyr2tiP3MCfdKSCF2vaLTEa6B3codm9rnQxV",
+      "opensea_url": "https://opensea.io/assets/polygon/0x86e51ecffd9dd3392ae93c2c338004e50a41013c/1599",
+      "updated_at": "2026-12-01T22:48:15.885717",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmQJmDcJMbAvLydSC4zNGz31Xi93qW9NPagwDF3jaU8VW3",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "body",
+          "display_type": null,
+          "max_value": null,
+          "value": "light blue puffer"
+        },
+        {
+          "trait_type": "face",
+          "display_type": null,
+          "max_value": null,
+          "value": "in love"
+        },
+        {
+          "trait_type": "hair",
+          "display_type": null,
+          "max_value": null,
+          "value": "yellow toque"
+        },
+        {
+          "trait_type": "head",
+          "display_type": null,
+          "max_value": null,
+          "value": "med"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "gradient 3"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "7349",
+      "collection": "space-doodles-polygon",
+      "contract": "0xec0a47e8012e4888aba4bd020e83d79939696aee",
+      "token_standard": "erc721",
+      "name": "Space Doodle #9886",
+      "description": "\n\n [Space Doodles](https://opensea.io/collection/space-doodles-official) are spaceships for your Doodle. Each Doodle in the original collection of 10,000 can launch their own personal spaceship that is generated from over 200 audio-visual traits and on-chain stats. \n\n Powered by [Polygon](https://polygonscan.com/address/0xEc0A47E8012E4888abA4Bd020e83d79939696aEE) ",
+      "image_url": "https://i2c.seadn.io/polygon/0xec0a47e8012e4888aba4bd020e83d79939696aee/8a3c5a5f00e248267b0d0e2cee505a/448a3c5a5f00e248267b0d0e2cee505a.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xec0a47e8012e4888aba4bd020e83d79939696aee/8a3c5a5f00e248267b0d0e2cee505a/448a3c5a5f00e248267b0d0e2cee505a.png",
+      "display_animation_url": "https://raw2.seadn.io/polygon/0xec0a47e8012e4888aba4bd020e83d79939696aee/5b3adcba58f72e01180bfac934708d/995b3adcba58f72e01180bfac934708d.mov",
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmPjhW8h28kqt8csyNn1BJeELMS47bN8EbepHSChTix1hw",
+      "opensea_url": "https://opensea.io/assets/polygon/0xec0a47e8012e4888aba4bd020e83d79939696aee/7349",
+      "updated_at": "2026-12-01T22:48:15.885723",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmYjcCXwoH1eR89jUriVnLdwaGJLS5KGsQ7Wn6RGUk3hTs",
+      "original_animation_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmTp6yeLuqsuMcJxWFoWqcWyvmQo1jmWsY8Qi77taF3LS2",
+      "traits": [
+        {
+          "trait_type": "rank",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        },
+        {
+          "trait_type": "sector",
+          "display_type": null,
+          "max_value": null,
+          "value": "gradient"
+        },
+        {
+          "trait_type": "stamina",
+          "display_type": null,
+          "max_value": null,
+          "value": "2"
+        },
+        {
+          "trait_type": "spaceship",
+          "display_type": null,
+          "max_value": null,
+          "value": "wanderer mk4"
+        },
+        {
+          "trait_type": "vibe captaining",
+          "display_type": null,
+          "max_value": null,
+          "value": "4"
+        },
+        {
+          "trait_type": "piloting ability",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        },
+        {
+          "trait_type": "bladder management",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        },
+        {
+          "trait_type": "nearest planet type",
+          "display_type": null,
+          "max_value": null,
+          "value": "bulbous"
+        },
+        {
+          "trait_type": "mechanical knowledge",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "8811",
+      "collection": "pudgypenguins-polygon",
+      "contract": "0x40c794ffad47005b1fbc193a0a5d20fc9ebf77c7",
+      "token_standard": "erc721",
+      "name": "Pudgy Penguin #8810",
+      "description": "\n\n A collection 8888 Cute Chubby Pudgy Penquins - (Polygon) sliding around on the freezing [POL blockchain](https://polygonscan.com/address/0x40c794FfAd47005B1fBc193a0a5D20FC9Ebf77C7).",
+      "image_url": "https://i2c.seadn.io/polygon/0x40c794ffad47005b1fbc193a0a5d20fc9ebf77c7/31af91a4a884623a13206e1eaed5db/d931af91a4a884623a13206e1eaed5db.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x40c794ffad47005b1fbc193a0a5d20fc9ebf77c7/31af91a4a884623a13206e1eaed5db/d931af91a4a884623a13206e1eaed5db.png",
+      "display_animation_url": null,
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmYvFMPH2zLkBEHmeHfNRuZgRr9dD9sV9VM9uWL78s6Jbt",
+      "opensea_url": "https://opensea.io/assets/polygon/0x40c794ffad47005b1fbc193a0a5d20fc9ebf77c7/8811",
+      "updated_at": "2026-12-01T22:48:15.885728",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmepVT54w99iZe8NuRNZ4VzEP24x8WPDLRSiur427u92YT",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Body",
+          "display_type": null,
+          "max_value": null,
+          "value": "Poncho"
+        },
+        {
+          "trait_type": "Face",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cross Eyed"
+        },
+        {
+          "trait_type": "Head",
+          "display_type": null,
+          "max_value": null,
+          "value": "Durag Blue"
+        },
+        {
+          "trait_type": "Skin",
+          "display_type": null,
+          "max_value": null,
+          "value": "Baby Pink"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Beige"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "38978199112050153712006560739074441216220021999001198919770282191628278159244",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "ai.hotel.nft",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/8539a559de4b12c14961082c349712/998539a559de4b12c14961082c349712.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/8539a559de4b12c14961082c349712/998539a559de4b12c14961082c349712.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/38978199112050153712006560739074441216220021999001198919770282191628278159244",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/38978199112050153712006560739074441216220021999001198919770282191628278159244",
+      "updated_at": "2026-12-01T22:48:15.885733",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "subdomain"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "3"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "nft"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "8"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "9884",
+      "collection": "jirasan-polygon",
+      "contract": "0xb4ed9ca513b250b7e558f408593b635b15bb4dfa",
+      "token_standard": "erc721",
+      "name": "Jirasan #9884",
+      "description": "\n\n A collection of 10,000 NFTs.\n\nPowered by [Polygon](https://polygonscan.com/address/0xB4ED9cA513b250B7e558F408593B635b15bB4dfA)",
+      "image_url": "https://i2c.seadn.io/polygon/0xb4ed9ca513b250b7e558f408593b635b15bb4dfa/2302fc0a5f8a32e5fb21ab137c0f33/b92302fc0a5f8a32e5fb21ab137c0f33.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xb4ed9ca513b250b7e558f408593b635b15bb4dfa/2302fc0a5f8a32e5fb21ab137c0f33/b92302fc0a5f8a32e5fb21ab137c0f33.png",
+      "display_animation_url": null,
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmNSh3xTXDzG9PjKTNkJmETE89dugLVZGeP3UVFc8R1vJd",
+      "opensea_url": "https://opensea.io/assets/polygon/0xb4ed9ca513b250b7e558f408593b635b15bb4dfa/9884",
+      "updated_at": "2026-12-01T22:48:15.885738",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmeNcbD5kp1kXkTKic57qpr97ZQeVeecckQ2C4ppdsCRvs",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Body",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mecha"
+        },
+        {
+          "trait_type": "Gender",
+          "display_type": null,
+          "max_value": null,
+          "value": "Male"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Uncommon"
+        },
+        {
+          "trait_type": "Special",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Crimson Pragmatism Suit"
+        },
+        {
+          "trait_type": "Eye Trait",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Red"
+        },
+        {
+          "trait_type": "Expression",
+          "display_type": null,
+          "max_value": null,
+          "value": "Steadfast"
+        },
+        {
+          "trait_type": "Hair Trait",
+          "display_type": null,
+          "max_value": null,
+          "value": "Green Tousle"
+        },
+        {
+          "trait_type": "Mouth Trait",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Skin Colour",
+          "display_type": null,
+          "max_value": null,
+          "value": "Scorched Scarlet"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "9015",
+      "collection": "azuki-polygon-official",
+      "contract": "0xbb524ebeb2579c3029b5d3e855ce3b8800110562",
+      "token_standard": "erc721",
+      "name": "Azuki #9015",
+      "description": "\n\n Powered by [Polygon](https://polygonscan.com/address/0xBb524EBeb2579C3029b5d3e855CE3b8800110562) ",
+      "image_url": "https://i2c.seadn.io/polygon/0xbb524ebeb2579c3029b5d3e855ce3b8800110562/767ae6c33bd4f27114888018f99ab0/a2767ae6c33bd4f27114888018f99ab0.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xbb524ebeb2579c3029b5d3e855ce3b8800110562/767ae6c33bd4f27114888018f99ab0/a2767ae6c33bd4f27114888018f99ab0.png",
+      "display_animation_url": null,
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmQWnks5Kqeu6bqRpSAMfdR3cWFUHbJeMsktNSu2WE4oLU",
+      "opensea_url": "https://opensea.io/assets/polygon/0xbb524ebeb2579c3029b5d3e855ce3b8800110562/9015",
+      "updated_at": "2026-12-01T22:48:15.885743",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmWukjN7RCzfWjjSZsSQf7XEDwYC9R9zBd9h32PyNQmYeo",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Joyful"
+        },
+        {
+          "trait_type": "Hair",
+          "display_type": null,
+          "max_value": null,
+          "value": "Maroon Ponytail"
+        },
+        {
+          "trait_type": "Neck",
+          "display_type": null,
+          "max_value": null,
+          "value": "Contract Tattoo"
+        },
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Human"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "Smirk"
+        },
+        {
+          "trait_type": "Clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Bandage Top"
+        },
+        {
+          "trait_type": "Headgear",
+          "display_type": null,
+          "max_value": null,
+          "value": "Beret"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Off White D"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "925",
+      "collection": "chess-gray-matter",
+      "contract": "0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6",
+      "token_standard": "erc721",
+      "name": "Zdenko Kozul <Black> VS <White> Ori Kobo  (Game #1025)",
+      "description": " 2023.09.10 - Epic Battle Live Chess in Chess.com with at least one GM (Grand Master) Zdenko Kozul (blefer66) (Black)&(White) Ori Kobo (OK97)  ",
+      "image_url": "https://i2c.seadn.io/polygon/0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6/76bca0fce7dcf4fdd8860e6d0dc608/6376bca0fce7dcf4fdd8860e6d0dc608.gif",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6/76bca0fce7dcf4fdd8860e6d0dc608/6376bca0fce7dcf4fdd8860e6d0dc608.gif",
+      "display_animation_url": null,
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmeDj3h2xnxFT6jhc3Lr85gXQ7UnbFanuABkxnb1w7NpJb",
+      "opensea_url": "https://opensea.io/assets/polygon/0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6/925",
+      "updated_at": "2026-12-01T22:48:15.885748",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmZX8JqVK7W5iC7BU69z4GcunNHgCCwZfNTgpdn3pMZS5q",
+      "original_animation_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmaTXhG7xNKRgiynWANqVfByqc6Ci5T6ULAFceGKE1M3Du",
+      "traits": [
+        {
+          "trait_type": "Site",
+          "display_type": null,
+          "max_value": null,
+          "value": "Chess.com"
+        },
+        {
+          "trait_type": "Event",
+          "display_type": null,
+          "max_value": null,
+          "value": "Live Chess"
+        },
+        {
+          "trait_type": "Sound",
+          "display_type": null,
+          "max_value": null,
+          "value": "Soma FM Synphaera Radio"
+        },
+        {
+          "trait_type": "Date Game",
+          "display_type": null,
+          "max_value": null,
+          "value": "2023.09.10"
+        },
+        {
+          "trait_type": "Black player name",
+          "display_type": null,
+          "max_value": null,
+          "value": "Zdenko Kozul"
+        },
+        {
+          "trait_type": "White player name",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ori Kobo"
+        },
+        {
+          "trait_type": "Universal Date&Time creation",
+          "display_type": null,
+          "max_value": null,
+          "value": "Thu Mar  6 23:47:49 UTC 2025"
+        },
+        {
+          "trait_type": "Black player username Chess.com",
+          "display_type": null,
+          "max_value": null,
+          "value": "blefer66"
+        },
+        {
+          "trait_type": "White player username Chess.com",
+          "display_type": null,
+          "max_value": null,
+          "value": "OK97"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10006",
+      "collection": "mfers-polygon-official",
+      "contract": "0xebe7c3657953f8a27d8e9671de6937f70e689a16",
+      "token_standard": "erc721",
+      "name": "mfer #9987",
+      "description": "\n\n mfers by sartoshi \n\nPowered by [Polygon](https://polygonscan.com/address/0xeBe7c3657953f8a27d8e9671DE6937F70e689a16) ",
+      "image_url": "https://i2c.seadn.io/polygon/0xebe7c3657953f8a27d8e9671de6937f70e689a16/a9ad43554c114a477d6e74f8ffa54b/a8a9ad43554c114a477d6e74f8ffa54b.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0xebe7c3657953f8a27d8e9671de6937f70e689a16/a9ad43554c114a477d6e74f8ffa54b/a8a9ad43554c114a477d6e74f8ffa54b.png",
+      "display_animation_url": null,
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmNbr9t1T9UiTRARNDRywaTuHQdVLPvLZ6zaEXU2T8yHky",
+      "opensea_url": "https://opensea.io/assets/polygon/0xebe7c3657953f8a27d8e9671de6937f70e689a16/10006",
+      "updated_at": "2026-12-01T22:48:15.885754",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmcUKRBft7xjdnUmKcVivPsS17bQBRRorF7tWFe7SyotEF",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "4",
+          "display_type": null,
+          "max_value": null,
+          "value": "sub red"
+        },
+        {
+          "trait_type": "eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "shades"
+        },
+        {
+          "trait_type": "type",
+          "display_type": null,
+          "max_value": null,
+          "value": "charcoal mfer"
+        },
+        {
+          "trait_type": "mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "smile"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "yellow"
+        },
+        {
+          "trait_type": "headphones",
+          "display_type": null,
+          "max_value": null,
+          "value": "black headphones"
+        },
+        {
+          "trait_type": "short hair",
+          "display_type": null,
+          "max_value": null,
+          "value": "mohawk red"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "88963338245451654203067199778962131983212296123810662001379072216421255386886",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "hot.hotel.bitcoin",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/f0dfda21ad4902db3de4e4dd5d5517/eaf0dfda21ad4902db3de4e4dd5d5517.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/f0dfda21ad4902db3de4e4dd5d5517/eaf0dfda21ad4902db3de4e4dd5d5517.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/88963338245451654203067199778962131983212296123810662001379072216421255386886",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/88963338245451654203067199778962131983212296123810662001379072216421255386886",
+      "updated_at": "2026-12-01T22:48:15.885760",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "subdomain"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "3"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "bitcoin"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "9"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "107246951000509996051177552970818740565757190503165712018432086542966000322399",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "eth.doctor.nft",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.\nhttps://gateway.pinata.cloud/ipfs/QmTjzWbKYcaWMyyPUmA9qptymd6vCKZZZJqB5S8ZQyNiZY",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/a46084b31a36ad8c579bcc95b0ccc6/33a46084b31a36ad8c579bcc95b0ccc6.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/a46084b31a36ad8c579bcc95b0ccc6/33a46084b31a36ad8c579bcc95b0ccc6.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/107246951000509996051177552970818740565757190503165712018432086542966000322399",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/107246951000509996051177552970818740565757190503165712018432086542966000322399",
+      "updated_at": "2026-12-01T22:48:15.885766",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "subdomain"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "3"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "nft"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "10"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "81813028539522554883828205287749401363414404591742669196556355794894362104040",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "thai.food.wallet",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/39d6965727fe2f943193db8d05d13e/4c39d6965727fe2f943193db8d05d13e.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/39d6965727fe2f943193db8d05d13e/4c39d6965727fe2f943193db8d05d13e.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/81813028539522554883828205287749401363414404591742669196556355794894362104040",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/81813028539522554883828205287749401363414404591742669196556355794894362104040",
+      "updated_at": "2026-12-01T22:48:15.885821",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.unstoppabledomains.com/metadata/image-src/thai.food.wallet.svg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "subdomain"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "3"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "wallet"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "9"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "91947803545884627677381341610888238638995277014251856998999502604467007504817",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "bangkok.hotel.wallet",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/5babe3abe5e776f918d3eea5530802/fd5babe3abe5e776f918d3eea5530802.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/5babe3abe5e776f918d3eea5530802/fd5babe3abe5e776f918d3eea5530802.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/91947803545884627677381341610888238638995277014251856998999502604467007504817",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/91947803545884627677381341610888238638995277014251856998999502604467007504817",
+      "updated_at": "2026-12-01T22:48:15.885830",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "subdomain"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "3"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "wallet"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "13"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "987",
+      "collection": "chess-gray-matter",
+      "contract": "0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6",
+      "token_standard": "erc721",
+      "name": "Hoang Thong Tu <Black> VS <White> wolfbewwi  (Game #1129)",
+      "description": " 2020.01.21 - Epic Battle Live Chess in Chess.com with at least one GM (Grand Master) Hoang Thong Tu (NguyenXi) (Black)&(White) wolfbewwi (WolfBewwi)  ",
+      "image_url": "https://i2c.seadn.io/polygon/0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6/507948e1b048c7828a2273d36be0b1/c2507948e1b048c7828a2273d36be0b1.gif",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6/507948e1b048c7828a2273d36be0b1/c2507948e1b048c7828a2273d36be0b1.gif",
+      "display_animation_url": null,
+      "metadata_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmPnXuR1QyQLq7rZyQ2BJjhgDv2vrRcgcJixbMTtkwqCJC",
+      "opensea_url": "https://opensea.io/assets/polygon/0x3701dcc7f25b5d9e3d236aff7b7077ac876b3fa6/987",
+      "updated_at": "2026-12-01T22:48:15.885837",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmdYEHJfGymAfCKty4tqiV1yQHq91ja7zjPnu1TPMPo8Zk",
+      "original_animation_url": "https://teenage-white-rooster.myfilebase.com/ipfs/QmPT7SK3U5mtnCSPKbndQkWXt7w6ko1vCXk2u1NhT76u6X",
+      "traits": [
+        {
+          "trait_type": "Site",
+          "display_type": null,
+          "max_value": null,
+          "value": "Chess.com"
+        },
+        {
+          "trait_type": "Event",
+          "display_type": null,
+          "max_value": null,
+          "value": "Live Chess"
+        },
+        {
+          "trait_type": "Sound",
+          "display_type": null,
+          "max_value": null,
+          "value": "313.FM Detroit"
+        },
+        {
+          "trait_type": "Date Game",
+          "display_type": null,
+          "max_value": null,
+          "value": "2020.01.21"
+        },
+        {
+          "trait_type": "Black player name",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hoang Thong Tu"
+        },
+        {
+          "trait_type": "White player name",
+          "display_type": null,
+          "max_value": null,
+          "value": "wolfbewwi"
+        },
+        {
+          "trait_type": "Universal Date&Time creation",
+          "display_type": null,
+          "max_value": null,
+          "value": "Sat Mar  8 07:31:26 UTC 2025"
+        },
+        {
+          "trait_type": "Black player username Chess.com",
+          "display_type": null,
+          "max_value": null,
+          "value": "NguyenXi"
+        },
+        {
+          "trait_type": "White player username Chess.com",
+          "display_type": null,
+          "max_value": null,
+          "value": "WolfBewwi"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "113632812012745177506396759410563694829906506111638971510985153927220488568833",
+      "collection": "untitled-collection-291355697",
+      "contract": "0x2953399124f0cbb46d2cbacd8a89cf0599974963",
+      "token_standard": "erc1155",
+      "name": "F#CK PUTIN",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/8a84d49a1c512af42d00807f70248f/ed8a84d49a1c512af42d00807f70248f.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/8a84d49a1c512af42d00807f70248f/ed8a84d49a1c512af42d00807f70248f.png",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/113632812012745177506396759410563694829906506111638971510985153927220488568833",
+      "updated_at": "2026-12-01T22:48:15.885843",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://raw2.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/8a84d49a1c512af42d00807f70248f/ed8a84d49a1c512af42d00807f70248f.png",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "136318",
+      "collection": "galxe-holiday-2022",
+      "contract": "0x6c97ef47d60b35f858ad04c4b4f649747e00a417",
+      "token_standard": "erc721",
+      "name": "#3 Holiday Tree",
+      "description": " Minted by Galxe Campaign: Night 1 - Galxe Holiday Celebration",
+      "image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/12a455e4726521740534f3e50500bf/ea12a455e4726521740534f3e50500bf.mp4",
+      "display_image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/12a455e4726521740534f3e50500bf/ea12a455e4726521740534f3e50500bf.mp4",
+      "display_animation_url": null,
+      "metadata_url": "https://graphigo.prd.galaxy.eco/metadata/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/136318.json",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/136318",
+      "updated_at": "2026-12-01T22:48:15.885849",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn-2.galxe.com/galaxy/images/galxe/1670424759210043674.mp4",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "birthday",
+          "display_type": null,
+          "max_value": null,
+          "value": "1671077200"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "137120",
+      "collection": "galxe-holiday-2022",
+      "contract": "0x6c97ef47d60b35f858ad04c4b4f649747e00a417",
+      "token_standard": "erc721",
+      "name": "#2 Stocking",
+      "description": " Minted by Galxe Campaign: Night 2 - Galxe Holiday Celebration with Flow Carbon",
+      "image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/74683a751c63a507406ddb242d3ec5/ee74683a751c63a507406ddb242d3ec5.mp4",
+      "display_image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/74683a751c63a507406ddb242d3ec5/ee74683a751c63a507406ddb242d3ec5.mp4",
+      "display_animation_url": null,
+      "metadata_url": "https://graphigo.prd.galaxy.eco/metadata/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/137120.json",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/137120",
+      "updated_at": "2026-12-01T22:48:15.885855",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn-2.galxe.com/galaxy/images/galxe/1670825782005035993.mp4",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "birthday",
+          "display_type": null,
+          "max_value": null,
+          "value": "1671078091"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "135220",
+      "collection": "galxe-holiday-2022",
+      "contract": "0x6c97ef47d60b35f858ad04c4b4f649747e00a417",
+      "token_standard": "erc721",
+      "name": "#9 Pie",
+      "description": " Minted by Galxe Campaign: Night 3 - Galxe Holiday Celebration with SPACE ID",
+      "image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/19cc8af126f8bee13e43b42b5318a2/a219cc8af126f8bee13e43b42b5318a2.mp4",
+      "display_image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/19cc8af126f8bee13e43b42b5318a2/a219cc8af126f8bee13e43b42b5318a2.mp4",
+      "display_animation_url": null,
+      "metadata_url": "https://graphigo.prd.galaxy.eco/metadata/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/135220.json",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/135220",
+      "updated_at": "2026-12-01T22:48:15.885861",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn-2.galxe.com/galaxy/images/galxe/1670846924406550606.mp4",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "birthday",
+          "display_type": null,
+          "max_value": null,
+          "value": "1671075812"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "137097",
+      "collection": "galxe-holiday-2022",
+      "contract": "0x6c97ef47d60b35f858ad04c4b4f649747e00a417",
+      "token_standard": "erc721",
+      "name": "#11 Fruit Cake",
+      "description": " Minted by Galxe Campaign: Night 1 - Galxe Holiday Celebration",
+      "image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/05512abcb9ca797dbf4c3f108b65f9/a805512abcb9ca797dbf4c3f108b65f9.mp4",
+      "display_image_url": "https://raw2.seadn.io/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/05512abcb9ca797dbf4c3f108b65f9/a805512abcb9ca797dbf4c3f108b65f9.mp4",
+      "display_animation_url": null,
+      "metadata_url": "https://graphigo.prd.galaxy.eco/metadata/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/137097.json",
+      "opensea_url": "https://opensea.io/assets/polygon/0x6c97ef47d60b35f858ad04c4b4f649747e00a417/137097",
+      "updated_at": "2026-12-01T22:48:15.885867",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn-2.galxe.com/galaxy/images/galxe/1670425014149004845.mp4",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "birthday",
+          "display_type": null,
+          "max_value": null,
+          "value": "1671078062"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "25388429571187189400142896144030193801342767201083735738326485251909132222465",
+      "collection": "untitled-collection-62535198-nQd9e5buAu",
+      "contract": "0x2953399124f0cbb46d2cbacd8a89cf0599974963",
+      "token_standard": "erc1155",
+      "name": "red tesla",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/ba5f9e160c5ea0317ee167d6198c01/b0ba5f9e160c5ea0317ee167d6198c01.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/ba5f9e160c5ea0317ee167d6198c01/b0ba5f9e160c5ea0317ee167d6198c01.png",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/25388429571187189400142896144030193801342767201083735738326485251909132222465",
+      "updated_at": "2026-12-01T22:48:15.885872",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://raw2.seadn.io/polygon/0x2953399124f0cbb46d2cbacd8a89cf0599974963/ba5f9e160c5ea0317ee167d6198c01/b0ba5f9e160c5ea0317ee167d6198c01.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "up",
+          "display_type": null,
+          "max_value": "2.0",
+          "value": "1"
+        },
+        {
+          "trait_type": "red",
+          "display_type": null,
+          "max_value": null,
+          "value": "iron"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "3509",
+      "collection": "btc-cats-x",
+      "contract": "0x2a5bb1b32797564abab8c9a35182ee5674dcf95f",
+      "token_standard": "erc721",
+      "name": "BTC Cats X 3509",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/matic/0x2a5bb1b32797564abab8c9a35182ee5674dcf95f/46cdffe8ab0c03b82827284780c647a8.jpeg",
+      "display_image_url": "https://i2c.seadn.io/matic/0x2a5bb1b32797564abab8c9a35182ee5674dcf95f/46cdffe8ab0c03b82827284780c647a8.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeieivkymf2khv23el7wjnaxbalmddxvqwnsozi6vyqqhhwwvo5deyu/3509.json",
+      "opensea_url": "https://opensea.io/assets/polygon/0x2a5bb1b32797564abab8c9a35182ee5674dcf95f/3509",
+      "updated_at": "2026-12-01T22:48:15.885884",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "2389779018981204641327825109106358232405498252095702550120917545045752166271",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "fortisoeconomia.wallet",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/a6fc817b0f6e9291aa7bb7100a0894/62a6fc817b0f6e9291aa7bb7100a0894.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/a6fc817b0f6e9291aa7bb7100a0894/62a6fc817b0f6e9291aa7bb7100a0894.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/2389779018981204641327825109106358232405498252095702550120917545045752166271",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/2389779018981204641327825109106358232405498252095702550120917545045752166271",
+      "updated_at": "2026-12-01T22:48:15.885890",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "standard"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "2"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "wallet"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "15"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        },
+        {
+          "trait_type": "Purchase Price (USD)",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "20"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "132",
+      "collection": "eternal-valentine-cards",
+      "contract": "0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb",
+      "token_standard": "erc721",
+      "name": "Eternal Cards #132",
+      "description": "An immutable Valentine's Day Card NFT.",
+      "image_url": "https://raw2.seadn.io/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/df58929e76bb143eb5fa636fa6c247/87df58929e76bb143eb5fa636fa6c247.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/df58929e76bb143eb5fa636fa6c247/87df58929e76bb143eb5fa636fa6c247.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/132",
+      "updated_at": "2026-12-01T22:48:15.885897",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Text",
+          "display_type": null,
+          "max_value": null,
+          "value": "Our love is going to the moon"
+        },
+        {
+          "trait_type": "Sender",
+          "display_type": null,
+          "max_value": null,
+          "value": "0xd95ad26e9e39107b432329bd6befb720f1fbb3dd"
+        },
+        {
+          "trait_type": "Message",
+          "display_type": null,
+          "max_value": null,
+          "value": "In awe of the massive impact you have!"
+        },
+        {
+          "trait_type": "Mint Year",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Blue"
+        },
+        {
+          "trait_type": "Illustration",
+          "display_type": null,
+          "max_value": null,
+          "value": "Welcome to Antarctica"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "14",
+      "collection": "eternal-valentine-cards",
+      "contract": "0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb",
+      "token_standard": "erc721",
+      "name": "Eternal Cards #14",
+      "description": "An immutable Valentine's Day Card NFT.",
+      "image_url": "https://raw2.seadn.io/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/f59ca7be162c7f85e9e8914082188e/e7f59ca7be162c7f85e9e8914082188e.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/f59ca7be162c7f85e9e8914082188e/e7f59ca7be162c7f85e9e8914082188e.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/14",
+      "updated_at": "2026-12-01T22:48:15.885904",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Text",
+          "display_type": null,
+          "max_value": null,
+          "value": "You're my Non-Fungible Valentine"
+        },
+        {
+          "trait_type": "Sender",
+          "display_type": null,
+          "max_value": null,
+          "value": "0xd95ad26e9e39107b432329bd6befb720f1fbb3dd"
+        },
+        {
+          "trait_type": "Message",
+          "display_type": null,
+          "max_value": null,
+          "value": "Thanks for making the L1 that made this possible!"
+        },
+        {
+          "trait_type": "Mint Year",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Peach"
+        },
+        {
+          "trait_type": "Illustration",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rabbit on the Moon"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "9",
+      "collection": "eternal-valentine-cards",
+      "contract": "0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb",
+      "token_standard": "erc721",
+      "name": "Eternal Cards #9",
+      "description": "An immutable Valentine's Day Card NFT.",
+      "image_url": "https://raw2.seadn.io/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/cbf940afa89e4d7632c86091a88e8b/dacbf940afa89e4d7632c86091a88e8b.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/cbf940afa89e4d7632c86091a88e8b/dacbf940afa89e4d7632c86091a88e8b.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/polygon/0xc82ce02df7d108d3a7d260b45aa69e9ec4013ceb/9",
+      "updated_at": "2026-12-01T22:48:15.885910",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Text",
+          "display_type": null,
+          "max_value": null,
+          "value": "You're my pump during the dip"
+        },
+        {
+          "trait_type": "Sender",
+          "display_type": null,
+          "max_value": null,
+          "value": "0xd95ad26e9e39107b432329bd6befb720f1fbb3dd"
+        },
+        {
+          "trait_type": "Mint Year",
+          "display_type": null,
+          "max_value": null,
+          "value": "2025"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Purple"
+        },
+        {
+          "trait_type": "Illustration",
+          "display_type": null,
+          "max_value": null,
+          "value": "Welcome to Antarctica"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "834",
+      "collection": "slothy-tribe",
+      "contract": "0x62514dae77e1627b7d54d79f10f27bbe19d43c9a",
+      "token_standard": "erc721",
+      "name": "SLOTRIBE834",
+      "description": "\ud83c\udf3f The Slothy Friends \ud83c\udf3f\nIn the verdant heart of a hidden grove, dwell the Slothy Friends\u2014a tribe of timeless grace. Crowned with plumes of heaven\u2019s hues, each one carries a tale whispered by the leaves. Though their movements are slow, their spirits soar, weaving songs from the stars and secrets of the soil.\nNature\u2019s children, they gather the wisdom of the world, crafting visions upon bark and feather. Their art, like living light, spreads peace and eternal beauty to all who behold it. \ud83c\udf1f\n\u2728 Step into the world of the Slothy Friends and experience the magic of their eternal art. \u2728",
+      "image_url": "https://i2c.seadn.io/polygon/0x62514dae77e1627b7d54d79f10f27bbe19d43c9a/61196f0ab8ad7b6b73f8a5739c6f1b/b461196f0ab8ad7b6b73f8a5739c6f1b.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x62514dae77e1627b7d54d79f10f27bbe19d43c9a/61196f0ab8ad7b6b73f8a5739c6f1b/b461196f0ab8ad7b6b73f8a5739c6f1b.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeidgjyx2t6tloghkvuopwtrty67mb3bp22l4fydnb3onjyme76bcki/834",
+      "opensea_url": "https://opensea.io/assets/polygon/0x62514dae77e1627b7d54d79f10f27bbe19d43c9a/834",
+      "updated_at": "2026-12-01T22:48:15.885916",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "body",
+          "display_type": null,
+          "max_value": null,
+          "value": "cute"
+        },
+        {
+          "trait_type": "hand",
+          "display_type": null,
+          "max_value": null,
+          "value": "feather 1"
+        },
+        {
+          "trait_type": "beard",
+          "display_type": null,
+          "max_value": null,
+          "value": "no beard"
+        },
+        {
+          "trait_type": "legend",
+          "display_type": null,
+          "max_value": null,
+          "value": "Tharvos, the Sentinel"
+        },
+        {
+          "trait_type": "quiver",
+          "display_type": null,
+          "max_value": null,
+          "value": "quiver 2"
+        },
+        {
+          "trait_type": "vector",
+          "display_type": null,
+          "max_value": null,
+          "value": "vector 5"
+        },
+        {
+          "trait_type": "costume",
+          "display_type": null,
+          "max_value": null,
+          "value": "costume 11"
+        },
+        {
+          "trait_type": "texture",
+          "display_type": null,
+          "max_value": null,
+          "value": "no texture"
+        },
+        {
+          "trait_type": "headdress",
+          "display_type": null,
+          "max_value": null,
+          "value": "headdress 10"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "brown 3"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "26962",
+      "collection": "reddit-rabbids-x-reddit-collectible-avatars",
+      "contract": "0x5066c0934632bcc2902d139d7c875cbd295429f8",
+      "token_standard": "erc1155",
+      "name": "Ninja Rabbid #26963",
+      "description": "Highly trained in the art of wielding plunger nunchucks.\n\nThis Collectible Avatar was created for Reddit Rabbids. If you purchased this Collectible Avatar and want to connect it to your Reddit account, [visit Reddit to make it your avatar.](https://reddit.com/avatar/nft/polygon/5066c0934632bcc2902d139d7c875cbd295429f8/26962?action=import)\n\n[Learn More About Collectible Avatars on Reddit.](https://reddithelp.com/hc/en-us/articles/6213835889044)\n\n[View the Previews Terms.](https://www.redditinc.com/policies/previews-terms)",
+      "image_url": "https://i2c.seadn.io/polygon/0x5066c0934632bcc2902d139d7c875cbd295429f8/d258d98a3f939898f61d3b188218fe/92d258d98a3f939898f61d3b188218fe.png",
+      "display_image_url": "https://i2c.seadn.io/polygon/0x5066c0934632bcc2902d139d7c875cbd295429f8/d258d98a3f939898f61d3b188218fe/92d258d98a3f939898f61d3b188218fe.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmRALjwtXh9nondScf1ktiemnorDzaCSUohPJSWu8BxGHz/26962.json",
+      "opensea_url": "https://opensea.io/assets/polygon/0x5066c0934632bcc2902d139d7c875cbd295429f8/26962",
+      "updated_at": "2026-12-01T22:48:15.885922",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": "WyIyMDI1LTAxLTE4VDE1OjI3OjA5WiIsImM3OWM5ZjM4LTczZDctMzUyMi1hMWI3LTNiNzg4Mjk1Nzc4ZCJd"
+}

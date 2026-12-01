@@ -1,0 +1,59 @@
+{
+  "nfts": [
+    {
+      "identifier": "700",
+      "collection": "happy-animals-ethereum-edition",
+      "contract": "0x79a88e55a3c5345794999c5a36cac0f74766329b",
+      "token_standard": "erc721",
+      "name": "Happy Cat #0700 (Ethereum)",
+      "description": "Discover the Happy Cat, part of the HAPPY ANIMALS Ethereum digital art collection. This NFT features animal-inspired collectible artwork.",
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeihhsctw5u7wfevb3w6k6kv2f4bu5rlqq23yseqhtqrkym3volpnp4/0700.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x79a88e55a3c5345794999c5a36cac0f74766329b/700",
+      "updated_at": "2026-12-01T22:48:15.157501",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Family",
+          "display_type": null,
+          "max_value": null,
+          "value": "Felidae"
+        },
+        {
+          "trait_type": "Scarcity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Least Concern"
+        },
+        {
+          "trait_type": "Animal Name",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cat"
+        },
+        {
+          "trait_type": "Type of Animal",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mammal"
+        },
+        {
+          "trait_type": "Collection Number",
+          "display_type": null,
+          "max_value": null,
+          "value": "#021"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": null
+}

@@ -1,0 +1,1872 @@
+{
+  "nfts": [
+    {
+      "identifier": "15",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Age of Aquarius II",
+      "description": "Midjourney x Mosh\n\nFull moon airdrop to full moon token holders for beaver full moon.",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/2a91af4ee79e1bbad5f55bf0db3bd0/eb2a91af4ee79e1bbad5f55bf0db3bd0.gif",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/2a91af4ee79e1bbad5f55bf0db3bd0/eb2a91af4ee79e1bbad5f55bf0db3bd0.gif",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/T4KoBBNtyagI40UDdxVDGbBFzXOgoaWKjaGBSxB_9PQ",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/15",
+      "updated_at": "2026-12-01T22:48:16.131579",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/MuNrJUKrb5u3fl-LI0xHBP-sC2wuT_XFAFaa-6KjWTw",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "59",
+      "collection": "144-epunks",
+      "contract": "0xa77c599af693e3bf639a6e305db50e3a226b7c27",
+      "token_standard": "erc721",
+      "name": "e/1017",
+      "description": "E/PUNKS are ELEMENTS generated mosaics of the Sovpunk Collection",
+      "image_url": "https://i2c.seadn.io/base/0xa77c599af693e3bf639a6e305db50e3a226b7c27/d3d1738cfd6758a33aabaf4b87af16/33d3d1738cfd6758a33aabaf4b87af16.png",
+      "display_image_url": "https://i2c.seadn.io/base/0xa77c599af693e3bf639a6e305db50e3a226b7c27/d3d1738cfd6758a33aabaf4b87af16/33d3d1738cfd6758a33aabaf4b87af16.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/B9X3RCtJy2Xsn9_wuevC28VeD2-KNeHK8-jUbalLqZk/",
+      "opensea_url": "https://opensea.io/assets/base/0xa77c599af693e3bf639a6e305db50e3a226b7c27/59",
+      "updated_at": "2026-12-01T22:48:16.131595",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "ELEMENTS",
+          "display_type": null,
+          "max_value": null,
+          "value": "COWBOY"
+        },
+        {
+          "trait_type": "ELEMENTS",
+          "display_type": null,
+          "max_value": null,
+          "value": "EYEPATCH"
+        },
+        {
+          "trait_type": "ELEMENTS",
+          "display_type": null,
+          "max_value": null,
+          "value": "FRONT BEARD DARK"
+        },
+        {
+          "trait_type": "ELEMENTS",
+          "display_type": null,
+          "max_value": null,
+          "value": "KNIT CAP"
+        },
+        {
+          "trait_type": "ELEMENTS",
+          "display_type": null,
+          "max_value": null,
+          "value": "NORMAL BEARD"
+        },
+        {
+          "trait_type": "ELEMENTS",
+          "display_type": null,
+          "max_value": null,
+          "value": "PIPE"
+        },
+        {
+          "trait_type": "SKIN TONE",
+          "display_type": null,
+          "max_value": null,
+          "value": "NORMAL BEARD"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "14",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Hunter Moon 2026",
+      "description": "Painting x Midjourney\n\nFull Moon Token Holder's airdrop for Hunter Moon Full Moon 2026. Find out more at https://www.empresstrash.com/full-moon",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/3229485e409cfd1b05dbacb0f77f85/693229485e409cfd1b05dbacb0f77f85.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/3229485e409cfd1b05dbacb0f77f85/693229485e409cfd1b05dbacb0f77f85.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/SicRGW0GGLRj3mnB1ebRFwhovGi6ShVI_4tvwHdGpXE",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/14",
+      "updated_at": "2026-12-01T22:48:16.131600",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/xKwClPfqam_78RBpgWzhGGLqBjTVVKuHukE6vPXA1BU",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "13",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Don't Fear The Reaper (Version 2)",
+      "description": "painting x midjourney\n\nFull Moon airdrop for September 2026 Harvest Full Moon to Full Moon Token Holders.\n\nInformation about the collection: \n\nhttps://www.empresstrash.com/full-moon",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/dbc6a3965d6245b4b7803e3489e4ef/afdbc6a3965d6245b4b7803e3489e4ef.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/dbc6a3965d6245b4b7803e3489e4ef/afdbc6a3965d6245b4b7803e3489e4ef.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/4TAaWfERMI8ezxfYNtgRLV61TdleGnRwrSR6pUPokHQ",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/13",
+      "updated_at": "2026-12-01T22:48:16.131604",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/keISbF3WCpDPEL6VTGYloeWEZf60lsv5eU7fx-xLkuc",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "107956",
+      "collection": "lil-monos",
+      "contract": "0xda418908471675ef7d49fbbbce9a8dd096654fe8",
+      "token_standard": "erc721",
+      "name": "Lil Monos #107956",
+      "description": "Lil Monos is a collection of expressive portraits with layered progression from Level 0 to Level 16. Each portrait combines independently ranked visual traits. Level 16 portraits are unique 1/1 glow editions.",
+      "image_url": "https://raw2.seadn.io/base/0xda418908471675ef7d49fbbbce9a8dd096654fe8/bc99365f08b401a6136a2b409ca02c/d6bc99365f08b401a6136a2b409ca02c.svg",
+      "display_image_url": "https://raw2.seadn.io/base/0xda418908471675ef7d49fbbbce9a8dd096654fe8/bc99365f08b401a6136a2b409ca02c/d6bc99365f08b401a6136a2b409ca02c.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0xda418908471675ef7d49fbbbce9a8dd096654fe8/107956",
+      "updated_at": "2026-12-01T22:48:16.131611",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Eye Design NE4-2"
+        },
+        {
+          "trait_type": "Head",
+          "display_type": null,
+          "max_value": null,
+          "value": "Design H666-534"
+        },
+        {
+          "trait_type": "Tier",
+          "display_type": null,
+          "max_value": null,
+          "value": "V1"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Stage",
+          "display_type": null,
+          "max_value": null,
+          "value": "Origin"
+        },
+        {
+          "trait_type": "Outfit",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Palette",
+          "display_type": null,
+          "max_value": null,
+          "value": "Classic Black and White"
+        },
+        {
+          "trait_type": "Eyes Tier",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Head Tier",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Head Effect",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Palette Tier",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "0"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "12",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Quis ut Deus",
+      "description": "painting x midjourney\n\nAirdrop to Full Moon Token Holders on Partial Lunar Eclipse Full Moon August 2026",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/20e5c72c8e483f8ba50840688eee72/2420e5c72c8e483f8ba50840688eee72.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/20e5c72c8e483f8ba50840688eee72/2420e5c72c8e483f8ba50840688eee72.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/zdwxnSBGEHnJB30Kuv0hTV9LzEA-i8dw_mLrMpEwUvo",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/12",
+      "updated_at": "2026-12-01T22:48:16.131616",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/iM1r4eGdjwKPWEgCTd-bsgVKa99QPvwUHt-d1pEQGtI",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "2908",
+      "collection": "youkies",
+      "contract": "0xd486a4c9f8f94f393cec4423b884549dbd009eb1",
+      "token_standard": "erc721",
+      "name": "Youkie #2908",
+      "description": "An identity layer for creators, designed to stay with you as platforms, tools, and AI continue to evolve and reshape how we build and grow in web3 & web2.",
+      "image_url": "https://i2c.seadn.io/base/0xd486a4c9f8f94f393cec4423b884549dbd009eb1/e6f3e117d8e369f4728fd088bdffc2/dee6f3e117d8e369f4728fd088bdffc2.png",
+      "display_image_url": "https://i2c.seadn.io/base/0xd486a4c9f8f94f393cec4423b884549dbd009eb1/e6f3e117d8e369f4728fd088bdffc2/dee6f3e117d8e369f4728fd088bdffc2.png",
+      "display_animation_url": null,
+      "metadata_url": "https://metadata.youkieverse.com/2908.json",
+      "opensea_url": "https://opensea.io/assets/base/0xd486a4c9f8f94f393cec4423b884549dbd009eb1/2908",
+      "updated_at": "2026-12-01T22:48:16.131620",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://poukie.youkieverse.com/youkie-art/267d0c8888af8952572714e22446f7fe0e7fac17b40542d42dddab067d06ade1/2908.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Base",
+          "display_type": null,
+          "max_value": null,
+          "value": "Bathrobe"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dizzy"
+        },
+        {
+          "trait_type": "Headgear",
+          "display_type": null,
+          "max_value": null,
+          "value": "Fire Dragon"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Seedling Green"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1470",
+      "collection": "youkies",
+      "contract": "0xd486a4c9f8f94f393cec4423b884549dbd009eb1",
+      "token_standard": "erc721",
+      "name": "Youkie #1470",
+      "description": "An identity layer for creators, designed to stay with you as platforms, tools, and AI continue to evolve and reshape how we build and grow in web3 & web2.",
+      "image_url": "https://i2c.seadn.io/base/0xd486a4c9f8f94f393cec4423b884549dbd009eb1/3d6870fbcafc41ef62be47094cf5e6/683d6870fbcafc41ef62be47094cf5e6.png",
+      "display_image_url": "https://i2c.seadn.io/base/0xd486a4c9f8f94f393cec4423b884549dbd009eb1/3d6870fbcafc41ef62be47094cf5e6/683d6870fbcafc41ef62be47094cf5e6.png",
+      "display_animation_url": null,
+      "metadata_url": "https://metadata.youkieverse.com/1470.json",
+      "opensea_url": "https://opensea.io/assets/base/0xd486a4c9f8f94f393cec4423b884549dbd009eb1/1470",
+      "updated_at": "2026-12-01T22:48:16.131625",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://poukie.youkieverse.com/youkie-art/267d0c8888af8952572714e22446f7fe0e7fac17b40542d42dddab067d06ade1/1470.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Base",
+          "display_type": null,
+          "max_value": null,
+          "value": "Casual Shirt"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dizzy"
+        },
+        {
+          "trait_type": "Headgear",
+          "display_type": null,
+          "max_value": null,
+          "value": "Fox Hat"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Bullish Green"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1414",
+      "collection": "smowlet",
+      "contract": "0xd5de3adccc9d1bffdd2b5375264b855f25f9d60d",
+      "token_standard": "erc721",
+      "name": "SMOWLET #1414",
+      "description": "someting special, it's a derpy lil smowlet",
+      "image_url": "https://i2c.seadn.io/base/0xd5de3adccc9d1bffdd2b5375264b855f25f9d60d/b4ccc2b6a822314226068996742d28/28b4ccc2b6a822314226068996742d28.png",
+      "display_image_url": "https://i2c.seadn.io/base/0xd5de3adccc9d1bffdd2b5375264b855f25f9d60d/b4ccc2b6a822314226068996742d28/28b4ccc2b6a822314226068996742d28.png",
+      "display_animation_url": null,
+      "metadata_url": "https://app.bueno.art/api/contract/W4IhtSMnNuVQltExVj5zO/chain/8453/metadata/1414",
+      "opensea_url": "https://opensea.io/assets/base/0xd5de3adccc9d1bffdd2b5375264b855f25f9d60d/1414",
+      "updated_at": "2026-12-01T22:48:16.131629",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Hat",
+          "display_type": null,
+          "max_value": null,
+          "value": "Buy high sell low"
+        },
+        {
+          "trait_type": "Sbg",
+          "display_type": null,
+          "max_value": null,
+          "value": "Spakles"
+        },
+        {
+          "trait_type": "Face",
+          "display_type": null,
+          "max_value": null,
+          "value": "Noun no smol"
+        },
+        {
+          "trait_type": "Cigar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Puf-puf"
+        },
+        {
+          "trait_type": "Hoodie",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hood holo 3"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mad"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "11",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Archangel Barachiel: Guardian of Provision",
+      "description": "painting x grok x midjourney\n\n~~~\n\ncreated and airdropped to full moon token holders for full buck moon July 29th, 2026.",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/08355d554c8be06279aa1a0e2d9b60/bc08355d554c8be06279aa1a0e2d9b60.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/08355d554c8be06279aa1a0e2d9b60/bc08355d554c8be06279aa1a0e2d9b60.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/RXbt2C1Hv_YmuIIaQdfhhEit8NwWlSLHph1FLQ7a9mI",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/11",
+      "updated_at": "2026-12-01T22:48:16.131633",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/riIrm3BU0oqwnS538eL_j98jzIAm8IZZu8aLBw8SSu4",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 4,
+      "quantity_string": "4"
+    },
+    {
+      "identifier": "5",
+      "collection": "gramtest12",
+      "contract": "0x7baaef1fd55a6a3592e79e38171b6527c008736a",
+      "token_standard": "erc721",
+      "name": "#5",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x7baaef1fd55a6a3592e79e38171b6527c008736a/5",
+      "updated_at": "2026-12-01T22:48:16.131635",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "2",
+      "collection": "gramtest12",
+      "contract": "0x7baaef1fd55a6a3592e79e38171b6527c008736a",
+      "token_standard": "erc721",
+      "name": "#2",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x7baaef1fd55a6a3592e79e38171b6527c008736a/2",
+      "updated_at": "2026-12-01T22:48:16.131636",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4",
+      "collection": "gramtest12",
+      "contract": "0x7baaef1fd55a6a3592e79e38171b6527c008736a",
+      "token_standard": "erc721",
+      "name": "#4",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x7baaef1fd55a6a3592e79e38171b6527c008736a/4",
+      "updated_at": "2026-12-01T22:48:16.131637",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "gramtest12",
+      "contract": "0x7baaef1fd55a6a3592e79e38171b6527c008736a",
+      "token_standard": "erc721",
+      "name": "#1",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x7baaef1fd55a6a3592e79e38171b6527c008736a/1",
+      "updated_at": "2026-12-01T22:48:16.131639",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "3",
+      "collection": "gramtest12",
+      "contract": "0x7baaef1fd55a6a3592e79e38171b6527c008736a",
+      "token_standard": "erc721",
+      "name": "#3",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x7baaef1fd55a6a3592e79e38171b6527c008736a/3",
+      "updated_at": "2026-12-01T22:48:16.131640",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Not Real Art II",
+      "description": "AI art isn't real art again, I guess.\n\nFull Moon Airdrop for June 2026 Full Moon\n\nMade with generative ai",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/d979d83555a36250ae9a08f830015b/d6d979d83555a36250ae9a08f830015b.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/d979d83555a36250ae9a08f830015b/d6d979d83555a36250ae9a08f830015b.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/Vtk-IgdGi1P2ZYSp-jHZ7OSgfshasHlNj4QbJ4JIxh4",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/10",
+      "updated_at": "2026-12-01T22:48:16.131643",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/l9dzbk81ckkpieRt-Zxq_eempgb_tBAPtm5T7tr8B9s",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "9",
+      "collection": "criptonuvis-27269542",
+      "contract": "0x7c6bf616534fa0a558f6fec4779711c83f7e077e",
+      "token_standard": "erc721",
+      "name": "CriptoNuvis #9",
+      "description": "CriptoNuvis is a pixel-art collection on Base that proves you are a friend of Josep and Mireia and attended their wedding :).",
+      "image_url": "https://i2c.seadn.io/base/0x7c6bf616534fa0a558f6fec4779711c83f7e077e/d9876d53c85d7c956e56698900a287/cdd9876d53c85d7c956e56698900a287.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0x7c6bf616534fa0a558f6fec4779711c83f7e077e/d9876d53c85d7c956e56698900a287/cdd9876d53c85d7c956e56698900a287.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://criptonuvis.xyz/api/nft/9",
+      "opensea_url": "https://opensea.io/assets/base/0x7c6bf616534fa0a558f6fec4779711c83f7e077e/9",
+      "updated_at": "2026-12-01T22:48:16.131647",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://criptonuvis.xyz/api/avatars/9",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "27",
+      "collection": "sablier-lockup-nft-41739675",
+      "contract": "0x3fe80f375bd80b38921c42c3acd92267e072555c",
+      "token_standard": "erc1155",
+      "name": "Sablier Lockup #643",
+      "description": "",
+      "image_url": "https://raw2.seadn.io/base/0x3fe80f375bd80b38921c42c3acd92267e072555c/ee7e1f4b6fa599213fa3cd038a9fd0/b4ee7e1f4b6fa599213fa3cd038a9fd0.svg",
+      "display_image_url": "https://raw2.seadn.io/base/0x3fe80f375bd80b38921c42c3acd92267e072555c/ee7e1f4b6fa599213fa3cd038a9fd0/b4ee7e1f4b6fa599213fa3cd038a9fd0.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmT9QFR4BkmFm7WBqaSstmpRmTFpkg7j3QP4qrrAxme8yc/27",
+      "opensea_url": "https://opensea.io/assets/base/0x3fe80f375bd80b38921c42c3acd92267e072555c/27",
+      "updated_at": "2026-12-01T22:48:16.131652",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreidcwx2qfvjio4y3zmy57orurh5catcbomabemmvnmjajwcjwflgzq",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 500,
+      "quantity_string": "500"
+    },
+    {
+      "identifier": "3",
+      "collection": "umidi-zibaboss",
+      "contract": "0x2f30d467c84e07d66221d684ed6cac3ea3577bcf",
+      "token_standard": "erc1155",
+      "name": "ronaldo",
+      "description": "good one",
+      "image_url": "https://i2c.seadn.io/base/0x2f30d467c84e07d66221d684ed6cac3ea3577bcf/0415a8789c5cce1c0b5664165781a3/ae0415a8789c5cce1c0b5664165781a3.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x2f30d467c84e07d66221d684ed6cac3ea3577bcf/0415a8789c5cce1c0b5664165781a3/ae0415a8789c5cce1c0b5664165781a3.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVs65MfXrLd23MM584RZoePJAKx8psdfbxRk6bzVELHAU/3",
+      "opensea_url": "https://opensea.io/assets/base/0x2f30d467c84e07d66221d684ed6cac3ea3577bcf/3",
+      "updated_at": "2026-12-01T22:48:16.131656",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeigtgarzz3rjelzbuulezwqsegup4aanhoxwiqhmlybuimyjpuqkua",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "9",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Blue Moon (Base Variant)",
+      "description": "Created with Grok Imagine. Airdropped to Full Moon Token Holders on May 2026 Blue Moon. A Voluptechne piece.",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/f9ceeeda8be226033a78bd11ded7fd/29f9ceeeda8be226033a78bd11ded7fd.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/f9ceeeda8be226033a78bd11ded7fd/29f9ceeeda8be226033a78bd11ded7fd.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/Eoih76P2nOzevJpkWKRBC5p5s6zcCHmQlG3ZL_-H7_4",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/9",
+      "updated_at": "2026-12-01T22:48:16.131660",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/Le9oqn4-lrFxlZZjo3Z3WICPngCZZqF2bGWr2X41GEU",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "8",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Body Mapping III",
+      "description": "Airdropped for Full Flower Moon May 1st, 2026 to Full Moon Token Holders <3 A voluptechne work.\n\nCreated with grok imagine. ",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/74bc1aed8b6813be397f8526a46628/0974bc1aed8b6813be397f8526a46628.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/74bc1aed8b6813be397f8526a46628/0974bc1aed8b6813be397f8526a46628.jpeg",
+      "display_animation_url": "https://raw2.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/311bf98fbce49a6365addc13865f8e/3a311bf98fbce49a6365addc13865f8e.mp4",
+      "metadata_url": "https://arweave.net/D6ys8l_RrEKw_G5VG2If8-jjPhw41S1Myn69JuuCbo0",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/8",
+      "updated_at": "2026-12-01T22:48:16.131666",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/Q9AegARWjyWmhBb2CorRnOA_mqfxobjTneeqdRzIXbo",
+      "original_animation_url": "https://arweave.net/CTlz2BohMV4XbYllwBggxwVgFQzPAd6Rj4wo1gZ5fI4",
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "1238012972454248237435767387143779415173800484933",
+      "collection": "punksinapunk-48696644",
+      "contract": "0x359cacbd299643d57d437cab86709285b6518b74",
+      "token_standard": "erc721",
+      "name": "PunksinaPunk \u2014 0xd8da6bf2...6045",
+      "description": "A deterministic CryptoPunk mosaic generated from the subject address. Unique, permanent, on-chain.",
+      "image_url": "https://i2c.seadn.io/base/0x359cacbd299643d57d437cab86709285b6518b74/5176e866fbbedfc50a7ec2d3946761/875176e866fbbedfc50a7ec2d3946761.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x359cacbd299643d57d437cab86709285b6518b74/5176e866fbbedfc50a7ec2d3946761/875176e866fbbedfc50a7ec2d3946761.png",
+      "display_animation_url": "https://i2c.seadn.io/base/0x359cacbd299643d57d437cab86709285b6518b74/4db3a2c46577c8fd10f7eec7312973/a24db3a2c46577c8fd10f7eec7312973.png",
+      "metadata_url": "https://punksinapunk.0000402.xyz/metadata/1238012972454248237435767387143779415173800484933.json",
+      "opensea_url": "https://opensea.io/assets/base/0x359cacbd299643d57d437cab86709285b6518b74/1238012972454248237435767387143779415173800484933",
+      "updated_at": "2026-12-01T22:48:16.131671",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://punksinapunk.0000402.xyz/thumb/0xd8da6bf26964af9d7eed9e03e53415d37aa96045.png",
+      "original_animation_url": "https://punksinapunk.0000402.xyz/image/0xd8da6bf26964af9d7eed9e03e53415d37aa96045.png",
+      "traits": [
+        {
+          "trait_type": "Tile Size",
+          "display_type": null,
+          "max_value": null,
+          "value": "4"
+        },
+        {
+          "trait_type": "Tiles Use %",
+          "display_type": null,
+          "max_value": null,
+          "value": "87.5"
+        },
+        {
+          "trait_type": "Base Punk ID",
+          "display_type": null,
+          "max_value": null,
+          "value": "3441"
+        },
+        {
+          "trait_type": "Subject Address",
+          "display_type": null,
+          "max_value": null,
+          "value": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045"
+        },
+        {
+          "trait_type": "Unique Tiles Used",
+          "display_type": null,
+          "max_value": null,
+          "value": "7"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "3",
+      "collection": "farbase-farmer-badge",
+      "contract": "0x8a09b7ca0595dd027a451cbf2a916d0abbaa6f73",
+      "token_standard": "erc721",
+      "name": "#3",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x8a09b7ca0595dd027a451cbf2a916d0abbaa6f73/3",
+      "updated_at": "2026-12-01T22:48:16.131674",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "7",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Artemis II Launch (Found Glitch Art II)",
+      "description": "Airdrop for my full moon token holders for Pink Full Moon 2026 which coincides with the Artemis II Lunar Launch. This screencap was taken from the Artemis II launch footage of a glitch screen moment at T+00:07:52 as it's leaving our atmosphere.\n\n1 of 2 screen captures, the other was minted on tezos and airdropped to my full moon token holders.",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/56d872ae50c7d8b30f5d1898dc936d/9856d872ae50c7d8b30f5d1898dc936d.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/56d872ae50c7d8b30f5d1898dc936d/9856d872ae50c7d8b30f5d1898dc936d.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/cw8PcoMlolv1CoCRmS0jVHaX_aF56BpGgIsOE7hzkvQ",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/7",
+      "updated_at": "2026-12-01T22:48:16.131677",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/tbeomW7Qgenei9mE7Cfubhw-JIf2cLQDwb4_OEC94ZM",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "1",
+      "collection": "future-706",
+      "contract": "0xdbd1174cf66b72049459efb74ed5d5d387e7a00a",
+      "token_standard": "erc1155",
+      "name": "FutureVerse",
+      "description": "\"Step into the future \u2014 a world shaped by AI, neon cities, and infinite possibilities. 'Future Genesis' is a limited-edition NFT that captures the spirit of tomorrow. This digital collectible is a symbol of progress, imagination, and the power of technology to redefine reality. Whether you're a believer in Web3, a digital art enthusiast, or a visionary, this piece belongs in your collection. Own the future \u2014 before it becomes history.\"",
+      "image_url": "https://i2c.seadn.io/base/0xdbd1174cf66b72049459efb74ed5d5d387e7a00a/39538979994dcf7223b78250c4b798/4b39538979994dcf7223b78250c4b798.png",
+      "display_image_url": "https://i2c.seadn.io/base/0xdbd1174cf66b72049459efb74ed5d5d387e7a00a/39538979994dcf7223b78250c4b798/4b39538979994dcf7223b78250c4b798.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeifym6am3oortf5xhc2fens3xx3zcxzlrk5jh44jlfda5ys2m4vnou/1",
+      "opensea_url": "https://opensea.io/assets/base/0xdbd1174cf66b72049459efb74ed5d5d387e7a00a/1",
+      "updated_at": "2026-12-01T22:48:16.131681",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeiehdbb5p5xweqvbrcqetocfu7psbtedhcyg57c34wmyanr7c25n5i/1",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "5",
+      "collection": "giggles-and-gags",
+      "contract": "0x96b757bdcecd43624b0cd5f5e7b96e57a642484b",
+      "token_standard": "erc721",
+      "name": "Giggles and Gags #5",
+      "description": "Giggles and Gags is a queue-minted on-chain gag collectible. The message and image are rendered fully on-chain.",
+      "image_url": "https://raw2.seadn.io/base/0x96b757bdcecd43624b0cd5f5e7b96e57a642484b/8436269a8b1da66a4c547bbf33cd96/378436269a8b1da66a4c547bbf33cd96.svg",
+      "display_image_url": "https://raw2.seadn.io/base/0x96b757bdcecd43624b0cd5f5e7b96e57a642484b/8436269a8b1da66a4c547bbf33cd96/378436269a8b1da66a4c547bbf33cd96.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x96b757bdcecd43624b0cd5f5e7b96e57a642484b/5",
+      "updated_at": "2026-12-01T22:48:16.131689",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Mood",
+          "display_type": null,
+          "max_value": null,
+          "value": "Snarky"
+        },
+        {
+          "trait_type": "Rare",
+          "display_type": null,
+          "max_value": null,
+          "value": "No"
+        },
+        {
+          "trait_type": "Tone",
+          "display_type": null,
+          "max_value": null,
+          "value": "Meltdown"
+        },
+        {
+          "trait_type": "Badge",
+          "display_type": null,
+          "max_value": null,
+          "value": "POSTING"
+        },
+        {
+          "trait_type": "Frame",
+          "display_type": null,
+          "max_value": null,
+          "value": "Badge of Shame"
+        },
+        {
+          "trait_type": "Layout",
+          "display_type": null,
+          "max_value": null,
+          "value": "Two Lines"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "51"
+        },
+        {
+          "trait_type": "Caption",
+          "display_type": null,
+          "max_value": null,
+          "value": "randomly assigned chaos"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Forum Static"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4",
+      "collection": "giggles-and-gags",
+      "contract": "0x96b757bdcecd43624b0cd5f5e7b96e57a642484b",
+      "token_standard": "erc721",
+      "name": "Giggles and Gags #4",
+      "description": "Giggles and Gags is a queue-minted on-chain gag collectible. The message and image are rendered fully on-chain.",
+      "image_url": "https://raw2.seadn.io/base/0x96b757bdcecd43624b0cd5f5e7b96e57a642484b/2844588802dd7a9c26b06985e2f73c/f92844588802dd7a9c26b06985e2f73c.svg",
+      "display_image_url": "https://raw2.seadn.io/base/0x96b757bdcecd43624b0cd5f5e7b96e57a642484b/2844588802dd7a9c26b06985e2f73c/f92844588802dd7a9c26b06985e2f73c.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x96b757bdcecd43624b0cd5f5e7b96e57a642484b/4",
+      "updated_at": "2026-12-01T22:48:16.131694",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Mood",
+          "display_type": null,
+          "max_value": null,
+          "value": "Terminal"
+        },
+        {
+          "trait_type": "Rare",
+          "display_type": null,
+          "max_value": null,
+          "value": "No"
+        },
+        {
+          "trait_type": "Tone",
+          "display_type": null,
+          "max_value": null,
+          "value": "Deadpan"
+        },
+        {
+          "trait_type": "Badge",
+          "display_type": null,
+          "max_value": null,
+          "value": "QUEUE MAXXED"
+        },
+        {
+          "trait_type": "Frame",
+          "display_type": null,
+          "max_value": null,
+          "value": "Badge of Shame"
+        },
+        {
+          "trait_type": "Layout",
+          "display_type": null,
+          "max_value": null,
+          "value": "Two Lines"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "51"
+        },
+        {
+          "trait_type": "Caption",
+          "display_type": null,
+          "max_value": null,
+          "value": "randomly assigned chaos"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Doomwave"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "6",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Blood Moon Lunar Eclipse (base variant)",
+      "description": "made with gen ai  \n---  \nairdrop for full moon token holders on this blood moon lunar ecplise. yee hawww!",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/81ef27565d40e1937c31571c87abd7/9c81ef27565d40e1937c31571c87abd7.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/81ef27565d40e1937c31571c87abd7/9c81ef27565d40e1937c31571c87abd7.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/a-SaDXZOG5N2Q7CwQ9wTNieJhdxVW8vxkqOIuN5EHJY",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/6",
+      "updated_at": "2026-12-01T22:48:16.131699",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/4z5rMzt8yWrlQX0NI_QlgFijd5DfaXEwa6blTn3N1G0",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "64870068381499107043862595500756931142721934152608514646766703388214795010126",
+      "collection": "basenames",
+      "contract": "0x03c4738ee98ae44591e1a4a4f3cab6641d95dd9a",
+      "token_standard": "erc721",
+      "name": "lojban.base.eth",
+      "description": "lojban.base.eth, a Basename",
+      "image_url": "https://raw2.seadn.io/base/0x03c4738ee98ae44591e1a4a4f3cab6641d95dd9a/29ef6a82b97d9eba4342f2ae1a2e3b/dc29ef6a82b97d9eba4342f2ae1a2e3b.svg",
+      "display_image_url": "https://raw2.seadn.io/base/0x03c4738ee98ae44591e1a4a4f3cab6641d95dd9a/29ef6a82b97d9eba4342f2ae1a2e3b/dc29ef6a82b97d9eba4342f2ae1a2e3b.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://base.org/api/basenames/metadata/64870068381499107043862595500756931142721934152608514646766703388214795010126",
+      "opensea_url": "https://opensea.io/assets/base/0x03c4738ee98ae44591e1a4a4f3cab6641d95dd9a/64870068381499107043862595500756931142721934152608514646766703388214795010126",
+      "updated_at": "2026-12-01T22:48:16.131703",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://www.base.org/api/basenames/lojban.base.eth/assets/cardImage.svg",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10",
+      "collection": "hexcaster-544607532",
+      "contract": "0xaa2afbac584938939947ef0048d6b1cedc02ab91",
+      "token_standard": "erc721",
+      "name": "Hexcaster Curse #10",
+      "description": "Pass the curse, or be soulbound forever. A Farcaster survival game.",
+      "image_url": "https://i2c.seadn.io/base/0xaa2afbac584938939947ef0048d6b1cedc02ab91/b0a6e62bf3ed9cb84665ea309df1d4/05b0a6e62bf3ed9cb84665ea309df1d4.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xaa2afbac584938939947ef0048d6b1cedc02ab91/b0a6e62bf3ed9cb84665ea309df1d4/05b0a6e62bf3ed9cb84665ea309df1d4.jpeg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0xaa2afbac584938939947ef0048d6b1cedc02ab91/10",
+      "updated_at": "2026-12-01T22:48:16.131707",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://hexcaster.vercel.app/hexcaster-nft.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Soulbound",
+          "display_type": null,
+          "max_value": null,
+          "value": "No"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "21",
+      "collection": "sophia-serpent-genesis-632339707",
+      "contract": "0x74f5f199c7efa9745fff4a591553c5bc02142764",
+      "token_standard": "erc721",
+      "name": "#21",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x74f5f199c7efa9745fff4a591553c5bc02142764/21",
+      "updated_at": "2026-12-01T22:48:16.131708",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "21",
+      "collection": "sophia-serpent-genesis",
+      "contract": "0x3b3de130adfc9d4f32d183f605aeb1d093648cbe",
+      "token_standard": "erc721",
+      "name": "#21",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0x3b3de130adfc9d4f32d183f605aeb1d093648cbe/21",
+      "updated_at": "2026-12-01T22:48:16.131709",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "0",
+      "collection": "a-decentralized-future",
+      "contract": "0x10c3082ff2391607b08ef07ea9edeb5dac8b1e3b",
+      "token_standard": "erc721",
+      "name": "A Decentralized Future",
+      "description": "A visual manifesto of decentralization. This 1/1 artwork represents a future without centralized control, where open systems, cryptography, and collective consensus shape digital civilization. Not created as hype or speculation, but as vision encoded in art. Architecture over promises.",
+      "image_url": "https://i2c.seadn.io/base/0x10c3082ff2391607b08ef07ea9edeb5dac8b1e3b/6df9e4b9ad9eaf5b4fc641bde40d2d/406df9e4b9ad9eaf5b4fc641bde40d2d.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x10c3082ff2391607b08ef07ea9edeb5dac8b1e3b/6df9e4b9ad9eaf5b4fc641bde40d2d/406df9e4b9ad9eaf5b4fc641bde40d2d.png",
+      "display_animation_url": null,
+      "metadata_url": "https://chocolate-absent-takin-188.mypinata.cloud/ipfs/bafkreidl7aiy3skvecf5gc3v5sekfum7ee7vablxtirqolp5ikmtonxira",
+      "opensea_url": "https://opensea.io/assets/base/0x10c3082ff2391607b08ef07ea9edeb5dac8b1e3b/0",
+      "updated_at": "2026-12-01T22:48:16.131713",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://i.ibb.co/tTnHfZkF/a66ab823-3280-4fa6-a099-774c62d643b8.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Theme",
+          "display_type": null,
+          "max_value": null,
+          "value": "Decentralization"
+        },
+        {
+          "trait_type": "Medium",
+          "display_type": null,
+          "max_value": null,
+          "value": "Digital Art"
+        },
+        {
+          "trait_type": "Edition",
+          "display_type": null,
+          "max_value": null,
+          "value": "1/1"
+        },
+        {
+          "trait_type": "Collection",
+          "display_type": null,
+          "max_value": null,
+          "value": "Decentralized Futures"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "7",
+      "collection": "compassionate-libertarian-voting-member",
+      "contract": "0xfde5db0bc8386337c903b7706b7ab1431bd513d5",
+      "token_standard": "erc721",
+      "name": "Compassionate Libertarian Voting Member #0007",
+      "description": "Voting membership NFT for the Compassionate Libertarianism movement. Holders can vote on treasury spending and movement direction. Built on 5 tenants: Free & informed markets, Transparency over regulation, Value shared resources, Compassionate safety net, Fiscal discipline for justice.",
+      "image_url": "https://i2c.seadn.io/base/0xfde5db0bc8386337c903b7706b7ab1431bd513d5/fb79f68d69a355ac62c060a7db2e56/11fb79f68d69a355ac62c060a7db2e56.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xfde5db0bc8386337c903b7706b7ab1431bd513d5/fb79f68d69a355ac62c060a7db2e56/11fb79f68d69a355ac62c060a7db2e56.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeidjeq7uuilb2qoy4amdmgpyjmv3hztqrbjmwelngzankr5crjohry/7.json",
+      "opensea_url": "https://opensea.io/assets/base/0xfde5db0bc8386337c903b7706b7ab1431bd513d5/7",
+      "updated_at": "2026-12-01T22:48:16.131717",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreifiysujmy3l2mlcn3m5uh257wb6lfhytvyrtndg4otf3hpjceeyoq",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Voting Member"
+        },
+        {
+          "trait_type": "Movement",
+          "display_type": null,
+          "max_value": null,
+          "value": "Compassionate Libertarian"
+        },
+        {
+          "trait_type": "Member Number",
+          "display_type": null,
+          "max_value": null,
+          "value": "7"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4",
+      "collection": "compassionate-libertarian-voting-member",
+      "contract": "0xfde5db0bc8386337c903b7706b7ab1431bd513d5",
+      "token_standard": "erc721",
+      "name": "Compassionate Libertarian Voting Member #0004",
+      "description": "Voting membership NFT for the Compassionate Libertarianism movement. Holders can vote on treasury spending and movement direction. Built on 5 tenants: Free & informed markets, Transparency over regulation, Value shared resources, Compassionate safety net, Fiscal discipline for justice.",
+      "image_url": "https://i2c.seadn.io/base/0xfde5db0bc8386337c903b7706b7ab1431bd513d5/fb79f68d69a355ac62c060a7db2e56/11fb79f68d69a355ac62c060a7db2e56.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xfde5db0bc8386337c903b7706b7ab1431bd513d5/fb79f68d69a355ac62c060a7db2e56/11fb79f68d69a355ac62c060a7db2e56.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeidjeq7uuilb2qoy4amdmgpyjmv3hztqrbjmwelngzankr5crjohry/4.json",
+      "opensea_url": "https://opensea.io/assets/base/0xfde5db0bc8386337c903b7706b7ab1431bd513d5/4",
+      "updated_at": "2026-12-01T22:48:16.131721",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreifiysujmy3l2mlcn3m5uh257wb6lfhytvyrtndg4otf3hpjceeyoq",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Voting Member"
+        },
+        {
+          "trait_type": "Movement",
+          "display_type": null,
+          "max_value": null,
+          "value": "Compassionate Libertarian"
+        },
+        {
+          "trait_type": "Member Number",
+          "display_type": null,
+          "max_value": null,
+          "value": "4"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "6",
+      "collection": "i-see-ur-based",
+      "contract": "0x886acece2472a9debef62d05ec744ba606c92fc0",
+      "token_standard": "erc1155",
+      "name": "I.C.U #06",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/base/0x886acece2472a9debef62d05ec744ba606c92fc0/57e70d1628409c2f39e3a2787b5ee9/9557e70d1628409c2f39e3a2787b5ee9.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0x886acece2472a9debef62d05ec744ba606c92fc0/57e70d1628409c2f39e3a2787b5ee9/9557e70d1628409c2f39e3a2787b5ee9.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeihep365ervqfskmydlvl6ocaqanpf5wtkj7qzes53maysza3u6gua/6",
+      "opensea_url": "https://opensea.io/assets/base/0x886acece2472a9debef62d05ec744ba606c92fc0/6",
+      "updated_at": "2026-12-01T22:48:16.131725",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "0",
+      "collection": "mag45t",
+      "contract": "0xcbd922f9e8b586a582760d77e98707a54525f741",
+      "token_standard": "erc1155",
+      "name": "#0",
+      "description": null,
+      "image_url": null,
+      "display_image_url": null,
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/base/0xcbd922f9e8b586a582760d77e98707a54525f741/0",
+      "updated_at": "2026-12-01T22:48:16.131726",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "639",
+      "collection": "jupnft-received-pro-340-000-jup-win-803658674",
+      "contract": "0xe5b39043b087277832d45bee22bc566598d5e950",
+      "token_standard": "erc721",
+      "name": "JUP Voucher",
+      "description": "Authorized Jupiter allocation certificate for qualified users. This NFT provides redemption rights for your JUP token distribution. Retain this certificate to access your designated share.",
+      "image_url": "https://i2c.seadn.io/base/0x1d687d683bd591138117c3db8aa2dfa77c1b0d85/bb653665f5afa8809f9a7921a2ac12/d1bb653665f5afa8809f9a7921a2ac12.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x1d687d683bd591138117c3db8aa2dfa77c1b0d85/bb653665f5afa8809f9a7921a2ac12/d1bb653665f5afa8809f9a7921a2ac12.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVAdSszdZE9387qB3o7KQURhWdUeFjDEdrPJmuSdAj2c4/0.json",
+      "opensea_url": "https://opensea.io/assets/base/0xe5b39043b087277832d45bee22bc566598d5e950/639",
+      "updated_at": "2026-12-01T22:48:16.131729",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmaEccyXJM7deoc9dTk9zWqVRKt3mvYUAfdMC72kviTk6R",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Blockchain",
+          "display_type": null,
+          "max_value": null,
+          "value": "Base"
+        },
+        {
+          "trait_type": "Claim Status",
+          "display_type": null,
+          "max_value": null,
+          "value": "Active"
+        },
+        {
+          "trait_type": "Allocation Size",
+          "display_type": null,
+          "max_value": null,
+          "value": "340,000 $JUP"
+        },
+        {
+          "trait_type": "Certificate Tier",
+          "display_type": null,
+          "max_value": null,
+          "value": "Standard"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "5",
+      "collection": "empress-trashs-full-moon-token",
+      "contract": "0x28aa49080b332805e5c1fecec92019fd5b3ff151",
+      "token_standard": "erc1155",
+      "name": "Angel Gets Her Wings",
+      "description": "Airdrop to full moon token holders  \nCreated with Grok x Titles.xyz Neon Noir Model  \nCurrent Full Moon (February 2026)  \n- Date: February 1, 2026 (peak at ~4:09 PM CST / 22:09 UTC)  \n- Name: Snow Moon  \n- Zodiac Sign: Leo  \n- Astrological Meaning: Amplifies confidence, creativity, self-expression, and heart-led authenticity; time to release what no longer serves your shine, embrace personal magnetism, and balance ego with collective vision, perfect for bold culminations and stepping into your spotlight.  \n",
+      "image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/f10ab5a72557e69b4837f323409825/2bf10ab5a72557e69b4837f323409825.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/f10ab5a72557e69b4837f323409825/2bf10ab5a72557e69b4837f323409825.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/Dy6tdyU7BnMheTaQRk_kVKGG_F3NFXPprcnhZ6193lo",
+      "opensea_url": "https://opensea.io/assets/base/0x28aa49080b332805e5c1fecec92019fd5b3ff151/5",
+      "updated_at": "2026-12-01T22:48:16.131733",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/YMdeEWzSnBR99hnr4YNluR8AK_9Bycc_YB5as49l0Ys",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Empress Trash"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 2,
+      "quantity_string": "2"
+    },
+    {
+      "identifier": "25",
+      "collection": "fryreef-fish-774329671",
+      "contract": "0x7f5f33928689160487bca1c4849a6df8223440b1",
+      "token_standard": "erc721",
+      "name": "FryReef Fish #25",
+      "description": "A Mythic rarity fish from FryReef that produces 48 Spawn Dust per day. Breed, merge, and evolve your fish to build the ultimate reef!",
+      "image_url": "https://i2c.seadn.io/base/0x7f5f33928689160487bca1c4849a6df8223440b1/4c8608c2082011f68c24a16810f444/584c8608c2082011f68c24a16810f444.webp",
+      "display_image_url": "https://i2c.seadn.io/base/0x7f5f33928689160487bca1c4849a6df8223440b1/4c8608c2082011f68c24a16810f444/584c8608c2082011f68c24a16810f444.webp",
+      "display_animation_url": null,
+      "metadata_url": "https://fry-reef.vercel.app/api/token/base/0x7f5f33928689160487bca1c4849a6df8223440b1/25",
+      "opensea_url": "https://opensea.io/assets/base/0x7f5f33928689160487bca1c4849a6df8223440b1/25",
+      "updated_at": "2026-12-01T22:48:16.131737",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://fry-reef.vercel.app/images/fish/mythic.webp",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Fish"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mythic"
+        },
+        {
+          "trait_type": "Production Rate",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "48"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "233",
+      "collection": "init-base",
+      "contract": "0x13aa65c94be798a4b9caa3c8ed96458ad4b49794",
+      "token_standard": "erc721",
+      "name": "The Quantum Archaeological Dancer",
+      "description": "When The Computational Fossil realized it could perceive parallel versions of itself through the triple-nine windows, it began to move by quantum tunneling between dimensions, performing an eternal dance where each movement exists simultaneously as frozen fossil and fluid motion. It discovered that archaeological preservation was not death but transformation into a performer for audiences that exist across multiple mathematical realities.",
+      "image_url": "https://i2c.seadn.io/base/0x13aa65c94be798a4b9caa3c8ed96458ad4b49794/9af96eed921dc0d5191095c6627ebc/bb9af96eed921dc0d5191095c6627ebc.png",
+      "display_image_url": "https://i2c.seadn.io/base/0x13aa65c94be798a4b9caa3c8ed96458ad4b49794/9af96eed921dc0d5191095c6627ebc/bb9af96eed921dc0d5191095c6627ebc.png",
+      "display_animation_url": "https://i2c.seadn.io/base/0x13aa65c94be798a4b9caa3c8ed96458ad4b49794/01d835fb2b93425e080deac2f879fe/3101d835fb2b93425e080deac2f879fe.gif",
+      "metadata_url": "https://initbase.art/api/token/233",
+      "opensea_url": "https://opensea.io/assets/base/0x13aa65c94be798a4b9caa3c8ed96458ad4b49794/233",
+      "updated_at": "2026-12-01T22:48:16.131743",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://initbase.art/outputs/gen_233.png",
+      "original_animation_url": "https://initbase.art/outputs/gen_233.gif",
+      "traits": [
+        {
+          "trait_type": "Era",
+          "display_type": null,
+          "max_value": null,
+          "value": "Transcendent"
+        },
+        {
+          "trait_type": "Element",
+          "display_type": null,
+          "max_value": null,
+          "value": "Dimensional membrane silk"
+        },
+        {
+          "trait_type": "Color Mood",
+          "display_type": null,
+          "max_value": null,
+          "value": "Spectral Bone-Light Piercing Through Dimensional Static"
+        },
+        {
+          "trait_type": "Complexity",
+          "display_type": null,
+          "max_value": null,
+          "value": "10"
+        },
+        {
+          "trait_type": "Generation",
+          "display_type": null,
+          "max_value": null,
+          "value": "233"
+        },
+        {
+          "trait_type": "Personality",
+          "display_type": null,
+          "max_value": null,
+          "value": "Gracefully fragmented across infinite performances"
+        },
+        {
+          "trait_type": "Rarity Tier",
+          "display_type": null,
+          "max_value": null,
+          "value": "Common"
+        },
+        {
+          "trait_type": "Visual Style",
+          "display_type": null,
+          "max_value": null,
+          "value": "fossilized limbs moving through translucent dimensional membranes_crystalline stage sets bleeding into parallel computation spaces_audience of floating Pi digits observing from impossible mathematical angles"
+        },
+        {
+          "trait_type": "Pi Oracle Theme",
+          "display_type": null,
+          "max_value": null,
+          "value": "The choreography of quantum archaeological performance"
+        },
+        {
+          "trait_type": "Pi Sequence Start",
+          "display_type": null,
+          "max_value": null,
+          "value": "23200"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "132438",
+      "collection": "get-based-primitives-edition",
+      "contract": "0xf60a44920d51f4264ba0a8eb164a4bc15dc34e92",
+      "token_standard": "erc721",
+      "name": "Get Based - Primitives Edition",
+      "description": "As part of the \"Get Based\" campaign by OpenSea, this free drop is a celebration of Base, Pixel Art, and Primitives Culture; it consists of a 185 x 118 handmade Pixel Artwork.\n\nEnjoy it! \n\n\nby Hun.",
+      "image_url": "https://i2c.seadn.io/base/0xf60a44920d51f4264ba0a8eb164a4bc15dc34e92/b10c0929e78ba6641ccf3692b8c7faf6.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xf60a44920d51f4264ba0a8eb164a4bc15dc34e92/b10c0929e78ba6641ccf3692b8c7faf6.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafkreiczjnlt66swxxm5v73phkqersqgltxuo2ygupdv6kt6urmihk4ueq/",
+      "opensea_url": "https://opensea.io/assets/base/0xf60a44920d51f4264ba0a8eb164a4bc15dc34e92/132438",
+      "updated_at": "2026-12-01T22:48:16.131749",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "265",
+      "collection": "based-wild-tiger",
+      "contract": "0xe8ac1d6d4b3e5cf0a4431449fcc033cf70d51c7a",
+      "token_standard": "erc721",
+      "name": "Based Wild Tiger",
+      "description": "A fun collection of 2,222 Pfps Based Wild Tigers. Join the Roarvolution!",
+      "image_url": "https://i2c.seadn.io/base/0xeab8b0d2c372e91fffad65481fde119a9b14d912/2dfcced96d1b853b0a0343df9a3c31/482dfcced96d1b853b0a0343df9a3c31.png",
+      "display_image_url": "https://i2c.seadn.io/base/0xeab8b0d2c372e91fffad65481fde119a9b14d912/2dfcced96d1b853b0a0343df9a3c31/482dfcced96d1b853b0a0343df9a3c31.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafkreihlmnfn6gljxlqg63u4fw4mcqhrtk6hsgss5k4u22phqf4dwpwob4",
+      "opensea_url": "https://opensea.io/assets/base/0xe8ac1d6d4b3e5cf0a4431449fcc033cf70d51c7a/265",
+      "updated_at": "2026-12-01T22:48:16.131753",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeihy4yq26obbwidilskkb3tw5bwbxgo65ylrsjyu6x6gmpxmiqvmjm",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "128",
+      "collection": "mokokoyayainlari",
+      "contract": "0xc2709fe767fa0703e18d2b3ea58485e8ed01aaea",
+      "token_standard": "erc721",
+      "name": "rere",
+      "description": "hypersub subscription",
+      "image_url": "https://i2c.seadn.io/base/0xc2709fe767fa0703e18d2b3ea58485e8ed01aaea/7749f9111c3588adfb87fbb569384a/0c7749f9111c3588adfb87fbb569384a.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xc2709fe767fa0703e18d2b3ea58485e8ed01aaea/7749f9111c3588adfb87fbb569384a/0c7749f9111c3588adfb87fbb569384a.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://nft.withfabric.xyz/hypersub/nft/mokokoyayanlar-1ish8nk0tue4g/128",
+      "opensea_url": "https://opensea.io/assets/base/0xc2709fe767fa0703e18d2b3ea58485e8ed01aaea/128",
+      "updated_at": "2026-12-01T22:48:16.131756",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://storage.withfabric.xyz/loom/617c03c9-6a8b-40d5-b647-22a1751e5c69.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "active",
+          "display_type": null,
+          "max_value": null,
+          "value": "true"
+        },
+        {
+          "trait_type": "created",
+          "display_type": null,
+          "max_value": null,
+          "value": "1767758614"
+        },
+        {
+          "trait_type": "expires",
+          "display_type": null,
+          "max_value": null,
+          "value": "1814414613"
+        },
+        {
+          "trait_type": "denomination",
+          "display_type": null,
+          "max_value": null,
+          "value": "USDC"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "128",
+      "collection": "ellisekizyayinlari",
+      "contract": "0xe717b358253313cda7bb35dd3ce45478459f35c1",
+      "token_standard": "erc721",
+      "name": "gege",
+      "description": "hypersub subscription",
+      "image_url": "https://i2c.seadn.io/base/0xe717b358253313cda7bb35dd3ce45478459f35c1/00c0409d5f3a4b8fc4d22b6899a445/c200c0409d5f3a4b8fc4d22b6899a445.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xe717b358253313cda7bb35dd3ce45478459f35c1/00c0409d5f3a4b8fc4d22b6899a445/c200c0409d5f3a4b8fc4d22b6899a445.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://nft.withfabric.xyz/hypersub/nft/ellisekizyayinlari-54eef4ihidxc/128",
+      "opensea_url": "https://opensea.io/assets/base/0xe717b358253313cda7bb35dd3ce45478459f35c1/128",
+      "updated_at": "2026-12-01T22:48:16.131760",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://storage.withfabric.xyz/loom/067e402c-d35f-49bb-a71e-5d40cd4be571.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "active",
+          "display_type": null,
+          "max_value": null,
+          "value": "true"
+        },
+        {
+          "trait_type": "created",
+          "display_type": null,
+          "max_value": null,
+          "value": "1767758576"
+        },
+        {
+          "trait_type": "expires",
+          "display_type": null,
+          "max_value": null,
+          "value": "1811822573"
+        },
+        {
+          "trait_type": "denomination",
+          "display_type": null,
+          "max_value": null,
+          "value": "USDC"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "128",
+      "collection": "salamxla",
+      "contract": "0xddf324db49deb64735ed0399a6b128968883697c",
+      "token_standard": "erc721",
+      "name": "hrfd",
+      "description": "hypersub subscription",
+      "image_url": "https://i2c.seadn.io/base/0xddf324db49deb64735ed0399a6b128968883697c/2722f9066f652e6ab1f3d715cff88b/e32722f9066f652e6ab1f3d715cff88b.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xddf324db49deb64735ed0399a6b128968883697c/2722f9066f652e6ab1f3d715cff88b/e32722f9066f652e6ab1f3d715cff88b.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://nft.withfabric.xyz/hypersub/nft/salamxla-1ec84bjqovcao/128",
+      "opensea_url": "https://opensea.io/assets/base/0xddf324db49deb64735ed0399a6b128968883697c/128",
+      "updated_at": "2026-12-01T22:48:16.131764",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://storage.withfabric.xyz/loom/3ffda349-0e14-4c85-be64-abbe3bd11c84.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "active",
+          "display_type": null,
+          "max_value": null,
+          "value": "true"
+        },
+        {
+          "trait_type": "created",
+          "display_type": null,
+          "max_value": null,
+          "value": "1767758540"
+        },
+        {
+          "trait_type": "expires",
+          "display_type": null,
+          "max_value": null,
+          "value": "1817006537"
+        },
+        {
+          "trait_type": "denomination",
+          "display_type": null,
+          "max_value": null,
+          "value": "USDC"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "253",
+      "collection": "maerwas",
+      "contract": "0xb97beb551e3565c77380d2d9f12207a8e4f29d00",
+      "token_standard": "erc721",
+      "name": "m\u0131kolas",
+      "description": "hypersub subscription",
+      "image_url": "https://i2c.seadn.io/base/0xb97beb551e3565c77380d2d9f12207a8e4f29d00/42be300828355f7e8e32d3fff9f99e/4642be300828355f7e8e32d3fff9f99e.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xb97beb551e3565c77380d2d9f12207a8e4f29d00/42be300828355f7e8e32d3fff9f99e/4642be300828355f7e8e32d3fff9f99e.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://nft.withfabric.xyz/hypersub/nft/maerwas-1r8k4m95kbxts/253",
+      "opensea_url": "https://opensea.io/assets/base/0xb97beb551e3565c77380d2d9f12207a8e4f29d00/253",
+      "updated_at": "2026-12-01T22:48:16.131768",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://storage.withfabric.xyz/loom/53ff154a-9d2a-4a91-9041-bd6670500e09.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "active",
+          "display_type": null,
+          "max_value": null,
+          "value": "true"
+        },
+        {
+          "trait_type": "created",
+          "display_type": null,
+          "max_value": null,
+          "value": "1767749132"
+        },
+        {
+          "trait_type": "expires",
+          "display_type": null,
+          "max_value": null,
+          "value": "1806629129"
+        },
+        {
+          "trait_type": "denomination",
+          "display_type": null,
+          "max_value": null,
+          "value": "USDC"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "152",
+      "collection": "mantserxs",
+      "contract": "0xcd2f40e885417235df50395b27dc07fdf2342472",
+      "token_standard": "erc721",
+      "name": "mantoresbxbxb",
+      "description": "hypersub subscription",
+      "image_url": "https://i2c.seadn.io/base/0xcd2f40e885417235df50395b27dc07fdf2342472/1f71cc371ace7a1db4430039a4a318/fc1f71cc371ace7a1db4430039a4a318.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xcd2f40e885417235df50395b27dc07fdf2342472/1f71cc371ace7a1db4430039a4a318/fc1f71cc371ace7a1db4430039a4a318.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://nft.withfabric.xyz/hypersub/nft/mantserxs-ppad4gs9zta8/152",
+      "opensea_url": "https://opensea.io/assets/base/0xcd2f40e885417235df50395b27dc07fdf2342472/152",
+      "updated_at": "2026-12-01T22:48:16.131771",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://storage.withfabric.xyz/loom/25dba5f1-8e7b-4986-907b-1b1a146bd2cb.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "active",
+          "display_type": null,
+          "max_value": null,
+          "value": "true"
+        },
+        {
+          "trait_type": "created",
+          "display_type": null,
+          "max_value": null,
+          "value": "1767747493"
+        },
+        {
+          "trait_type": "expires",
+          "display_type": null,
+          "max_value": null,
+          "value": "1806627491"
+        },
+        {
+          "trait_type": "denomination",
+          "display_type": null,
+          "max_value": null,
+          "value": "USDC"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "305",
+      "collection": "manteres",
+      "contract": "0xc7d5df8462ec731c880c50212c07c71a845480bd",
+      "token_standard": "erc721",
+      "name": "mantoresss",
+      "description": "hypersub subscription",
+      "image_url": "https://i2c.seadn.io/base/0xc7d5df8462ec731c880c50212c07c71a845480bd/c6a49362059fedf29c3f8fcf72ce4c/64c6a49362059fedf29c3f8fcf72ce4c.jpeg",
+      "display_image_url": "https://i2c.seadn.io/base/0xc7d5df8462ec731c880c50212c07c71a845480bd/c6a49362059fedf29c3f8fcf72ce4c/64c6a49362059fedf29c3f8fcf72ce4c.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://nft.withfabric.xyz/hypersub/nft/manteres-1x4h63h48r9c/305",
+      "opensea_url": "https://opensea.io/assets/base/0xc7d5df8462ec731c880c50212c07c71a845480bd/305",
+      "updated_at": "2026-12-01T22:48:16.131775",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://storage.withfabric.xyz/loom/9cd1ba03-665f-4682-8a5d-b4c0cd77ab28.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "active",
+          "display_type": null,
+          "max_value": null,
+          "value": "true"
+        },
+        {
+          "trait_type": "created",
+          "display_type": null,
+          "max_value": null,
+          "value": "1767747292"
+        },
+        {
+          "trait_type": "expires",
+          "display_type": null,
+          "max_value": null,
+          "value": "1809219289"
+        },
+        {
+          "trait_type": "denomination",
+          "display_type": null,
+          "max_value": null,
+          "value": "USDC"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": "WyIyMDI2LTAxLTA3VDAwOjU0OjQ5WiIsImFjOTkxYzY1LTIzMjAtM2RmMy04N2IxLTViMjk2NzllODM0NCJd"
+}

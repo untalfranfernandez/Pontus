@@ -1,0 +1,1715 @@
+{
+  "nfts": [
+    {
+      "identifier": "111750625782995305592361908457820782922491361971032576393127894268236319409592",
+      "collection": "ens",
+      "contract": "0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85",
+      "token_standard": "erc721",
+      "name": "jaschlan.eth",
+      "description": "jaschlan.eth, an ENS name.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/3040c3b4ceb4dd5cc699e4ba5ee93b/8d3040c3b4ceb4dd5cc699e4ba5ee93b.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/3040c3b4ceb4dd5cc699e4ba5ee93b/8d3040c3b4ceb4dd5cc699e4ba5ee93b.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://metadata.ens.domains/mainnet/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/111750625782995305592361908457820782922491361971032576393127894268236319409592",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/111750625782995305592361908457820782922491361971032576393127894268236319409592",
+      "updated_at": "2026-12-01T22:48:56.665852",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://metadata.ens.domains/mainnet/registry/jaschlan.eth/image",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Length",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "8"
+        },
+        {
+          "trait_type": "Created Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "1791013379"
+        },
+        {
+          "trait_type": "Domain Level",
+          "display_type": "STRING",
+          "max_value": null,
+          "value": "Base"
+        },
+        {
+          "trait_type": "Length Group",
+          "display_type": "STRING",
+          "max_value": null,
+          "value": "Medium (6-10)"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": "STRING",
+          "max_value": null,
+          "value": "letter"
+        },
+        {
+          "trait_type": "Segment Length",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "8"
+        },
+        {
+          "trait_type": "Expiration Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "1986540755"
+        },
+        {
+          "trait_type": "Migration Status",
+          "display_type": "STRING",
+          "max_value": null,
+          "value": "unmigrated"
+        },
+        {
+          "trait_type": "Registration Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "1791013379"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "6728161",
+      "collection": "poap-v2",
+      "contract": "0x22c1f6050e56d2876009903609a2cc3fef83b415",
+      "token_standard": "erc721",
+      "name": "I met hartl.eth at EthCC 2023",
+      "description": "This POAP proves that the bearer met hartl.eth at EthCC 2023 and scanned their ENS Card.",
+      "image_url": "https://i2c.seadn.io/ethereum/0x22c1f6050e56d2876009903609a2cc3fef83b415/95365a8575eabc29106fdcb5d113d6/1895365a8575eabc29106fdcb5d113d6.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x22c1f6050e56d2876009903609a2cc3fef83b415/95365a8575eabc29106fdcb5d113d6/1895365a8575eabc29106fdcb5d113d6.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.poap.tech/metadata/145123/6728161",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x22c1f6050e56d2876009903609a2cc3fef83b415/6728161",
+      "updated_at": "2026-12-01T22:48:56.665865",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://assets.poap.xyz/i-met-hartleth-at-ethcc-2023-2023-logo-1689856106271.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "city",
+          "display_type": null,
+          "max_value": null,
+          "value": "Paris"
+        },
+        {
+          "trait_type": "country",
+          "display_type": null,
+          "max_value": null,
+          "value": "France"
+        },
+        {
+          "trait_type": "endDate",
+          "display_type": null,
+          "max_value": null,
+          "value": "20-Jul-2023"
+        },
+        {
+          "trait_type": "eventURL",
+          "display_type": null,
+          "max_value": null,
+          "value": "https://ethcc.io/"
+        },
+        {
+          "trait_type": "startDate",
+          "display_type": null,
+          "max_value": null,
+          "value": "17-Jul-2023"
+        },
+        {
+          "trait_type": "virtualEvent",
+          "display_type": null,
+          "max_value": null,
+          "value": "false"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "2381",
+      "collection": "thedevoid",
+      "contract": "0xd547e74f382bb20432f3ea3b51e5abdffc516d0b",
+      "token_standard": "erc721",
+      "name": "Devoid #2381",
+      "description": "Devoid #2381 - Just a normal bros",
+      "image_url": "https://i2c.seadn.io/ethereum/0xd547e74f382bb20432f3ea3b51e5abdffc516d0b/af5be1bf5b020ffc1d36cc8b42365d/a4af5be1bf5b020ffc1d36cc8b42365d.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xd547e74f382bb20432f3ea3b51e5abdffc516d0b/af5be1bf5b020ffc1d36cc8b42365d/a4af5be1bf5b020ffc1d36cc8b42365d.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmPDdXdeR7L8WFcjj8wtWVduev21K1iPBCn2g4oZKUsDnv/2381",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xd547e74f382bb20432f3ea3b51e5abdffc516d0b/2381",
+      "updated_at": "2026-12-01T22:48:56.665871",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmSC9Q3Y8jMRdEchT83829ptYCwVd8Yan3JkAp2ebMM2W1/2381",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Top",
+          "display_type": null,
+          "max_value": null,
+          "value": "Fireman Cap"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Blue"
+        },
+        {
+          "trait_type": "Skin",
+          "display_type": null,
+          "max_value": null,
+          "value": "Yellow"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "Big Mustache"
+        },
+        {
+          "trait_type": "Clothes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Kimono"
+        },
+        {
+          "trait_type": "Glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "No glasses"
+        },
+        {
+          "trait_type": "Blemishes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Clean"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Sky"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "2763",
+      "collection": "kongo",
+      "contract": "0x4009fb683400f6cc5172c935c1f12a0459eef189",
+      "token_standard": "erc721",
+      "name": "Kongo #2621",
+      "description": "Kongo #2621 - Ancient guardians forged in fury.",
+      "image_url": "https://i2c.seadn.io/ethereum/0x4009fb683400f6cc5172c935c1f12a0459eef189/53261fed795311916970ab1324d153/1a53261fed795311916970ab1324d153.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x4009fb683400f6cc5172c935c1f12a0459eef189/53261fed795311916970ab1324d153/1a53261fed795311916970ab1324d153.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmQf6NAGSGJL6PRdhQXuqoQK1GtiLWSMfAGMFF1iVX17dx/2763.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x4009fb683400f6cc5172c935c1f12a0459eef189/2763",
+      "updated_at": "2026-12-01T22:48:56.665877",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmR9Dm3j8zXHinL6smNjjLf3bxxQYApmoubtkjr89fYAmc/2763",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Top",
+          "display_type": null,
+          "max_value": null,
+          "value": "Back-hitaikakushi"
+        },
+        {
+          "trait_type": "Body",
+          "display_type": null,
+          "max_value": null,
+          "value": "Sakura"
+        },
+        {
+          "trait_type": "Chin",
+          "display_type": null,
+          "max_value": null,
+          "value": "Irezumi no agohige"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Long mu"
+        },
+        {
+          "trait_type": "Mask",
+          "display_type": null,
+          "max_value": null,
+          "value": "No mask"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "Kuchi-dake"
+        },
+        {
+          "trait_type": "Collar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Without-collar"
+        },
+        {
+          "trait_type": "Earring",
+          "display_type": null,
+          "max_value": null,
+          "value": "Without-earrings"
+        },
+        {
+          "trait_type": "Body Mark",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unmarked"
+        },
+        {
+          "trait_type": "Oornament",
+          "display_type": null,
+          "max_value": null,
+          "value": "Majin no besuto"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Uguisu"
+        },
+        {
+          "trait_type": "Eye makeup",
+          "display_type": null,
+          "max_value": null,
+          "value": "Shinsei"
+        },
+        {
+          "trait_type": "Rarity Rank",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "2737"
+        },
+        {
+          "trait_type": "Divine Adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Shi no kanmuri"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "thegivingeth",
+      "contract": "0x0bd07ae513d526e82568269bbb1b7d85561d0e22",
+      "token_standard": "erc1155",
+      "name": "The Giving ETH",
+      "description": "The Giving ETH is a storybook by Arthr, NeonGlitch86, and Scamart.\n\nA tale about Pepe, ETH, time, gains, loss, and the things that remain after the market moves on.\n\nClick to turn the pages.",
+      "image_url": "https://i2c.seadn.io/ethereum/0x0bd07ae513d526e82568269bbb1b7d85561d0e22/9ea530c49ce3816a82741deea3132f/1f9ea530c49ce3816a82741deea3132f.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x0bd07ae513d526e82568269bbb1b7d85561d0e22/9ea530c49ce3816a82741deea3132f/1f9ea530c49ce3816a82741deea3132f.png",
+      "display_animation_url": null,
+      "metadata_url": "https://arweave.net/T2kvEI03nB72q4RoA3QmC0RbJq3VL7yhK--uKkBoKRE",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x0bd07ae513d526e82568269bbb1b7d85561d0e22/1",
+      "updated_at": "2026-12-01T22:48:56.665882",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://arweave.net/simPV5fWKKOJ-5lcEDT1b_1ECHQ-Tl0i1rrk-GFT1_c",
+      "original_animation_url": "https://arweave.net/1hvR2tYAFsyQ8tDMzCoqsguWfMHRevQ_zEaaEY6gi1w",
+      "traits": [
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Arthr"
+        },
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "NeonGlitch86"
+        },
+        {
+          "trait_type": "Artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "Scamart"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10065",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10065",
+      "updated_at": "2026-12-01T22:48:56.665890",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10066",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10066",
+      "updated_at": "2026-12-01T22:48:56.665896",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10067",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10067",
+      "updated_at": "2026-12-01T22:48:56.665901",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10064",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10064",
+      "updated_at": "2026-12-01T22:48:56.665905",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10063",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10063",
+      "updated_at": "2026-12-01T22:48:56.665909",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10062",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10062",
+      "updated_at": "2026-12-01T22:48:56.665913",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10058",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10058",
+      "updated_at": "2026-12-01T22:48:56.665917",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10061",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10061",
+      "updated_at": "2026-12-01T22:48:56.665920",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10060",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10060",
+      "updated_at": "2026-12-01T22:48:56.665924",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10059",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10059",
+      "updated_at": "2026-12-01T22:48:56.665927",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10055",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10055",
+      "updated_at": "2026-12-01T22:48:56.665931",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10057",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10057",
+      "updated_at": "2026-12-01T22:48:56.665936",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10056",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10056",
+      "updated_at": "2026-12-01T22:48:56.665940",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10052",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10052",
+      "updated_at": "2026-12-01T22:48:56.665945",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10050",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10050",
+      "updated_at": "2026-12-01T22:48:56.665950",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10046",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10046",
+      "updated_at": "2026-12-01T22:48:56.665955",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10045",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10045",
+      "updated_at": "2026-12-01T22:48:56.665960",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10054",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10054",
+      "updated_at": "2026-12-01T22:48:56.665966",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10053",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10053",
+      "updated_at": "2026-12-01T22:48:56.665971",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10051",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10051",
+      "updated_at": "2026-12-01T22:48:56.665976",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10049",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10049",
+      "updated_at": "2026-12-01T22:48:56.665981",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10048",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10048",
+      "updated_at": "2026-12-01T22:48:56.665986",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10047",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10047",
+      "updated_at": "2026-12-01T22:48:56.665992",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10044",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10044",
+      "updated_at": "2026-12-01T22:48:56.665997",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10043",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10043",
+      "updated_at": "2026-12-01T22:48:56.666003",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10042",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10042",
+      "updated_at": "2026-12-01T22:48:56.666008",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10041",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10041",
+      "updated_at": "2026-12-01T22:48:56.666014",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10040",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10040",
+      "updated_at": "2026-12-01T22:48:56.666020",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10033",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10033",
+      "updated_at": "2026-12-01T22:48:56.666025",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10039",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10039",
+      "updated_at": "2026-12-01T22:48:56.666031",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10038",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10038",
+      "updated_at": "2026-12-01T22:48:56.666036",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10037",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10037",
+      "updated_at": "2026-12-01T22:48:56.666042",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10036",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10036",
+      "updated_at": "2026-12-01T22:48:56.666048",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10035",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10035",
+      "updated_at": "2026-12-01T22:48:56.666053",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10034",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10034",
+      "updated_at": "2026-12-01T22:48:56.666058",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10026",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10026",
+      "updated_at": "2026-12-01T22:48:56.666064",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10172",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10172",
+      "updated_at": "2026-12-01T22:48:56.666069",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10178",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10178",
+      "updated_at": "2026-12-01T22:48:56.666073",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10176",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10176",
+      "updated_at": "2026-12-01T22:48:56.666077",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10175",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10175",
+      "updated_at": "2026-12-01T22:48:56.666080",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10174",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10174",
+      "updated_at": "2026-12-01T22:48:56.666084",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10173",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10173",
+      "updated_at": "2026-12-01T22:48:56.666087",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10171",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10171",
+      "updated_at": "2026-12-01T22:48:56.666091",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10170",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10170",
+      "updated_at": "2026-12-01T22:48:56.666095",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10169",
+      "collection": "slop-packs",
+      "contract": "0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8",
+      "token_standard": "erc721",
+      "name": "Slop Packs Season 1",
+      "description": "A Season 1 Slop Pack. Open it to reveal an NFT from the Season 1 pool. The pack is consumed when opened, and the opening fee is used to burn $SLOP.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/093178befbc6d05af3cda295d8dd6a/ea093178befbc6d05af3cda295d8dd6a.png",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/eb83577a97b5180524700a569ddba4/d6eb83577a97b5180524700a569ddba4.mp4",
+      "metadata_url": "https://cdn.slops.xyz/slop-packs/metadata/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xcd1ac22e5175f1d5bb5b83e882e4b0311e2394e8/10169",
+      "updated_at": "2026-12-01T22:48:56.666098",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://cdn.slops.xyz/slop-packs/image/1",
+      "original_animation_url": "https://cdn.slops.xyz/slop-packs/video/1",
+      "traits": [
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "1"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": "WyIyMDI2LTA1LTMxVDExOjUyOjIzWiIsIjZhYmFmMmM3LWI4NTItM2QwMC1iOGMzLWFlZjk0ZjY0YTkwOCJd"
+}

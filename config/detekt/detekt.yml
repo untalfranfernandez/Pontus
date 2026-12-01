@@ -1,3 +1,6 @@
+build:
+  maxIssues: 0 # any finding fails the build (1.23 equivalent of warningsAsErrors)
+
 # Defaults plus Compose rules (io.nlopez.compose.rules) are layered via buildUponDefaultConfig.
 style:
   UnusedPrivateMember:

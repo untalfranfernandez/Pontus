@@ -1,3 +1,3 @@
 plugins {
-    id("pontus.cmp.feature")
+    id("pontus.screenshots")
 }

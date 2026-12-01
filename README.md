@@ -44,11 +44,11 @@ copied, and never overwrites an existing file unless `--force` is given. Re-runn
 `:androidApp` build tasks and the iOS framework link fail with `add opensea.apiKey to local.properties` when the key
 is missing. Library modules and their tests build without it.
 
+### Linting
+
+- `make lint` applies fixes (Spotless/ktlint, SwiftLint `--fix`), then fails on anything left: detekt, SwiftLint `--strict`, and Android Lint on `androidApp` and every KMP module. It needs `opensea.apiKey` in `local.properties`, because `:androidApp:lint` triggers the key check.
+- `make hooks` installs a pre-commit hook that formats staged Kotlin files (the hooks dir is shared by all worktrees).
+
 ---
 
 Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
-
-### Linting
-
-- `make lint` applies fixes (Spotless/ktlint, detekt autoCorrect, SwiftLint `--fix`), then fails on anything left, including Android Lint on `androidApp` and every KMP module. It needs `opensea.apiKey` in `local.properties`, because `:androidApp:lint` triggers the key check.
-- `make hooks` installs a pre-commit hook that formats staged Kotlin files (the hooks dir is shared by all worktrees).

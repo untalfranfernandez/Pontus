@@ -63,7 +63,7 @@ class HttpClientTest {
         var attempts = 0
         val engine = MockEngine {
             attempts++
-            if (attempts == 1) respond("", HttpStatusCode.TooManyRequests, headersOf(HttpHeaders.RetryAfter, "1"))
+            if (attempts == 1) respond("", HttpStatusCode.TooManyRequests, headersOf(HttpHeaders.RetryAfter, "3"))
             else respond(PAYLOAD, HttpStatusCode.OK, jsonHeaders)
         }
         val startedAt = currentTime
@@ -72,7 +72,22 @@ class HttpClientTest {
 
         assertEquals(NetworkResult.Success(Payload("pontus")), result)
         assertEquals(2, attempts)
-        assertTrue(currentTime - startedAt >= 1_000, "waited ${currentTime - startedAt} ms instead of Retry-After")
+        // 3 s, above the 1 s backoff: only the header can explain the wait
+        assertTrue(currentTime - startedAt >= 3_000, "waited ${currentTime - startedAt} ms instead of Retry-After")
+    }
+
+    @Test
+    fun doesNotRetryServerErrorWithLongRetryAfter() = runTest {
+        val engine = MockEngine {
+            respond("", HttpStatusCode.ServiceUnavailable, headersOf(HttpHeaders.RetryAfter, "3600"))
+        }
+        val startedAt = currentTime
+
+        val result = createHttpClient(engine).fetch<Payload> { url(ENDPOINT) }
+
+        assertEquals(NetworkResult.HttpError(503), result)
+        assertEquals(1, engine.requestHistory.size)
+        assertTrue(currentTime - startedAt < 60_000, "slept ${currentTime - startedAt} ms on a 3600 s Retry-After")
     }
 
     @Test
@@ -126,6 +141,17 @@ class HttpClientTest {
     @Test
     fun invalidJsonIsMalformed() = runTest {
         val engine = MockEngine { respond("""{"name":""", HttpStatusCode.OK, jsonHeaders) }
+
+        val result = createHttpClient(engine).fetch<Payload> { url(ENDPOINT) }
+
+        assertIs<NetworkResult.Malformed>(result)
+    }
+
+    @Test
+    fun nonJsonBodyIsMalformed() = runTest {
+        val engine = MockEngine {
+            respond("<html>", HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, "text/html"))
+        }
 
         val result = createHttpClient(engine).fetch<Payload> { url(ENDPOINT) }
 

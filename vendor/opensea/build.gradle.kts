@@ -4,11 +4,12 @@ plugins {
 }
 
 kotlin {
+    explicitApi()
     sourceSets {
         commonMain.dependencies {
             implementation(project(":core:domain"))
-            implementation(project(":core:network"))
-            implementation(libs.koin.core)
+            api(project(":core:network"))
+            api(libs.koin.core)
         }
         jvmTest.dependencies {
             implementation(libs.ktor.client.mock)

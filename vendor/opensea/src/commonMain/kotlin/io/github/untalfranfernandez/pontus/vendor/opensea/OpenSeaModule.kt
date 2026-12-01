@@ -7,7 +7,7 @@ import org.koin.core.module.Module
 import org.koin.dsl.module
 
 /** Binds [HoldingsSource] to OpenSea. Pass a fake [engine] to serve fixtures instead of the network (ADR-0003). */
-fun openSeaModule(
+public fun openSeaModule(
     apiKey: String,
     engine: HttpClientEngine = platformEngine(),
 ): Module =

@@ -1,20 +1,19 @@
 package io.github.untalfranfernandez.pontus.vendor.opensea
 
 import io.github.untalfranfernandez.pontus.core.domain.Chain
+import io.github.untalfranfernandez.pontus.core.domain.ChainFamily
 import io.github.untalfranfernandez.pontus.core.domain.Chains
-import io.github.untalfranfernandez.pontus.core.domain.EvmAddress
 import io.github.untalfranfernandez.pontus.core.domain.FiatValue
 import io.github.untalfranfernandez.pontus.core.domain.HoldingsError
 import io.github.untalfranfernandez.pontus.core.domain.HoldingsSource
 import io.github.untalfranfernandez.pontus.core.domain.PageCursor
 import io.github.untalfranfernandez.pontus.core.domain.SampleWallets
 import io.github.untalfranfernandez.pontus.core.domain.TokenStandard
-import io.github.untalfranfernandez.pontus.core.domain.WalletAddress
-import io.github.untalfranfernandez.pontus.core.domain.WalletAddressParseResult
 import io.github.untalfranfernandez.pontus.core.domain.toExactString
 import io.ktor.client.engine.mock.MockEngine
 import io.ktor.client.engine.mock.respond
 import io.ktor.client.request.HttpRequestData
+import io.ktor.http.Headers
 import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpStatusCode
 import io.ktor.http.headersOf
@@ -23,9 +22,9 @@ import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.int
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
-import org.koin.core.context.startKoin
-import org.koin.core.context.stopKoin
+import org.koin.dsl.koinApplication
 import java.io.File
+import java.io.IOException
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
@@ -40,11 +39,6 @@ private val jsonHeaders = headersOf(HttpHeaders.ContentType, "application/json")
 
 private fun fixture(path: String): String = File(fixtureDir, path).readText()
 
-private fun address(input: String): WalletAddress {
-    val parsed = assertIs<WalletAddressParseResult.Valid>(WalletAddress.parse(input))
-    return parsed.address
-}
-
 /** Serves [body] with [status] to every request and records the requests. */
 private fun engineOf(
     body: String,
@@ -53,10 +47,11 @@ private fun engineOf(
 ): MockEngine =
     MockEngine {
         val headers =
-            extraHeaders.entries.fold(jsonHeaders) { acc, (k, v) ->
-                io.ktor.http.Headers.build {
-                    appendAll(acc)
-                    append(k, v)
+            Headers.build {
+                appendAll(jsonHeaders)
+                extraHeaders.forEach { (name, value) ->
+                    remove(name) // envelope fixtures repeat content-type; keep one of each
+                    append(name, value)
                 }
             }
         respond(body, status, headers)
@@ -81,9 +76,16 @@ private suspend fun singleNft(
 
 private const val NATIVE = "\"0x0000000000000000000000000000000000000000\""
 
-private val small = address(SampleWallets.SmallWallet.address.value)
-private val vitalik = address("0xd8da6bf26964af9d7eed9e03e53415d37aa96045")
+private val small = SampleWallets.SmallWallet.address
+private val vitalik = SampleWallets.NftCollector.address
+private val empty = SampleWallets.EmptyWallet.address
 private val allChains = Chains.all.toSet()
+
+/** OpenSea slugs for [Chains.all], in the same order. */
+private val expectedChainSlugs = listOf("ethereum", "polygon", "base", "arbitrum", "optimism")
+
+/** A chain [Chains] knows nothing about: the adapter owns the slug mapping and drops it. */
+private val unsupportedChain = Chain("bnb", ChainFamily.Evm, "BNB Chain", "BNB")
 
 class OpenSeaHoldingsSourceTest {
     @Test
@@ -122,7 +124,7 @@ class OpenSeaHoldingsSourceTest {
     fun emptyWalletHasEmptyPagesWithoutCursor() =
         runTest {
             val source = sourceOn(engineOf(fixture("empty/tokens.json")))
-            val tokens = source.tokens(address(SampleWallets.EmptyWallet.address.value), allChains, null)
+            val tokens = source.tokens(empty, allChains, null)
             assertTrue(tokens.items.isEmpty())
             assertNull(tokens.next)
 
@@ -197,9 +199,9 @@ class OpenSeaHoldingsSourceTest {
             val source = sourceOn(engine)
             Chains.all.forEach { source.nfts(small, it, null) }
 
-            engine.requestHistory.zip(Chains.all).forEach { (request, chain) ->
+            engine.requestHistory.zip(expectedChainSlugs).forEach { (request, slug) ->
                 assertEquals(
-                    "/api/v2/chain/${chain.id}/account/${(small as EvmAddress).value}/nfts",
+                    "/api/v2/chain/$slug/account/${small.value}/nfts",
                     request.url.encodedPath,
                 )
                 assertEquals("50", request.url.parameters["limit"])
@@ -222,6 +224,54 @@ class OpenSeaHoldingsSourceTest {
             assertEquals("100", request.url.parameters["limit"])
             assertNull(request.url.parameters["cursor"])
             assertEquals("test-key", request.headers["x-api-key"])
+        }
+
+    @Test
+    fun tokensWithEmptyChainSetReturnEmptyPageWithoutRequest() =
+        runTest {
+            val engine = engineOf(fixture("empty/tokens.json"))
+            val page = sourceOn(engine).tokens(small, emptySet(), null)
+
+            assertTrue(page.items.isEmpty())
+            assertNull(page.next)
+            assertTrue(engine.requestHistory.isEmpty())
+        }
+
+    @Test
+    fun tokensWithNoSupportedChainReturnEmptyPageWithoutRequest() =
+        runTest {
+            val engine = engineOf(fixture("empty/tokens.json"))
+            val page = sourceOn(engine).tokens(small, setOf(unsupportedChain), null)
+
+            assertTrue(page.items.isEmpty())
+            assertNull(page.next)
+            assertTrue(engine.requestHistory.isEmpty())
+        }
+
+    @Test
+    fun tokensRequestMappingDropsUnsupportedChains() =
+        runTest {
+            val engine = engineOf(fixture("empty/tokens.json"))
+            sourceOn(engine).tokens(small, setOf(Chains.Ethereum, unsupportedChain), null)
+
+            assertEquals(
+                listOf("ethereum"),
+                engine.requestHistory
+                    .single()
+                    .url.parameters
+                    .getAll("chains"),
+            )
+        }
+
+    @Test
+    fun nftsOnUnsupportedChainReturnEmptyPageWithoutRequest() =
+        runTest {
+            val engine = engineOf(fixture("empty/nfts-base.json"))
+            val page = sourceOn(engine).nfts(small, unsupportedChain, null)
+
+            assertTrue(page.items.isEmpty())
+            assertNull(page.next)
+            assertTrue(engine.requestHistory.isEmpty())
         }
 
     // ---- edge fixtures ----
@@ -348,6 +398,13 @@ class OpenSeaHoldingsSourceTest {
         }
 
     @Test
+    fun failingEngineMapsToNetwork() =
+        runTest {
+            val source = sourceOn(MockEngine { throw IOException("down") })
+            assertFailsWith<HoldingsError.Network> { source.tokens(small, allChains, null) }
+        }
+
+    @Test
     fun badVendorAddressMapsToUnexpected() =
         runTest {
             val body = fixture("small/tokens.json").replace(NATIVE, "\"0xnope\"")
@@ -375,11 +432,7 @@ class OpenSeaHoldingsSourceTest {
 
     @Test
     fun koinModuleResolvesHoldingsSource() {
-        val koin = startKoin { modules(openSeaModule("k", engineOf(fixture("empty/tokens.json")))) }.koin
-        try {
-            assertIs<HoldingsSource>(koin.get<HoldingsSource>())
-        } finally {
-            stopKoin()
-        }
+        val koin = koinApplication { modules(openSeaModule("k", engineOf(fixture("empty/tokens.json")))) }.koin
+        assertIs<HoldingsSource>(koin.get<HoldingsSource>())
     }
 }

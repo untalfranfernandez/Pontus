@@ -52,7 +52,9 @@ internal class OpenSeaHoldingsSource(
         chains: Set<Chain>,
         cursor: PageCursor?,
     ): Page<Token> {
-        val slugs = chains.map { it.slug() }
+        val slugs = chains.mapNotNull { slugByChain[it] }
+        // Omitting `chains` would ask for every chain, so a request with no mapped chain returns nothing.
+        if (slugs.isEmpty()) return Page(emptyList(), null)
         val dto =
             get<TokenBalancesDto> {
                 url("$BASE_URL/account/${address.hex()}/tokens")
@@ -68,7 +70,7 @@ internal class OpenSeaHoldingsSource(
         chain: Chain,
         cursor: PageCursor?,
     ): Page<Nft> {
-        val slug = chain.slug()
+        val slug = slugByChain[chain] ?: return Page(emptyList(), null)
         val dto =
             get<NftsDto> {
                 url("$BASE_URL/chain/$slug/account/${address.hex()}/nfts")
@@ -124,12 +126,10 @@ internal class OpenSeaHoldingsSource(
         }
 }
 
-private fun Chain.slug(): String {
-    val slug = slugByChain[this]
-    return slug ?: throw HoldingsError.Unexpected(IllegalArgumentException("unsupported chain: $id"))
-}
-
-private fun WalletAddress.hex(): String = (this as EvmAddress).value
+private fun WalletAddress.hex(): String =
+    when (this) {
+        is EvmAddress -> value
+    }
 
 /** Vendor values that break domain invariants (bad address, decimals) surface as [HoldingsError.Unexpected]. */
 private inline fun <T> mapping(block: () -> T): T =

@@ -9,17 +9,13 @@ sealed interface WalletAddress {
         /** Trims [input] and classifies it, reporting the first failing check in enum order. */
         fun parse(input: String): WalletAddressParseResult {
             val trimmed = input.trim()
-            return when {
-                trimmed.isEmpty() -> WalletAddressParseResult.Invalid(InvalidAddressReason.Empty)
-                !trimmed.startsWith("0x") -> WalletAddressParseResult.Invalid(InvalidAddressReason.MissingPrefix)
-                trimmed.length != EIP55_LENGTH -> WalletAddressParseResult.Invalid(InvalidAddressReason.WrongLength)
-                !trimmed.drop(2).all { it.isHexDigit() } ->
-                    WalletAddressParseResult.Invalid(InvalidAddressReason.NonHex)
-                else -> WalletAddressParseResult.Valid(EvmAddress.of(trimmed))
+            val reason = invalidAddressReason(trimmed)
+            return if (reason == null) {
+                WalletAddressParseResult.Valid(EvmAddress.of(trimmed))
+            } else {
+                WalletAddressParseResult.Invalid(reason)
             }
         }
-
-        private const val EIP55_LENGTH = 42
     }
 }
 
@@ -28,9 +24,29 @@ sealed interface WalletAddress {
 value class EvmAddress private constructor(val value: String) : WalletAddress {
 
     companion object {
-        fun of(input: String): EvmAddress = EvmAddress(input.trim().lowercase())
+        /**
+         * Builds an address from a trusted/vendor string, throwing [IllegalArgumentException] when the
+         * shape is not `0x` plus 40 hex characters. For user input use [WalletAddress.parse] instead.
+         */
+        fun of(input: String): EvmAddress {
+            val trimmed = input.trim()
+            val reason = invalidAddressReason(trimmed)
+            require(reason == null) { "invalid EVM address ($reason): $input" }
+            return EvmAddress(trimmed.lowercase())
+        }
     }
 }
+
+/** Null when [input] (already trimmed) is a well-formed EVM address, else the first failing check. */
+private fun invalidAddressReason(input: String): InvalidAddressReason? = when {
+    input.isEmpty() -> InvalidAddressReason.Empty
+    !input.startsWith("0x") -> InvalidAddressReason.MissingPrefix
+    input.length != ADDRESS_LENGTH -> InvalidAddressReason.WrongLength
+    !input.drop(2).all { it.isHexDigit() } -> InvalidAddressReason.NonHex
+    else -> null
+}
+
+private const val ADDRESS_LENGTH = 42
 
 sealed interface WalletAddressParseResult {
     data class Valid(val address: WalletAddress) : WalletAddressParseResult

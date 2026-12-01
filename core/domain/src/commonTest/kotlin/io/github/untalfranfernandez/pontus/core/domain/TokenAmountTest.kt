@@ -22,6 +22,9 @@ class TokenAmountTest {
             listOf("1", "4", "0.0001", "0.0001"),
             listOf("1", "5", "0.00001", "<0.0001"),
             listOf("1000", "0", "1000", "1.0K"),
+            listOf("99999999", "5", "999.99999", "999.9999"),
+            listOf("999999", "0", "999999", "999.9K"),
+            listOf("1000000", "0", "1000000", "1.0M"),
         )
 
         for ((raw, decimals, exact, compact) in cases) {
@@ -38,5 +41,7 @@ class TokenAmountTest {
             assertFailsWith<IllegalArgumentException>(raw) { TokenAmount(raw, 0) }
         }
         assertFailsWith<IllegalArgumentException> { TokenAmount("1", -1) }
+        // ERC-20 decimals is a uint8, so 256 is out of range (and would overflow decimals + 1)
+        assertFailsWith<IllegalArgumentException> { TokenAmount("1", 256) }
     }
 }

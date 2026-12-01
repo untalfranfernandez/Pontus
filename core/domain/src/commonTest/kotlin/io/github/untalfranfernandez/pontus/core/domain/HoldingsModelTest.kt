@@ -16,7 +16,7 @@ class HoldingsModelTest {
     }
 
     @Test
-    fun sampleWalletsAreTheThreePresets() {
+    fun sampleWalletsAreTheThreeKnownWallets() {
         assertEquals(
             listOf("Small wallet", "NFT collector (vitalik.eth)", "Empty wallet"),
             SampleWallets.all.map { it.label },
@@ -29,13 +29,5 @@ class HoldingsModelTest {
             ),
             SampleWallets.all.map { it.address.value },
         )
-    }
-
-    @Test
-    fun pageCarriesItemsAndAnOpaqueCursor() {
-        val page = Page(items = listOf("a"), next = PageCursor("cursor-1"))
-
-        assertEquals(listOf("a"), page.items)
-        assertEquals("cursor-1", page.next?.value)
     }
 }

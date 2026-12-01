@@ -1,6 +1,6 @@
 package io.github.untalfranfernandez.pontus.core.domain
 
-/** A labelled wallet address offered as a search preset. */
+/** A labelled wallet address offered as a choice in search. */
 data class SampleWallet(val label: String, val address: EvmAddress)
 
 object SampleWallets {

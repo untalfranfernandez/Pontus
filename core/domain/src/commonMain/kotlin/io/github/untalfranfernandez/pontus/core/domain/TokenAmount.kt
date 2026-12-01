@@ -4,20 +4,14 @@ package io.github.untalfranfernandez.pontus.core.domain
  * An amount of a token, kept exact as its integer [raw] value and its [decimals].
  * No floating point or 64-bit arithmetic is involved; formatting is pure string arithmetic.
  */
-class TokenAmount(val raw: String, val decimals: Int) {
+data class TokenAmount(val raw: String, val decimals: Int) {
 
     init {
         require(raw.isNotEmpty()) { "raw must not be empty" }
         require(raw.all { it in '0'..'9' }) { "raw must be digits only: $raw" }
-        require(decimals >= 0) { "decimals must be >= 0: $decimals" }
+        // ERC-20 decimals is a uint8; the bound also keeps `decimals + 1` from overflowing
+        require(decimals in 0..255) { "decimals must be in 0..255: $decimals" }
     }
-
-    override fun equals(other: Any?): Boolean =
-        other is TokenAmount && other.raw == raw && other.decimals == decimals
-
-    override fun hashCode(): Int = 31 * raw.hashCode() + decimals
-
-    override fun toString(): String = "TokenAmount($raw, $decimals)"
 }
 
 /** Full precision, no grouping: `0.934048806455946449`. */

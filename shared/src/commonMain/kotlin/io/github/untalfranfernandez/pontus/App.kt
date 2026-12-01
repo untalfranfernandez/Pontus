@@ -1,58 +1,90 @@
 package io.github.untalfranfernandez.pontus
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.safeContentPadding
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import org.jetbrains.compose.resources.painterResource
-import pontus.shared.generated.resources.Res
-import pontus.shared.generated.resources.compose_multiplatform
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+import androidx.navigation3.runtime.NavBackStack
+import androidx.navigation3.runtime.NavKey
+import androidx.navigation3.runtime.entryProvider
+import androidx.navigation3.runtime.rememberNavBackStack
+import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
+import androidx.navigation3.ui.NavDisplay
+import org.koin.compose.viewmodel.koinViewModel
 
 @Composable
-fun App(modifier: Modifier = Modifier) {
+fun App() {
     MaterialTheme {
-        var showContent by remember { mutableStateOf(false) }
-        Column(
-            modifier =
-                modifier
-                    .background(MaterialTheme.colorScheme.primaryContainer)
-                    .safeContentPadding()
-                    .fillMaxSize(),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            Button(onClick = { showContent = !showContent }) {
-                Text("Click me!")
-            }
-            AnimatedVisibility(showContent) {
-                val greeting = remember { Greeting().greet() }
-                Column(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                ) {
-                    Image(painterResource(Res.drawable.compose_multiplatform), null)
-                    Text("Compose: $greeting")
-                }
-            }
-        }
+        PontusNavHost(rememberNavBackStack(routesSavedStateConfiguration, Search))
     }
 }
 
-@Preview
+/** Pops the top route; the root route is never popped, so the back stack never empties. */
+fun NavBackStack<NavKey>.popUnlessRoot() {
+    if (size > 1) removeLastOrNull()
+}
+
 @Composable
-private fun AppPreview() {
-    App()
+fun PontusNavHost(backStack: NavBackStack<NavKey>) {
+    NavDisplay(
+        backStack = backStack,
+        onBack = backStack::popUnlessRoot,
+        entryDecorators =
+            listOf(
+                rememberSaveableStateHolderNavEntryDecorator(),
+                rememberViewModelStoreNavEntryDecorator(),
+            ),
+        entryProvider =
+            entryProvider {
+                entry<Search> {
+                    val viewModel = koinViewModel<SearchViewModel>()
+                    PlaceholderScreen("Search", viewModel, "Open Wallet", null) {
+                        backStack.add(Wallet("0x0000000000000000000000000000000000000000"))
+                    }
+                }
+                entry<Wallet> { route ->
+                    val viewModel = koinViewModel<WalletViewModel>()
+                    PlaceholderScreen("Wallet ${route.address}", viewModel, "Open NFT", backStack::popUnlessRoot) {
+                        backStack.add(NftDetail("ethereum", "0x0", "1"))
+                    }
+                }
+                entry<NftDetail> { route ->
+                    val viewModel = koinViewModel<NftDetailViewModel>()
+                    PlaceholderScreen(
+                        "NFT ${route.chain}/${route.contract}/${route.tokenId}",
+                        viewModel,
+                        null,
+                        backStack::popUnlessRoot,
+                        null,
+                    )
+                }
+            },
+    )
+}
+
+@Composable
+private fun PlaceholderScreen(
+    title: String,
+    viewModel: PlaceholderViewModel,
+    forwardLabel: String?,
+    onBack: (() -> Unit)?,
+    onForward: (() -> Unit)?,
+) {
+    Scaffold { padding ->
+        Column(Modifier.fillMaxSize().padding(padding).padding(16.dp)) {
+            Text(title)
+            Text(viewModel.platform.name)
+            Text("ViewModel ${viewModel.instanceId}", Modifier.testTag("viewModelId"))
+            if (onBack != null) Button(onClick = onBack) { Text("Back") }
+            if (forwardLabel != null && onForward != null) Button(onClick = onForward) { Text(forwardLabel) }
+        }
+    }
 }

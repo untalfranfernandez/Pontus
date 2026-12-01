@@ -1,5 +1,7 @@
 plugins {
     id("pontus.cmp.feature")
+    alias(libs.plugins.kotlinSerialization)
+    alias(libs.plugins.koinCompiler)
     id("pontus.opensea.api.key.check")
 }
 
@@ -28,6 +30,16 @@ kotlin {
         commonMain.dependencies {
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
+            implementation(libs.androidx.lifecycle.viewmodelNavigation3)
+            implementation(libs.navigation3.ui)
+            implementation(libs.koin.core)
+            implementation(libs.koin.composeViewmodel)
+        }
+        iosTest.dependencies {
+            implementation(libs.compose.uiTest)
+        }
+        getByName("androidHostTest").dependencies {
+            implementation(libs.koin.test)
         }
         getByName("androidDeviceTest").dependencies {
             implementation(libs.androidx.testRunner)

@@ -6,4 +6,8 @@ plugins {
     alias(libs.plugins.composeMultiplatform) apply false
     alias(libs.plugins.composeCompiler) apply false
     alias(libs.plugins.kotlinMultiplatform) apply false
+    id("pontus.lint") apply false
 }
+
+// Root-level lint wiring so every module (including androidApp) gets it.
+allprojects { afterEvaluate { apply(plugin = "pontus.lint") } }

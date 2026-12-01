@@ -1,0 +1,5 @@
+included:
+  - iosApp
+
+type_name:
+  excluded: [iOSApp] # Xcode template name for the @main app struct

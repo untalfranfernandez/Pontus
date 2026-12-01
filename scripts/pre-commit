@@ -1,0 +1,10 @@
+#!/bin/sh
+# Format staged Kotlin files with Spotless and re-stage them.
+root=$(git rev-parse --show-toplevel) && cd "$root" || exit 1
+files=$(git diff --cached --name-only --diff-filter=ACM -- '*.kt' '*.kts')
+[ -z "$files" ] && exit 0
+# spotlessIdeHook formats one file per invocation, in every project that owns it.
+for f in $files; do
+  ./gradlew --quiet spotlessApply -PspotlessIdeHook="$root/$f" || exit 1
+  git add -- "$f"
+done

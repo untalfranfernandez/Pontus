@@ -4,7 +4,6 @@ import kotlin.jvm.JvmInline
 
 /** The public identifier a user looks holdings up by. Today only EVM hex addresses exist. */
 sealed interface WalletAddress {
-
     companion object {
         /** Trims [input] and classifies it, reporting the first failing check in enum order. */
         fun parse(input: String): WalletAddressParseResult {
@@ -21,8 +20,9 @@ sealed interface WalletAddress {
 
 /** An EVM address, always stored lowercase. No ENS names and no checksum validation. */
 @JvmInline
-value class EvmAddress private constructor(val value: String) : WalletAddress {
-
+value class EvmAddress private constructor(
+    val value: String,
+) : WalletAddress {
     companion object {
         /**
          * Builds an address from a trusted/vendor string, throwing [IllegalArgumentException] when the
@@ -38,19 +38,25 @@ value class EvmAddress private constructor(val value: String) : WalletAddress {
 }
 
 /** Null when [input] (already trimmed) is a well-formed EVM address, else the first failing check. */
-private fun invalidAddressReason(input: String): InvalidAddressReason? = when {
-    input.isEmpty() -> InvalidAddressReason.Empty
-    !input.startsWith("0x") -> InvalidAddressReason.MissingPrefix
-    input.length != ADDRESS_LENGTH -> InvalidAddressReason.WrongLength
-    !input.drop(2).all { it.isHexDigit() } -> InvalidAddressReason.NonHex
-    else -> null
-}
+private fun invalidAddressReason(input: String): InvalidAddressReason? =
+    when {
+        input.isEmpty() -> InvalidAddressReason.Empty
+        !input.startsWith("0x") -> InvalidAddressReason.MissingPrefix
+        input.length != ADDRESS_LENGTH -> InvalidAddressReason.WrongLength
+        !input.drop(2).all { it.isHexDigit() } -> InvalidAddressReason.NonHex
+        else -> null
+    }
 
 private const val ADDRESS_LENGTH = 42
 
 sealed interface WalletAddressParseResult {
-    data class Valid(val address: WalletAddress) : WalletAddressParseResult
-    data class Invalid(val reason: InvalidAddressReason) : WalletAddressParseResult
+    data class Valid(
+        val address: WalletAddress,
+    ) : WalletAddressParseResult
+
+    data class Invalid(
+        val reason: InvalidAddressReason,
+    ) : WalletAddressParseResult
 }
 
 enum class InvalidAddressReason { Empty, MissingPrefix, WrongLength, NonHex }

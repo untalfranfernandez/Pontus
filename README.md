@@ -26,6 +26,22 @@ Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
 - Android tests: `./gradlew :shared:testAndroidHostTest`
 - iOS tests: `./gradlew :shared:iosSimulatorArm64Test`
 
+### Setting up a new git worktree
+
+Local configuration such as `local.properties` (SDK path, `opensea.apiKey`) is git-ignored, so a fresh
+`git worktree add` lacks it. From inside the new worktree run:
+
+    ./scripts/worktree-setup.sh [--force]
+
+It copies every git-ignored local-config file from the main worktree (keeping relative paths), skips regenerable
+output (`build/`, `.gradle/`, `.kotlin/`, `.idea/`, `xcuserdata/`, `captures/`, `.cxx/`, `node_modules/`), prints what it
+copied, and never overwrites an existing file unless `--force` is given. Re-running it is safe.
+
+### App builds need an OpenSea API key
+
+`:androidApp` build tasks and the iOS framework link fail with `add opensea.apiKey to local.properties` when the key
+is missing. Library modules and their tests build without it.
+
 ---
 
 Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…

@@ -14,12 +14,13 @@ verify: lint test
 verify-ios: test-ios
 	$(GRADLE) :shared:linkDebugFrameworkIosSimulatorArm64
 
-# Apply fixes first (Spotless/ktlint, detekt autoCorrect, SwiftLint --fix, Android Lint), then fail on anything left.
+# Apply fixes first (SwiftLint --fix, Spotless/ktlint), then fail on anything left (SwiftLint, detekt with autoCorrect, Android Lint).
 lint:
 	@command -v swiftlint >/dev/null || { echo "swiftlint not found: brew install swiftlint" >&2; exit 1; }
 	swiftlint --fix --quiet iosApp
+	$(GRADLE) spotlessApply
 	swiftlint lint --strict iosApp
-	$(GRADLE) spotlessApply detekt lint
+	$(GRADLE) --continue detekt lint
 
 screenshots-record screenshots-verify:
 	@echo "$@: stub, nothing to run yet"

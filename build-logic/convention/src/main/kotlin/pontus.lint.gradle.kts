@@ -14,8 +14,7 @@ spotless {
         ktlint(libs.findVersion("ktlint").get().requiredVersion)
     }
     kotlinGradle {
-        target("*.kts")
-        if (project == rootProject) target("settings.gradle.kts", "build-logic/**/*.kts")
+        if (project == rootProject) target("*.kts", "build-logic/**/*.kts") else target("*.kts")
         targetExclude("**/build/**")
         ktlint(libs.findVersion("ktlint").get().requiredVersion)
     }
@@ -39,6 +38,3 @@ tasks.withType<Detekt>().configureEach {
     jvmTarget = "11"
     reports.html.required.set(false)
 }
-
-// Fix first, then fail on anything left.
-tasks.named("detekt") { mustRunAfter("spotlessApply") }

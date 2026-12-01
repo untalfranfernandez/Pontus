@@ -10,7 +10,8 @@ style:
 naming:
   # expect/actual files are named Platform.<target>.kt by convention, never after their one class.
   MatchingDeclarationName:
-    active: false
+    active: true
+    excludes: ['**/*.android.kt', '**/*.ios.kt', '**/*.jvm.kt']
   FunctionNaming:
     ignoreAnnotated: ['Composable']
 Compose:

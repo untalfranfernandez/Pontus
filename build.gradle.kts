@@ -10,4 +10,5 @@ plugins {
 }
 
 // Root-level lint wiring so every module (including androidApp) gets it.
+// afterEvaluate: the plugin must apply after each module's own plugins (Android/KMP) have been applied.
 allprojects { afterEvaluate { apply(plugin = "pontus.lint") } }

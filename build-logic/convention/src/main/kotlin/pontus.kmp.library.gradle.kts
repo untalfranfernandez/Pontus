@@ -1,4 +1,5 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget
 
 plugins {
     id("org.jetbrains.kotlin.multiplatform")
@@ -20,6 +21,18 @@ kotlin {
         minSdk = libs.findVersion("android-minSdk").get().requiredVersion.toInt()
         compilerOptions {
             jvmTarget = JvmTarget.JVM_11
+        }
+    }
+    targets.withType<KotlinNativeTarget>().configureEach {
+        // partial linkage runs at link time, so the flag belongs on the binaries, not the compile tasks
+        binaries.configureEach {
+            freeCompilerArgs += "-Xpartial-linkage-loglevel=ERROR"
+        }
+    }
+    sourceSets {
+        commonTest.dependencies {
+            implementation(libs.findLibrary("kotlin-test").get())
+            implementation(libs.findLibrary("kotlinx-coroutines-test").get())
         }
     }
 }

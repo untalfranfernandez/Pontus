@@ -31,6 +31,7 @@ dependencyResolutionManagement {
 include(":androidApp")
 include(":shared")
 include(":core:domain")
+include(":core:testing")
 include(":core:data")
 include(":core:network")
 include(":core:designsystem")

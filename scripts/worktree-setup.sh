@@ -20,7 +20,17 @@ if [ "$(cd "$target" && pwd -P)" = "$main" ]; then
 fi
 
 # Regenerable output is skipped.
-skip='(^|/)(build|\.gradle|\.kotlin|\.idea|xcuserdata|captures|\.cxx|node_modules)/'
+skip='(^|/)(build|\.gradle|\.kotlin|\.idea|xcuserdata|captures|\.cxx|\.externalNativeBuild|node_modules)/|(^|/)\.DS_Store$'
+
+if [ "$(git -C "$main" rev-parse --is-inside-work-tree 2>/dev/null)" != true ]; then
+  echo "resolved main worktree '$main' is not a git work tree" >&2
+  exit 1
+fi
+
+# Read the list into a file first so a git failure is not hidden by process substitution.
+list=$(mktemp)
+trap 'rm -f "$list"' EXIT
+git -C "$main" ls-files --others --ignored --exclude-standard -z > "$list"
 
 copied=0
 while IFS= read -r -d '' rel; do
@@ -31,6 +41,6 @@ while IFS= read -r -d '' rel; do
   cp -p "$main/$rel" "$dest"
   echo "copied $rel"
   copied=$((copied + 1))
-done < <(git -C "$main" ls-files --others --ignored --exclude-standard -z)
+done < "$list"
 
 echo "done: $copied file(s) copied"

@@ -1,0 +1,21 @@
+{
+  "token_balances": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "chain": "ethereum",
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "image_url": "https://raw2.seadn.io/currency_logos/ETH.svg",
+      "usd_price": "1651.47",
+      "decimals": 18,
+      "opensea_url": "https://opensea.io/token/ethereum/0x0000000000000000000000000000000000000000",
+      "quantity": "0.934048806455946449",
+      "quantity_raw": "934048806455946449",
+      "usd_value": "1542.55358240",
+      "status": "OK",
+      "base_token_liquidity_usd": null,
+      "quote_token_liquidity_usd": null
+    }
+  ],
+  "next": "WzQ2LjIxNDY2OTM0MDA4MzIsIjFlMjM4MzgyLTA1YWUtM2YwYS05MzBjLWM1MzY1OGFhMDdlZiIsImQ4"
+}

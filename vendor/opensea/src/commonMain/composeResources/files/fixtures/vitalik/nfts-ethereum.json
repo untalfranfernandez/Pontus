@@ -1,0 +1,3240 @@
+{
+  "nfts": [
+    {
+      "identifier": "700",
+      "collection": "happy-animals-ethereum-edition",
+      "contract": "0x79a88e55a3c5345794999c5a36cac0f74766329b",
+      "token_standard": "erc721",
+      "name": "Happy Cat #0700 (Ethereum)",
+      "description": "Discover the Happy Cat, part of the HAPPY ANIMALS Ethereum digital art collection. This NFT features animal-inspired collectible artwork.",
+      "image_url": "https://i2c.seadn.io/ethereum/0x79a88e55a3c5345794999c5a36cac0f74766329b/6fd6e6d8c5f92c1455717980e9a6c2/b46fd6e6d8c5f92c1455717980e9a6c2.webp",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x79a88e55a3c5345794999c5a36cac0f74766329b/6fd6e6d8c5f92c1455717980e9a6c2/b46fd6e6d8c5f92c1455717980e9a6c2.webp",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeihhsctw5u7wfevb3w6k6kv2f4bu5rlqq23yseqhtqrkym3volpnp4/0700.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x79a88e55a3c5345794999c5a36cac0f74766329b/700",
+      "updated_at": "2026-12-01T22:48:15.157501",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeifjnnsbplwib7sushjjytltqclbxnviq5un52fkv2mwtit2ke5k4m/0700.webp",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Family",
+          "display_type": null,
+          "max_value": null,
+          "value": "Felidae"
+        },
+        {
+          "trait_type": "Scarcity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Least Concern"
+        },
+        {
+          "trait_type": "Animal Name",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cat"
+        },
+        {
+          "trait_type": "Type of Animal",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mammal"
+        },
+        {
+          "trait_type": "Collection Number",
+          "display_type": null,
+          "max_value": null,
+          "value": "#021"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1337",
+      "collection": "blootmf",
+      "contract": "0xff006c70ccfe8552e344b299d28aa84cefda8b11",
+      "token_standard": "erc721",
+      "name": "#1337",
+      "description": "Bloot Middle Fingerz (BlootMF)",
+      "image_url": "https://i2c.seadn.io/ethereum/0xff006c70ccfe8552e344b299d28aa84cefda8b11/fcd517445eb1cac0a3b1f3acfff2d222.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xff006c70ccfe8552e344b299d28aa84cefda8b11/fcd517445eb1cac0a3b1f3acfff2d222.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmeGktiAWq8kFhEmPuPhXNHiybJrefo9WWhwdt1JiVhrjm/1337",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xff006c70ccfe8552e344b299d28aa84cefda8b11/1337",
+      "updated_at": "2026-12-01T22:48:15.157514",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Body",
+          "display_type": null,
+          "max_value": null,
+          "value": "pink"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "yellow heart glasses"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "purple lips"
+        },
+        {
+          "trait_type": "On Head",
+          "display_type": null,
+          "max_value": null,
+          "value": "snot"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "green"
+        },
+        {
+          "trait_type": "Body Object",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Stake Booster",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "pink hearts"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "5004",
+      "collection": "blootofficial",
+      "contract": "0x4f8730e0b32b04beaa5757e5aea3aef970e5b613",
+      "token_standard": "erc721",
+      "name": "Bloot #5004",
+      "description": "Bloot is basically worthless.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x4f8730e0b32b04beaa5757e5aea3aef970e5b613/fd556b92f5ceb0af5dd32a829d2e66f2.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x4f8730e0b32b04beaa5757e5aea3aef970e5b613/fd556b92f5ceb0af5dd32a829d2e66f2.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x4f8730e0b32b04beaa5757e5aea3aef970e5b613/5004",
+      "updated_at": "2026-12-01T22:48:15.157520",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "109",
+      "collection": "miyamaker",
+      "contract": "0xb86b68bca287afd48f81d1f792db69368664a120",
+      "token_standard": "erc721",
+      "name": "Miyamaker #109",
+      "description": "Through years of dedication, trials and tribulations, we have built our opus of human coordination. In a time when new technologies beckon a new beginning, a new order can only be attained through sheer force of will. For six hundred and seventy-five days these images lay dormant, hidden within a private channel between co-conspirators, waiting for an ordained techno renaissance: a holy time when the imagery would embark on a journey toward eternal salvation. Now they are etched forever into the dark forest, a beacon of golden light for those who would attack, slaughter, and be reborn.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xb86b68bca287afd48f81d1f792db69368664a120/835ee8fac5c76e392b81f3c99f6dcc/96835ee8fac5c76e392b81f3c99f6dcc.jpeg",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xb86b68bca287afd48f81d1f792db69368664a120/835ee8fac5c76e392b81f3c99f6dcc/96835ee8fac5c76e392b81f3c99f6dcc.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://www.miyamaker.com/reveal/miyamaker/109",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xb86b68bca287afd48f81d1f792db69368664a120/109",
+      "updated_at": "2026-12-01T22:48:15.157525",
+      "is_disabled": false,
+      "is_nsfw": true,
+      "original_image_url": "https://www.miyamaker.com/reveal/miyamaker/image/109",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Hat",
+          "display_type": null,
+          "max_value": null,
+          "value": "Strawbie"
+        },
+        {
+          "trait_type": "Top",
+          "display_type": null,
+          "max_value": null,
+          "value": "Punk Rock Miya Jacket"
+        },
+        {
+          "trait_type": "Body",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mexican"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Alien"
+        },
+        {
+          "trait_type": "Hair",
+          "display_type": null,
+          "max_value": null,
+          "value": "Pink and Blue blend Bangs Copy"
+        },
+        {
+          "trait_type": "Nose",
+          "display_type": null,
+          "max_value": null,
+          "value": "Shiny Blush"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "smile 1"
+        },
+        {
+          "trait_type": "Piece",
+          "display_type": null,
+          "max_value": null,
+          "value": "1391"
+        },
+        {
+          "trait_type": "Overlay 3",
+          "display_type": null,
+          "max_value": null,
+          "value": "Golden Sword and Severed Snake"
+        },
+        {
+          "trait_type": "Right Arm",
+          "display_type": null,
+          "max_value": null,
+          "value": "Stainless Steel Handgun"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "21e8 Farm In Holy Cathedral"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "110",
+      "collection": "miyamaker",
+      "contract": "0xb86b68bca287afd48f81d1f792db69368664a120",
+      "token_standard": "erc721",
+      "name": "Miyamaker #110",
+      "description": "Through years of dedication, trials and tribulations, we have built our opus of human coordination. In a time when new technologies beckon a new beginning, a new order can only be attained through sheer force of will. For six hundred and seventy-five days these images lay dormant, hidden within a private channel between co-conspirators, waiting for an ordained techno renaissance: a holy time when the imagery would embark on a journey toward eternal salvation. Now they are etched forever into the dark forest, a beacon of golden light for those who would attack, slaughter, and be reborn.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xb86b68bca287afd48f81d1f792db69368664a120/588f7219021574bff0306d4d3218f4/0d588f7219021574bff0306d4d3218f4.jpeg",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xb86b68bca287afd48f81d1f792db69368664a120/588f7219021574bff0306d4d3218f4/0d588f7219021574bff0306d4d3218f4.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://www.miyamaker.com/reveal/miyamaker/110",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xb86b68bca287afd48f81d1f792db69368664a120/110",
+      "updated_at": "2026-12-01T22:48:15.157529",
+      "is_disabled": false,
+      "is_nsfw": true,
+      "original_image_url": "https://www.miyamaker.com/reveal/miyamaker/image/110",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Top",
+          "display_type": null,
+          "max_value": null,
+          "value": "Red Ruffled Dress"
+        },
+        {
+          "trait_type": "Body",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mexican"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Squinted Bushy Brows"
+        },
+        {
+          "trait_type": "Hair",
+          "display_type": null,
+          "max_value": null,
+          "value": "Green Seaweef hair with Pink Strips and Jellyfish Bow"
+        },
+        {
+          "trait_type": "Nose",
+          "display_type": null,
+          "max_value": null,
+          "value": "Shiny Blush"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "mini frown"
+        },
+        {
+          "trait_type": "Piece",
+          "display_type": null,
+          "max_value": null,
+          "value": "8430"
+        },
+        {
+          "trait_type": "Wings",
+          "display_type": null,
+          "max_value": null,
+          "value": "Angel Wings"
+        },
+        {
+          "trait_type": "Right Arm",
+          "display_type": null,
+          "max_value": null,
+          "value": "Golden Axe"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Y2K Browser"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "129",
+      "collection": "burn-buddy-contract-collection",
+      "contract": "0x1e656f771367d935707f5f13992ccaa1dc6aa742",
+      "token_standard": "erc1155",
+      "name": "BBCC #129",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x1e656f771367d935707f5f13992ccaa1dc6aa742/005670eca25ef682ab6b80b3192901/43005670eca25ef682ab6b80b3192901.jpeg",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x1e656f771367d935707f5f13992ccaa1dc6aa742/005670eca25ef682ab6b80b3192901/43005670eca25ef682ab6b80b3192901.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeicn7itvhgkyam4rg7zsl3hfkt4mlflajaqarcw42oqvoyal5vpw6q/129",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x1e656f771367d935707f5f13992ccaa1dc6aa742/129",
+      "updated_at": "2026-12-01T22:48:15.157533",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeidd6ltkfregp4kuz6x4qtncmcffbpf4lyuhrxug64mmqovxhwh5vm",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "EYES",
+          "display_type": null,
+          "max_value": null,
+          "value": "GOGGLES"
+        },
+        {
+          "trait_type": "MASK",
+          "display_type": null,
+          "max_value": null,
+          "value": "BLUE"
+        },
+        {
+          "trait_type": "RADIO",
+          "display_type": null,
+          "max_value": null,
+          "value": "TAPE"
+        },
+        {
+          "trait_type": "GENDER",
+          "display_type": null,
+          "max_value": null,
+          "value": "MALE"
+        },
+        {
+          "trait_type": "ARM PATCH",
+          "display_type": null,
+          "max_value": null,
+          "value": "DIAMOND"
+        },
+        {
+          "trait_type": "AMMO POUCH",
+          "display_type": null,
+          "max_value": null,
+          "value": "DIAMOND"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "8",
+      "collection": "qr3",
+      "contract": "0x640c5bc49d754fd973ff3c499c95672eeeee5465",
+      "token_standard": "erc721",
+      "name": "vitalik",
+      "description": "A name you can scan. From the side it is a balloon bouquet in autumn; from straight above it is a working QR code that opens qr3.im/vitalik.",
+      "image_url": "https://i2c.seadn.io/ethereum/0x640c5bc49d754fd973ff3c499c95672eeeee5465/53a8b59c00faf8bf27ff97c0e2a2b9/2453a8b59c00faf8bf27ff97c0e2a2b9.jpeg",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x640c5bc49d754fd973ff3c499c95672eeeee5465/53a8b59c00faf8bf27ff97c0e2a2b9/2453a8b59c00faf8bf27ff97c0e2a2b9.jpeg",
+      "display_animation_url": "https://qr3.im/embed/8",
+      "metadata_url": "https://api.qr3.im/token/8",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x640c5bc49d754fd973ff3c499c95672eeeee5465/8",
+      "updated_at": "2026-12-01T22:48:15.157538",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.qr3.im/token/8/square?v=11o59ow",
+      "original_animation_url": "https://qr3.im/embed/8",
+      "traits": [
+        {
+          "trait_type": "Grid",
+          "display_type": null,
+          "max_value": null,
+          "value": "25\u00d725"
+        },
+        {
+          "trait_type": "Colour",
+          "display_type": null,
+          "max_value": null,
+          "value": "Harvest"
+        },
+        {
+          "trait_type": "Object",
+          "display_type": null,
+          "max_value": null,
+          "value": "Balloons"
+        },
+        {
+          "trait_type": "Season",
+          "display_type": null,
+          "max_value": null,
+          "value": "Autumn"
+        },
+        {
+          "trait_type": "Name length",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "7"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "10",
+      "collection": "cocorian-treasury",
+      "contract": "0x45e85e4b70684f13858594f0e2c672dce663317a",
+      "token_standard": "erc721",
+      "name": "Woofer #10",
+      "description": "Woofer",
+      "image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/7c26ce18f2611fd28246b88ec1b4ed/547c26ce18f2611fd28246b88ec1b4ed.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/7c26ce18f2611fd28246b88ec1b4ed/547c26ce18f2611fd28246b88ec1b4ed.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmRdzBqdCzfkq7vCmKiDatvQjMJzX7uS4jjdypmpctpXfw/10",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/10",
+      "updated_at": "2026-12-01T22:48:15.157542",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeicvpcug5azpeh7uufu3ryvkus6pij3eh264kvygodnrxfsibemapu",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Base",
+          "display_type": null,
+          "max_value": null,
+          "value": "Original"
+        },
+        {
+          "trait_type": "Headwear",
+          "display_type": null,
+          "max_value": null,
+          "value": "Japan hat"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Blue code"
+        },
+        {
+          "trait_type": "Accessories",
+          "display_type": null,
+          "max_value": null,
+          "value": "IEWT"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "201",
+      "collection": "cocorian-treasury",
+      "contract": "0x45e85e4b70684f13858594f0e2c672dce663317a",
+      "token_standard": "erc721",
+      "name": "Woofer #201",
+      "description": "Woofer",
+      "image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/b212a0ade73caeffc12b472d2b7875/74b212a0ade73caeffc12b472d2b7875.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/b212a0ade73caeffc12b472d2b7875/74b212a0ade73caeffc12b472d2b7875.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmRdzBqdCzfkq7vCmKiDatvQjMJzX7uS4jjdypmpctpXfw/201",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/201",
+      "updated_at": "2026-12-01T22:48:15.157546",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeiey2n7x7bg264mex4qyhzguexcekxbvnkrrpdu3pzeyz4yxyfb3ui",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Base",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cyborg"
+        },
+        {
+          "trait_type": "Costume",
+          "display_type": null,
+          "max_value": null,
+          "value": "Believe"
+        },
+        {
+          "trait_type": "Headwear",
+          "display_type": null,
+          "max_value": null,
+          "value": "Trader"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Viol code"
+        },
+        {
+          "trait_type": "Accessories",
+          "display_type": null,
+          "max_value": null,
+          "value": "Card"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "745",
+      "collection": "cocorian-treasury",
+      "contract": "0x45e85e4b70684f13858594f0e2c672dce663317a",
+      "token_standard": "erc721",
+      "name": "Woofer #745",
+      "description": "Woofer",
+      "image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/d1e5ecd1bc5eecd3e3b44c561e16a9/2bd1e5ecd1bc5eecd3e3b44c561e16a9.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/d1e5ecd1bc5eecd3e3b44c561e16a9/2bd1e5ecd1bc5eecd3e3b44c561e16a9.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmRdzBqdCzfkq7vCmKiDatvQjMJzX7uS4jjdypmpctpXfw/745",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/745",
+      "updated_at": "2026-12-01T22:48:15.157549",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeihkql74suuhr2ladwtryjeaqvptdecmzlvg5h5gktfxoo55xdspae",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Base",
+          "display_type": null,
+          "max_value": null,
+          "value": "Original"
+        },
+        {
+          "trait_type": "Headwear",
+          "display_type": null,
+          "max_value": null,
+          "value": "Wake up glasses"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Red arrow"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "743",
+      "collection": "cocorian-treasury",
+      "contract": "0x45e85e4b70684f13858594f0e2c672dce663317a",
+      "token_standard": "erc721",
+      "name": "Woofer #743",
+      "description": "Woofer",
+      "image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/152abd63980e1478dfc66cd84ba8a8/a6152abd63980e1478dfc66cd84ba8a8.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/152abd63980e1478dfc66cd84ba8a8/a6152abd63980e1478dfc66cd84ba8a8.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmRdzBqdCzfkq7vCmKiDatvQjMJzX7uS4jjdypmpctpXfw/743",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/743",
+      "updated_at": "2026-12-01T22:48:15.157552",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeicfrauwpg6nhjxz5lulg7xa5vlro2xafzeoivx2enlagtqyfbjasm",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Base",
+          "display_type": null,
+          "max_value": null,
+          "value": "Original"
+        },
+        {
+          "trait_type": "Costume",
+          "display_type": null,
+          "max_value": null,
+          "value": "White vibe"
+        },
+        {
+          "trait_type": "Headwear",
+          "display_type": null,
+          "max_value": null,
+          "value": "Armor"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Blue code"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "744",
+      "collection": "cocorian-treasury",
+      "contract": "0x45e85e4b70684f13858594f0e2c672dce663317a",
+      "token_standard": "erc721",
+      "name": "Woofer #744",
+      "description": "Woofer",
+      "image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/542a56a91191b1f1766b488c243f2a/4a542a56a91191b1f1766b488c243f2a.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/542a56a91191b1f1766b488c243f2a/4a542a56a91191b1f1766b488c243f2a.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmRdzBqdCzfkq7vCmKiDatvQjMJzX7uS4jjdypmpctpXfw/744",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x45e85e4b70684f13858594f0e2c672dce663317a/744",
+      "updated_at": "2026-12-01T22:48:15.157556",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeibi3i4kjav6rj4qc4cik3dvvqojaxhvnaupgar6ebluywu7xcl6hy",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Back",
+          "display_type": null,
+          "max_value": null,
+          "value": "Katana"
+        },
+        {
+          "trait_type": "Base",
+          "display_type": null,
+          "max_value": null,
+          "value": "Happy  Woofer"
+        },
+        {
+          "trait_type": "Costume",
+          "display_type": null,
+          "max_value": null,
+          "value": "Believe"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Lavanda"
+        },
+        {
+          "trait_type": "Accessories",
+          "display_type": null,
+          "max_value": null,
+          "value": "Book"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "7",
+      "collection": "zkwords",
+      "contract": "0x86c38f0612afe24bfe24283e78fdc14a97098930",
+      "token_standard": "erc721",
+      "name": "zkwords #7",
+      "description": "EIP-7702 is innocent. Fuck North Korean hackers.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/19473cb8daeb25fd04d7eb53cb3031/9019473cb8daeb25fd04d7eb53cb3031.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/19473cb8daeb25fd04d7eb53cb3031/9019473cb8daeb25fd04d7eb53cb3031.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/7",
+      "updated_at": "2026-12-01T22:48:15.157559",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "6",
+      "collection": "zkwords",
+      "contract": "0x86c38f0612afe24bfe24283e78fdc14a97098930",
+      "token_standard": "erc721",
+      "name": "zkwords #6",
+      "description": "In @VitalikButerin\u2019s Snowmoon, a watch can check that a passing drone meets a safety rule without learning who owns it.\nI keep thinking about how much extra information we\u2019ve come to accept as the price of participating online.\nEven an old opinion can become something a stranger uses to decide what sort of person you are.\nWith zkwords, we\u2019re trying to separate the eligibility check from the writing, proving the required holdings and respecting a 24-hour interval without publishing the holding address.\nThe words themselves can still give you away, so that privacy has limits.\nStill, I like the possibility of disagreeing with something you wrote yesterday without having to defend your entire history.\nWhen every thought becomes part of a public reputation, changing your mind starts to feel expensive.\nI wonder how much certainty online comes from people protecting the person their profile says they are.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/fa254a9b930ef8f104f5d603015d13/defa254a9b930ef8f104f5d603015d13.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/fa254a9b930ef8f104f5d603015d13/defa254a9b930ef8f104f5d603015d13.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/6",
+      "updated_at": "2026-12-01T22:48:15.157563",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "5",
+      "collection": "zkwords",
+      "contract": "0x86c38f0612afe24bfe24283e78fdc14a97098930",
+      "token_standard": "erc721",
+      "name": "zkwords #5",
+      "description": "0xF0F4a061f6E0580a46932F8ea9724F2E5CF7313a",
+      "image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/d1906ff155948fea9a2e1be81dc6bc/f2d1906ff155948fea9a2e1be81dc6bc.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/d1906ff155948fea9a2e1be81dc6bc/f2d1906ff155948fea9a2e1be81dc6bc.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/5",
+      "updated_at": "2026-12-01T22:48:15.157566",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4",
+      "collection": "zkwords",
+      "contract": "0x86c38f0612afe24bfe24283e78fdc14a97098930",
+      "token_standard": "erc721",
+      "name": "zkwords #4",
+      "description": "In @VitalikButerin\u2019s Snowmoon, a gate checks that someone has a valid ticket without learning who they are. That small detail made me wonder why publishing online so often starts with building a public identity.\n\nWith zkwords, we\u2019re trying something similar: prove that you hold enough tokens and respect a 24-hour publishing interval, without attaching your holding address to the post. Registration is still public, and timing or the words themselves can give someone away.\n\nWhat interests me is what happens when the writing stays on Ethereum, while the author has more room to remain unknown. Without a profile to inspect, readers have fewer shortcuts for deciding whether the words deserve attention. I wonder how many worthwhile thoughts never get written because their authors cannot afford to have them follow their name forever.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/8b6387d2728de22ed63915e95cb54e/458b6387d2728de22ed63915e95cb54e.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/8b6387d2728de22ed63915e95cb54e/458b6387d2728de22ed63915e95cb54e.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/4",
+      "updated_at": "2026-12-01T22:48:15.157569",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "3",
+      "collection": "zkwords",
+      "contract": "0x86c38f0612afe24bfe24283e78fdc14a97098930",
+      "token_standard": "erc721",
+      "name": "zkwords #3",
+      "description": "I am okay with Kimi 3.1 deliberately leaving out top-end offensive cyber capabilities from their training data.\n\nDiscriminating against use cases is MUCH less bad than discriminating against users. And the world does need all the time it can get to prepare, harden, check old code, (properly) formally verify new code, etc before the full weight of very powerful cyber attacks is upon us.\n\nAnd if this first big wave of AI risk is not handled well, then we may well get a dystopia of highly locked down models, KYC gating on everything, highly intrusive surveillance on everything, a society where you may be a second or third or fourth-class citizen in terms of model access based on your credentials and nationality.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/ca457a4823e58861ca2b12e1e631fa/8aca457a4823e58861ca2b12e1e631fa.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/ca457a4823e58861ca2b12e1e631fa/8aca457a4823e58861ca2b12e1e631fa.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/3",
+      "updated_at": "2026-12-01T22:48:15.157572",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "2",
+      "collection": "zkwords",
+      "contract": "0x86c38f0612afe24bfe24283e78fdc14a97098930",
+      "token_standard": "erc721",
+      "name": "zkwords #2",
+      "description": "For anyone getting into biology, please consider taking airborne disease resistance more seriously.\n\nIt's a super important area of medicine that is a huge cause of death and sickness but easily gets forgotten. We're likely to get many more airborne plagues in the future due to the combination of not just extremely dense and interconnected society (including city and farm animals), but also accidents from bio research and offensive biotech (both from random people and from secret government programs that can easily get themselves exempted from safety restrictions), all enhanced by powerful AI.\n\nRight now, this area is getting way less love than longevity research (which continues to be super important!), but it's an area where there are lots of unclaimed wins that we know exactly how to do (but are not yet doing) with present-day tech:\n\n* early detection\n* passive universal testing\n* filtration/ventilation/UVC\n* better vaccines (including making them open source and open science)\n* cryptography to make all of the above privacy-preserving\n\nWe can have China-level pandemic resistance with Sweden-level limited intrusion into people's lives, and then go even further. We just have to actually do the work for it.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/df9c557c1fff3734159ed48a2f1cc3/6edf9c557c1fff3734159ed48a2f1cc3.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/df9c557c1fff3734159ed48a2f1cc3/6edf9c557c1fff3734159ed48a2f1cc3.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/2",
+      "updated_at": "2026-12-01T22:48:15.157575",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "zkwords",
+      "contract": "0x86c38f0612afe24bfe24283e78fdc14a97098930",
+      "token_standard": "erc721",
+      "name": "zkwords #1",
+      "description": "Hello World",
+      "image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/5aa0ce0a2b0ca55286f60d09a10343/d75aa0ce0a2b0ca55286f60d09a10343.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/5aa0ce0a2b0ca55286f60d09a10343/d75aa0ce0a2b0ca55286f60d09a10343.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x86c38f0612afe24bfe24283e78fdc14a97098930/1",
+      "updated_at": "2026-12-01T22:48:15.157578",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "621",
+      "collection": "unlockablecontents",
+      "contract": "0x50a76d644ccd4b3e2ca0169fe52f0ed0292cee58",
+      "token_standard": "erc1155",
+      "name": "Kitty ",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x50a76d644ccd4b3e2ca0169fe52f0ed0292cee58/05e2bdebd454303a75db6afbb8f057/3805e2bdebd454303a75db6afbb8f057.gif",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x50a76d644ccd4b3e2ca0169fe52f0ed0292cee58/05e2bdebd454303a75db6afbb8f057/3805e2bdebd454303a75db6afbb8f057.gif",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/bafybeifyzjdjzgpzrj6js76sbce3m4mdwnmul4hh6qh2xnhtu7rxhrcwxu/621",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x50a76d644ccd4b3e2ca0169fe52f0ed0292cee58/621",
+      "updated_at": "2026-12-01T22:48:15.157582",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreiap7y27tprcbo7lnvqbzt3in674z7ch25kniedfd4jhh5lub76rmq",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 10001,
+      "quantity_string": "10001"
+    },
+    {
+      "identifier": "1617",
+      "collection": "satoshinakamoto-nft",
+      "contract": "0x53edeacda5167731d830f6e9fc17d365f5070060",
+      "token_standard": "erc721",
+      "name": "Sliver4372",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/3624321eba4fc49a3ddf5d96d947bf/833624321eba4fc49a3ddf5d96d947bf.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/3624321eba4fc49a3ddf5d96d947bf/833624321eba4fc49a3ddf5d96d947bf.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.zbctoken.com/metadata/1617.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/1617",
+      "updated_at": "2026-12-01T22:48:15.157585",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.zbctoken.com/metadata/image/1617.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "Bitcoin Eye Mask"
+        },
+        {
+          "trait_type": "clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hoodie"
+        },
+        {
+          "trait_type": "hairstyle",
+          "display_type": null,
+          "max_value": null,
+          "value": "Red hair"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Green"
+        },
+        {
+          "trait_type": "chest emblem",
+          "display_type": null,
+          "max_value": null,
+          "value": "Label"
+        },
+        {
+          "trait_type": "hand adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Pendant"
+        },
+        {
+          "trait_type": "special effects",
+          "display_type": null,
+          "max_value": null,
+          "value": "Multi-beam Laser"
+        },
+        {
+          "trait_type": "facial adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Sideburns"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1598",
+      "collection": "satoshinakamoto-nft",
+      "contract": "0x53edeacda5167731d830f6e9fc17d365f5070060",
+      "token_standard": "erc721",
+      "name": "Sliver5417",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/b21569982c7dd9799f9fe69e46d867/24b21569982c7dd9799f9fe69e46d867.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/b21569982c7dd9799f9fe69e46d867/24b21569982c7dd9799f9fe69e46d867.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.zbctoken.com/metadata/1598.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/1598",
+      "updated_at": "2026-12-01T22:48:15.157588",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.zbctoken.com/metadata/image/1598.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "Holographic Glasses"
+        },
+        {
+          "trait_type": "clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Sweatshirt"
+        },
+        {
+          "trait_type": "hairstyle",
+          "display_type": null,
+          "max_value": null,
+          "value": "Headscarf"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Green"
+        },
+        {
+          "trait_type": "chest emblem",
+          "display_type": null,
+          "max_value": null,
+          "value": "Label"
+        },
+        {
+          "trait_type": "hand adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Banana"
+        },
+        {
+          "trait_type": "special effects",
+          "display_type": null,
+          "max_value": null,
+          "value": "Laser"
+        },
+        {
+          "trait_type": "facial adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cigarette"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1594",
+      "collection": "satoshinakamoto-nft",
+      "contract": "0x53edeacda5167731d830f6e9fc17d365f5070060",
+      "token_standard": "erc721",
+      "name": "Sliver1777",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/713075589e91332e52f93e4424a099/7e713075589e91332e52f93e4424a099.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/713075589e91332e52f93e4424a099/7e713075589e91332e52f93e4424a099.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.zbctoken.com/metadata/1594.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/1594",
+      "updated_at": "2026-12-01T22:48:15.157592",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.zbctoken.com/metadata/image/1594.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "Monocle"
+        },
+        {
+          "trait_type": "clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Anonymous Cloak"
+        },
+        {
+          "trait_type": "hairstyle",
+          "display_type": null,
+          "max_value": null,
+          "value": "Men's Hairstyles"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Green"
+        },
+        {
+          "trait_type": "chest emblem",
+          "display_type": null,
+          "max_value": null,
+          "value": "Label"
+        },
+        {
+          "trait_type": "hand adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Smart Contract Scroll"
+        },
+        {
+          "trait_type": "special effects",
+          "display_type": null,
+          "max_value": null,
+          "value": "Laser"
+        },
+        {
+          "trait_type": "facial adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Pipe"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1579",
+      "collection": "satoshinakamoto-nft",
+      "contract": "0x53edeacda5167731d830f6e9fc17d365f5070060",
+      "token_standard": "erc721",
+      "name": "Sliver4442",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/f5440abc188ecc33b51a803b9358d8/48f5440abc188ecc33b51a803b9358d8.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/f5440abc188ecc33b51a803b9358d8/48f5440abc188ecc33b51a803b9358d8.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.zbctoken.com/metadata/1579.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/1579",
+      "updated_at": "2026-12-01T22:48:15.157595",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.zbctoken.com/metadata/image/1579.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "Bitcoin Eye Mask"
+        },
+        {
+          "trait_type": "clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hoodie"
+        },
+        {
+          "trait_type": "hairstyle",
+          "display_type": null,
+          "max_value": null,
+          "value": "Men's Hairstyles"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Green"
+        },
+        {
+          "trait_type": "chest emblem",
+          "display_type": null,
+          "max_value": null,
+          "value": "Label"
+        },
+        {
+          "trait_type": "hand adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ring"
+        },
+        {
+          "trait_type": "special effects",
+          "display_type": null,
+          "max_value": null,
+          "value": "Holographic Projection"
+        },
+        {
+          "trait_type": "facial adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Balloon"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1571",
+      "collection": "satoshinakamoto-nft",
+      "contract": "0x53edeacda5167731d830f6e9fc17d365f5070060",
+      "token_standard": "erc721",
+      "name": "Sliver5472",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/b58abac26a275393eb0f15ea0dc921/18b58abac26a275393eb0f15ea0dc921.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/b58abac26a275393eb0f15ea0dc921/18b58abac26a275393eb0f15ea0dc921.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.zbctoken.com/metadata/1571.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x53edeacda5167731d830f6e9fc17d365f5070060/1571",
+      "updated_at": "2026-12-01T22:48:15.157599",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.zbctoken.com/metadata/image/1571.png",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "glasses",
+          "display_type": null,
+          "max_value": null,
+          "value": "Holographic Glasses"
+        },
+        {
+          "trait_type": "clothing",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cloak"
+        },
+        {
+          "trait_type": "hairstyle",
+          "display_type": null,
+          "max_value": null,
+          "value": "Headscarf"
+        },
+        {
+          "trait_type": "background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Green"
+        },
+        {
+          "trait_type": "chest emblem",
+          "display_type": null,
+          "max_value": null,
+          "value": "Label"
+        },
+        {
+          "trait_type": "hand adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Skateboard"
+        },
+        {
+          "trait_type": "special effects",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hash Spark"
+        },
+        {
+          "trait_type": "facial adornment",
+          "display_type": null,
+          "max_value": null,
+          "value": "Balloon"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "63",
+      "collection": "therobesoftheorder",
+      "contract": "0xaabf3b859f4831deaa4680ebe70b0e1bd77c342e",
+      "token_standard": "erc721",
+      "name": "The Burning Mapmaker \u00b7 Robe #0063",
+      "description": "One of 441 robes of the Order of Steering: twenty-one councils of twenty-one Keepers. Its title, its stone and its sigil belong to no other robe. Twenty-one seats ring the Hall; one of them burns in this robe's light. A robe key is hidden in its weave: with the robe in your wallet it opens the Inner Hall, the Wall of the Order and the living robe. The holders steer, Emerald serves. theorderofsteering.net",
+      "image_url": "https://i2c.seadn.io/ethereum/0xaabf3b859f4831deaa4680ebe70b0e1bd77c342e/15831a6abef63d5877d50248379f93/a915831a6abef63d5877d50248379f93.jpeg",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xaabf3b859f4831deaa4680ebe70b0e1bd77c342e/15831a6abef63d5877d50248379f93/a915831a6abef63d5877d50248379f93.jpeg",
+      "display_animation_url": null,
+      "metadata_url": "https://theorderofsteering.net/meta/63.json",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xaabf3b859f4831deaa4680ebe70b0e1bd77c342e/63",
+      "updated_at": "2026-12-01T22:48:15.157602",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeihbrj5ism3rx3pkp3522h7qhgh4msj6wj6bp3ubguj3hxekz4ni7e/0063.jpg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Cut",
+          "display_type": null,
+          "max_value": null,
+          "value": "Princess"
+        },
+        {
+          "trait_type": "Seat",
+          "display_type": "NUMBER",
+          "max_value": "21.0",
+          "value": "15"
+        },
+        {
+          "trait_type": "Cloth",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ash"
+        },
+        {
+          "trait_type": "Metal",
+          "display_type": null,
+          "max_value": null,
+          "value": "Silver"
+        },
+        {
+          "trait_type": "Sigil",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hesesk"
+        },
+        {
+          "trait_type": "Stone",
+          "display_type": null,
+          "max_value": null,
+          "value": "Peridot"
+        },
+        {
+          "trait_type": "Title",
+          "display_type": null,
+          "max_value": null,
+          "value": "The Burning Mapmaker"
+        },
+        {
+          "trait_type": "Weave",
+          "display_type": null,
+          "max_value": null,
+          "value": "Herringbone"
+        },
+        {
+          "trait_type": "Council",
+          "display_type": null,
+          "max_value": null,
+          "value": "III"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ringed World + Constellations"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1888",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1888",
+      "description": "Rare Rock #1888 of 10,000. Uncommon obsidian lump from Iceland, volcanic glass, 68,000 years old, hardness 5.5. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/c285cf91a1710cbf0845d7f3a506d1/c4c285cf91a1710cbf0845d7f3a506d1.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/c285cf91a1710cbf0845d7f3a506d1/c4c285cf91a1710cbf0845d7f3a506d1.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1888",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1888",
+      "updated_at": "2026-12-01T22:48:15.157606",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreicv7ea76crnru3r5awzs2uie6ubtxhvcw4ziqzquqk4q7zurthx7q",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Young"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "lump"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "volcanic glass"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Uncommon"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "speckled"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "moss"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Iceland"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "5.5"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "obsidian"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "cream"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1876",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1876",
+      "description": "Rare Rock #1876 of 10,000. Rare lapis boulder from Sar-e-Sang, Afghanistan, metamorphic, 280 million years old, hardness 5.5. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/6407ef5a459a999bcc5147e4a88d04/406407ef5a459a999bcc5147e4a88d04.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/6407ef5a459a999bcc5147e4a88d04/406407ef5a459a999bcc5147e4a88d04.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1876",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1876",
+      "updated_at": "2026-12-01T22:48:15.157612",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreida2v3h6wdxc7q2efhxwf3d3swnowuvigjo3h7dng6sd6pq35n3ry",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ancient"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "boulder"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "metamorphic"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rare"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "speckled"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "sparkles"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Sar-e-Sang, Afghanistan"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "5.5"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "lapis"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "coral"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1846",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1846",
+      "description": "Rare Rock #1846 of 10,000. Common basalt boulder from the Columbia Plateau, volcanic, 10 million years old, hardness 6. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/88fd8a9f83bb4ba5a55b146f03ab46/a488fd8a9f83bb4ba5a55b146f03ab46.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/88fd8a9f83bb4ba5a55b146f03ab46/a488fd8a9f83bb4ba5a55b146f03ab46.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1846",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1846",
+      "updated_at": "2026-12-01T22:48:15.157615",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreibayo5vzneqh5kyac5djzh4jysfhvxiunwexqgb6tjidvkgtcdvvi",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Old"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "boulder"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "volcanic"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Common"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "strata"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Columbia Plateau"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "6"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "basalt"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "fossil"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "denim"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1855",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1855",
+      "description": "Rare Rock #1855 of 10,000. Uncommon rose quartz shard from the Black Hills, South Dakota, pegmatite, 1.7 billion years old, hardness 7. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/5d970c7310d3d89a6eafe4dc47457e/745d970c7310d3d89a6eafe4dc47457e.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/5d970c7310d3d89a6eafe4dc47457e/745d970c7310d3d89a6eafe4dc47457e.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1855",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1855",
+      "updated_at": "2026-12-01T22:48:15.157619",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreiacjedj55ng6afl7pxvzzkxihhf2jealokvbo46t67oqg5vtcbgeq",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Primordial"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "shard"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "pegmatite"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Uncommon"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "banded"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Black Hills, South Dakota"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "7"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "rose quartz"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "teal"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1814",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1814",
+      "description": "Rare Rock #1814 of 10,000. Rare amethyst slab from Artigas, Uruguay, geode-grown, 100 million years old, hardness 7. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/961f9da86560364bf8c6112187895f/31961f9da86560364bf8c6112187895f.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/961f9da86560364bf8c6112187895f/31961f9da86560364bf8c6112187895f.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1814",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1814",
+      "updated_at": "2026-12-01T22:48:15.157622",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreig3zua6vdwhtu3r2uphd2qgtc4vavmi6ljdtztaokl4ic343j4hjq",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ancient"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "slab"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "geode-grown"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rare"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "smooth"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Artigas, Uruguay"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "7"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "amethyst"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "peach"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1878",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1878",
+      "description": "Rare Rock #1878 of 10,000. Common sandstone crystal cluster from Arches, Utah, sedimentary, 150 million years old, hardness 6. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/3c18afef0b60bc598a328459a54bbe/233c18afef0b60bc598a328459a54bbe.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/3c18afef0b60bc598a328459a54bbe/233c18afef0b60bc598a328459a54bbe.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1878",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1878",
+      "updated_at": "2026-12-01T22:48:15.157626",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreibfxcoj25y232pw4bwsx7on7ap5afjguowwfejts6l3aic2rrme6u",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ancient"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "crystals"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "sedimentary"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Common"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "cracked"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Arches, Utah"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "6"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "sandstone"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "slate"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1861",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1861",
+      "description": "Rare Rock #1861 of 10,000. Rare ice twins from Svalbard, glacial, 1,200 years old, hardness 1.5. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/dbd949e6da9abefc47c1697de244ea/38dbd949e6da9abefc47c1697de244ea.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/dbd949e6da9abefc47c1697de244ea/38dbd949e6da9abefc47c1697de244ea.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1861",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1861",
+      "updated_at": "2026-12-01T22:48:15.157629",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreidvyd73a4eshum44qhzwiemfeff2gywpxwzi2viav34mpeooq4abe",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Young"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "twins"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "glacial"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rare"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "smooth"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "dew"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Svalbard"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "1.5"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "ice"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "rose"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1818",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1818",
+      "description": "Rare Rock #1818 of 10,000. Epic ruby twins from Ratnapura, Sri Lanka, metamorphic, 520 million years old, hardness 9. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/305a8704eeb881442f98ccb67e57b6/60305a8704eeb881442f98ccb67e57b6.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/305a8704eeb881442f98ccb67e57b6/60305a8704eeb881442f98ccb67e57b6.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1818",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1818",
+      "updated_at": "2026-12-01T22:48:15.157633",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreid2cu5xipd44iey4u5o6hc52kidgtbhctpzlktqfslavtu5nwxuci",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ancient"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "twins"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "metamorphic"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Epic"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "glinting"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ratnapura, Sri Lanka"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "9"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "ruby"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "gold nugget"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "lilac"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1857",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1857",
+      "description": "Rare Rock #1857 of 10,000. Common basalt twins from Iceland, volcanic, 1.1 million years old, hardness 6. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/84d3887ca7a4f64292e4c9fba4bc99/4d84d3887ca7a4f64292e4c9fba4bc99.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/84d3887ca7a4f64292e4c9fba4bc99/4d84d3887ca7a4f64292e4c9fba4bc99.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1857",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1857",
+      "updated_at": "2026-12-01T22:48:15.157636",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreigxyomife3s72mjfkovfuveg5s4alk2aa7sn46numj76q76slc6s4",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Old"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "twins"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "volcanic"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Common"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "speckled"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "pebbles"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Iceland"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "6"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "basalt"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "crystal"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "lilac"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1807",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1807",
+      "description": "Rare Rock #1807 of 10,000. Uncommon rose quartz shard from Madagascar, pegmatite, 560 million years old, hardness 7. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/b5ea7540dac3f73677d326f077e742/f5b5ea7540dac3f73677d326f077e742.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/b5ea7540dac3f73677d326f077e742/f5b5ea7540dac3f73677d326f077e742.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1807",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1807",
+      "updated_at": "2026-12-01T22:48:15.157640",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreichwpabfoqxdqeowro3vkxfepy7j2cxizwmdyitp6mcn7bilikyny",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ancient"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "shard"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "pegmatite"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Uncommon"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "smooth"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "lichen"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Madagascar"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "7"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "rose quartz"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "fossil"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "lilac"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1798",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1798",
+      "description": "Rare Rock #1798 of 10,000. Uncommon malachite shard from Katanga, Congo, copper-born, 3.5 million years old, hardness 4. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/4a12b66c51f877bba12f9fb937783c/954a12b66c51f877bba12f9fb937783c.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/4a12b66c51f877bba12f9fb937783c/954a12b66c51f877bba12f9fb937783c.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1798",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1798",
+      "updated_at": "2026-12-01T22:48:15.157643",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreihfyg33cqmzlubyfqrkffly33b4txtood3o3rufyly4qr6za2na64",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Old"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "shard"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "copper-born"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Uncommon"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "veined"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Katanga, Congo"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "4"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "malachite"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "glowing vein"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "night"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1843",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1843",
+      "description": "Rare Rock #1843 of 10,000. Rare ice lump from the Alps, glacial, 110 years old, hardness 1.5. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/319d47f4d7257d84497de40d42571b/ed319d47f4d7257d84497de40d42571b.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/319d47f4d7257d84497de40d42571b/ed319d47f4d7257d84497de40d42571b.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1843",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1843",
+      "updated_at": "2026-12-01T22:48:15.157647",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreifr2pkkbt5inyft7utap57jlnwj7gjgazntqxadfyek5xaccug4oa",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Young"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "lump"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "glacial"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rare"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "speckled"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "aura"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Alps"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "1.5"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "ice"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "glowing vein"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "rose"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1834",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1834",
+      "description": "Rare Rock #1834 of 10,000. Rare jade boulder from the Motagua Valley, Guatemala, metamorphic, 120 million years old, hardness 6.5. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/9ca6d086b1214a0a4da1a6220b2ed3/f09ca6d086b1214a0a4da1a6220b2ed3.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/9ca6d086b1214a0a4da1a6220b2ed3/f09ca6d086b1214a0a4da1a6220b2ed3.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1834",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1834",
+      "updated_at": "2026-12-01T22:48:15.157650",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreidogfuhubjc3vbi2gvivhzhqvdos6wvzfssiuic2vkdcmkz5rhdse",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Ancient"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "boulder"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "metamorphic"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rare"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "speckled"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Motagua Valley, Guatemala"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "6.5"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "jade"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "none"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "forest"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1869",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1869",
+      "description": "Rare Rock #1869 of 10,000. Common basalt shard from the Mid-Atlantic Ridge, volcanic, 12,000 years old, hardness 6. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/43e43bb68b7ec95eb8555901d588c0/a743e43bb68b7ec95eb8555901d588c0.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/43e43bb68b7ec95eb8555901d588c0/a743e43bb68b7ec95eb8555901d588c0.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1869",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1869",
+      "updated_at": "2026-12-01T22:48:15.157655",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreihm2nact5b6xqzrbve6xbofnbnfnpgd7jlvwgoh2jugwmj4yc5oxq",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Young"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "shard"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "volcanic"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Common"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "smooth"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "frost"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Mid-Atlantic Ridge"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "6"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "basalt"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "crystal"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "peach"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "statues-of-the-future",
+      "contract": "0x46912b207343e551c37ad330e487eaf0dc9b720d",
+      "token_standard": "erc721",
+      "name": "Statue #1",
+      "description": "Statue #1 of 9,000. Watcher of Earthrise, Tranquility Base, Moon, erected 2281, built by machines. Statues of the Future \u2014 faces turned to the stars.",
+      "image_url": "https://i2c.seadn.io/ethereum/0x46912b207343e551c37ad330e487eaf0dc9b720d/837a8b2824bf475564b5cf95a387aa/95837a8b2824bf475564b5cf95a387aa.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x46912b207343e551c37ad330e487eaf0dc9b720d/837a8b2824bf475564b5cf95a387aa/95837a8b2824bf475564b5cf95a387aa.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/Qmdj1a9U5EtimFrdx2sgsLNecLPjWRMwqqU5wW4HPJ2iTg/1",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x46912b207343e551c37ad330e487eaf0dc9b720d/1",
+      "updated_at": "2026-12-01T22:48:15.157659",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreigagxrxyfdfjwu45vgoydngjobdw76wgrv6peybiwztgmfysigndm",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "intact"
+        },
+        {
+          "trait_type": "Brow",
+          "display_type": null,
+          "max_value": null,
+          "value": "split"
+        },
+        {
+          "trait_type": "Ears",
+          "display_type": null,
+          "max_value": null,
+          "value": "earcup"
+        },
+        {
+          "trait_type": "Eyes",
+          "display_type": null,
+          "max_value": null,
+          "value": "closed"
+        },
+        {
+          "trait_type": "Head",
+          "display_type": null,
+          "max_value": null,
+          "value": "classic"
+        },
+        {
+          "trait_type": "Mark",
+          "display_type": null,
+          "max_value": null,
+          "value": "port"
+        },
+        {
+          "trait_type": "Nose",
+          "display_type": null,
+          "max_value": null,
+          "value": "wide"
+        },
+        {
+          "trait_type": "Role",
+          "display_type": null,
+          "max_value": null,
+          "value": "Watcher of Earthrise"
+        },
+        {
+          "trait_type": "Year",
+          "display_type": null,
+          "max_value": null,
+          "value": "2281"
+        },
+        {
+          "trait_type": "Crown",
+          "display_type": null,
+          "max_value": null,
+          "value": "antenna"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "speaker"
+        },
+        {
+          "trait_type": "Place",
+          "display_type": null,
+          "max_value": null,
+          "value": "Moon \u00b7 Tranquility Base"
+        },
+        {
+          "trait_type": "Serial",
+          "display_type": null,
+          "max_value": null,
+          "value": "MOAI-F-0001"
+        },
+        {
+          "trait_type": "Built by",
+          "display_type": null,
+          "max_value": null,
+          "value": "machines"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1874",
+      "collection": "rare-rocks",
+      "contract": "0xf672faac67bdc8bef53291f0293fd83e93dc7693",
+      "token_standard": "erc721",
+      "name": "Rare Rock #1874",
+      "description": "Rare Rock #1874 of 10,000. Legendary diamond crystal cluster from Kimberley, South Africa, kimberlite, 1.8 billion years old, hardness 10. Rare Rocks \u2014 every stone has a story.",
+      "image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/5bded25e28687b9c66ab94e01ef67f/b55bded25e28687b9c66ab94e01ef67f.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/5bded25e28687b9c66ab94e01ef67f/b55bded25e28687b9c66ab94e01ef67f.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmcxyojwbHaBy8N8g8a6Wcjy1iQGkkpUbM7dfevCGEPaaB/1874",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xf672faac67bdc8bef53291f0293fd83e93dc7693/1874",
+      "updated_at": "2026-12-01T22:48:15.157663",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafkreigkjd33tgoaayaqezbw2u2ggp5acbktjvtrqde52u7qkwv7afeava",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Age",
+          "display_type": null,
+          "max_value": null,
+          "value": "Primordial"
+        },
+        {
+          "trait_type": "Shape",
+          "display_type": null,
+          "max_value": null,
+          "value": "crystals"
+        },
+        {
+          "trait_type": "Origin",
+          "display_type": null,
+          "max_value": null,
+          "value": "kimberlite"
+        },
+        {
+          "trait_type": "Rarity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Legendary"
+        },
+        {
+          "trait_type": "Pattern",
+          "display_type": null,
+          "max_value": null,
+          "value": "smooth"
+        },
+        {
+          "trait_type": "Surface",
+          "display_type": null,
+          "max_value": null,
+          "value": "dew"
+        },
+        {
+          "trait_type": "Found at",
+          "display_type": null,
+          "max_value": null,
+          "value": "Kimberley, South Africa"
+        },
+        {
+          "trait_type": "Hardness",
+          "display_type": null,
+          "max_value": null,
+          "value": "10"
+        },
+        {
+          "trait_type": "Material",
+          "display_type": null,
+          "max_value": null,
+          "value": "diamond"
+        },
+        {
+          "trait_type": "Inclusion",
+          "display_type": null,
+          "max_value": null,
+          "value": "glowing vein"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "teal"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "1",
+      "collection": "veridian-plots-28448969",
+      "contract": "0x6e0286bf2345ac8cf80fe63aa5ed8d046b8797ef",
+      "token_standard": "erc721",
+      "name": "Galanar Square",
+      "description": "The square itself, at the heart of the market of Veridia: the fountain, the paving, the twelve halls around it. The first deed of the city, given at the founding to the King of Veridia. No slots, no tax, no subsidy: a seat of honour, and it can be passed on.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x6e0286bf2345ac8cf80fe63aa5ed8d046b8797ef/d1817cb6417a677b1c28d3dd740d12/f3d1817cb6417a677b1c28d3dd740d12.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x6e0286bf2345ac8cf80fe63aa5ed8d046b8797ef/d1817cb6417a677b1c28d3dd740d12/f3d1817cb6417a677b1c28d3dd740d12.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0x6e0286bf2345ac8cf80fe63aa5ed8d046b8797ef/1",
+      "updated_at": "2026-12-01T22:48:15.157667",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Size",
+          "display_type": null,
+          "max_value": null,
+          "value": "The square"
+        },
+        {
+          "trait_type": "Slots",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Status",
+          "display_type": null,
+          "max_value": null,
+          "value": "The King's seat"
+        },
+        {
+          "trait_type": "Address",
+          "display_type": null,
+          "max_value": null,
+          "value": "Galanar Square"
+        },
+        {
+          "trait_type": "Central",
+          "display_type": null,
+          "max_value": null,
+          "value": "Yes"
+        },
+        {
+          "trait_type": "District",
+          "display_type": null,
+          "max_value": null,
+          "value": "Kalimar"
+        },
+        {
+          "trait_type": "Land tax per moon",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "9470",
+      "collection": "rtfkt-animus-egg",
+      "contract": "0x6c410cf0b8c113dc6a7641b431390b11d5515082",
+      "token_standard": "erc721",
+      "name": "RTFKT Animus Egg \ud83e\udd5a",
+      "description": "The Environmental Gestation Gizmo is a state-of-the-art incubation chamber for artificial lifeforms. It is tamper-proof and suitable for trans-dimensional travel. It can safely be infused with elemental energies.\n\nWhile you wait for it to hatch, be sure to !PROTECT \u2694\ufe0f\ud83d\udee1\ufe0f\u2694\ufe0f it at all cost.\n\nDigital Collectible terms and conditions apply, see https://rtfkt.com/legal-2D",
+      "image_url": "https://i2c.seadn.io/ethereum/0x6c410cf0b8c113dc6a7641b431390b11d5515082/8abae8ea29458a8b1c275568592fdd95.jpeg",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x6c410cf0b8c113dc6a7641b431390b11d5515082/8abae8ea29458a8b1c275568592fdd95.jpeg",
+      "display_animation_url": "https://raw2.seadn.io/ethereum/0x6c410cf0b8c113dc6a7641b431390b11d5515082/c0166c1555c2a43f4ba4cc14a7e13b64.mp4",
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmeXjd8HPC4HbsawU8kMQFY4ZDwYFsfADipZDFsF1S5quz/",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x6c410cf0b8c113dc6a7641b431390b11d5515082/9470",
+      "updated_at": "2026-12-01T22:48:15.157672",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "ARTEFACT",
+          "display_type": null,
+          "max_value": null,
+          "value": "RTFKT x Animus Egg"
+        },
+        {
+          "trait_type": "Incubation Status",
+          "display_type": null,
+          "max_value": null,
+          "value": "Offline"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "6",
+      "collection": "ai-authorities",
+      "contract": "0xe8d84593d706819ab882dfe0041098a5c018a5d2",
+      "token_standard": "erc1155",
+      "name": "\u041e2",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0xe8d84593d706819ab882dfe0041098a5c018a5d2/5837c554297f345bfd2589255ed5da/d75837c554297f345bfd2589255ed5da.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xe8d84593d706819ab882dfe0041098a5c018a5d2/5837c554297f345bfd2589255ed5da/d75837c554297f345bfd2589255ed5da.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/Qme5RdqjUtwVLuB9SX6qHdHTkjxhQPJiqbZUQtqECLLxbr/6",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xe8d84593d706819ab882dfe0041098a5c018a5d2/6",
+      "updated_at": "2026-12-01T22:48:15.157676",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://bafybeian6hsyp6bgdr5sejhnnloc6miau6digtirtz2jrjbbhlzv5fu454",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "24097109093388955843982586261916603716089373961077199458160715092885946499073",
+      "collection": "untitled-collection-257616588",
+      "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+      "token_standard": "erc1155",
+      "name": "#24097109093388955843982586261916603716089373961077199458160715092885946499073",
+      "description": "",
+      "image_url": "https://i2c.seadn.io/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/f4590ed1004243801e0f75bbec9d55/a8f4590ed1004243801e0f75bbec9d55.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/f4590ed1004243801e0f75bbec9d55/a8f4590ed1004243801e0f75bbec9d55.png",
+      "display_animation_url": null,
+      "metadata_url": "https://api.opensea.io/api/v1/metadata/0x495f947276749ce646f68ac8c248420045cb7b5e/24097109093388955843982586261916603716089373961077199458160715092885946499073",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/24097109093388955843982586261916603716089373961077199458160715092885946499073",
+      "updated_at": "2026-12-01T22:48:15.157679",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://raw2.seadn.io/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/f4590ed1004243801e0f75bbec9d55/a8f4590ed1004243801e0f75bbec9d55.png",
+      "original_animation_url": null,
+      "traits": [],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "113",
+      "collection": "radicards",
+      "contract": "0xa29939f74c3e527c83011fab972b09ac68e71a47",
+      "token_standard": "erc721",
+      "name": "Catz on ETH",
+      "description": "ETH made me high",
+      "image_url": "https://i2c.seadn.io/ethereum/0xa29939f74c3e527c83011fab972b09ac68e71a47/f16aa9fbb601455ac40daeec9e47de/a0f16aa9fbb601455ac40daeec9e47de.gif",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0xa29939f74c3e527c83011fab972b09ac68e71a47/f16aa9fbb601455ac40daeec9e47de/a0f16aa9fbb601455ac40daeec9e47de.gif",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs.infura.io/ipfs/QmTpGkY8hKS5bUMcVqYSaW82apqaXutdiBUN7N1BsduXE2",
+      "opensea_url": "https://opensea.io/assets/ethereum/0xa29939f74c3e527c83011fab972b09ac68e71a47/113",
+      "updated_at": "2026-12-01T22:48:15.157683",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://ipfs.infura.io/ipfs/QmXfLUDtURsDjxfHhASDerUhSKN9yKaLWDNH5N1Gpd1b4L",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "artist",
+          "display_type": null,
+          "max_value": null,
+          "value": "mattyb"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "4565",
+      "collection": "cypherpunk-zero",
+      "contract": "0x3e86d6cf041b719c575f57050697c115f0a53758",
+      "token_standard": "erc721",
+      "name": "Cypherpunk Zero #4565",
+      "description": "Inspired by Zcash and Halo cryptography, Cypherpunk Zero is a special project exploring the relationship between privacy, self-sovereignty and creative freedom.",
+      "image_url": "https://i2c.seadn.io/ethereum/0x3e86d6cf041b719c575f57050697c115f0a53758/96f15d9dd880d158ee51677817d519/c396f15d9dd880d158ee51677817d519.png",
+      "display_image_url": "https://i2c.seadn.io/ethereum/0x3e86d6cf041b719c575f57050697c115f0a53758/96f15d9dd880d158ee51677817d519/c396f15d9dd880d158ee51677817d519.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmUFYuRfF19ubQ3nJFpA4ZqhvjtJUWcDuUpksjZL6ECZb5/4565",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x3e86d6cf041b719c575f57050697c115f0a53758/4565",
+      "updated_at": "2026-12-01T22:48:15.157686",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Hat",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Hair",
+          "display_type": null,
+          "max_value": null,
+          "value": "Very Short (Black)"
+        },
+        {
+          "trait_type": "Bonus",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Mouth",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Helmet",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Spirit",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Clothes",
+          "display_type": null,
+          "max_value": null,
+          "value": "Bomber Jacket"
+        },
+        {
+          "trait_type": "Eyewear",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Jewelry",
+          "display_type": null,
+          "max_value": null,
+          "value": "Golden Nose"
+        },
+        {
+          "trait_type": "Sidekick",
+          "display_type": null,
+          "max_value": null,
+          "value": "Hal"
+        },
+        {
+          "trait_type": "Full Mask",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Half Mask",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Background",
+          "display_type": null,
+          "max_value": null,
+          "value": "Cityscape"
+        },
+        {
+          "trait_type": "Character Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "Young Cypherpunk"
+        },
+        {
+          "trait_type": "Facial Features",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "6",
+      "collection": "relicsv4",
+      "contract": "0xb2e643345013e4944e45777e12fc0ec67a9c07e2",
+      "token_standard": "erc721",
+      "name": "Relic #6",
+      "description": "On-chain relic forged by market history.",
+      "image_url": "https://raw2.seadn.io/ethereum/0xb2e643345013e4944e45777e12fc0ec67a9c07e2/b3d991ce9b47068835714fa8c5b450/25b3d991ce9b47068835714fa8c5b450.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0xb2e643345013e4944e45777e12fc0ec67a9c07e2/b3d991ce9b47068835714fa8c5b450/25b3d991ce9b47068835714fa8c5b450.svg",
+      "display_animation_url": null,
+      "metadata_url": null,
+      "opensea_url": "https://opensea.io/assets/ethereum/0xb2e643345013e4944e45777e12fc0ec67a9c07e2/6",
+      "updated_at": "2026-12-01T22:48:15.157691",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Species",
+          "display_type": null,
+          "max_value": null,
+          "value": "Lineage 6"
+        },
+        {
+          "trait_type": "Archetype",
+          "display_type": null,
+          "max_value": null,
+          "value": "Living Archive"
+        },
+        {
+          "trait_type": "Resonance",
+          "display_type": null,
+          "max_value": null,
+          "value": "124"
+        },
+        {
+          "trait_type": "Civilization",
+          "display_type": null,
+          "max_value": null,
+          "value": "4"
+        },
+        {
+          "trait_type": "Glyph Family",
+          "display_type": null,
+          "max_value": null,
+          "value": "Rune 1"
+        },
+        {
+          "trait_type": "Scar Severity",
+          "display_type": null,
+          "max_value": null,
+          "value": "Marked"
+        },
+        {
+          "trait_type": "Geometry Class",
+          "display_type": null,
+          "max_value": null,
+          "value": "Lattice"
+        },
+        {
+          "trait_type": "Recovery State",
+          "display_type": null,
+          "max_value": null,
+          "value": "None"
+        },
+        {
+          "trait_type": "Historical Tier",
+          "display_type": null,
+          "max_value": null,
+          "value": "Genesis"
+        },
+        {
+          "trait_type": "Corruption State",
+          "display_type": null,
+          "max_value": null,
+          "value": "Abyss Torn"
+        },
+        {
+          "trait_type": "Energy Signature",
+          "display_type": null,
+          "max_value": null,
+          "value": "Embered"
+        },
+        {
+          "trait_type": "Liquidity Exposure",
+          "display_type": null,
+          "max_value": null,
+          "value": "Flooded"
+        },
+        {
+          "trait_type": "Volatility Exposure",
+          "display_type": null,
+          "max_value": null,
+          "value": "Quiet"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "11973644198686270417010604664433609177219733341461828073321385380668513329980",
+      "collection": "ens",
+      "contract": "0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85",
+      "token_standard": "erc721",
+      "name": "slumdoge.eth",
+      "description": "slumdoge.eth, an ENS name.",
+      "image_url": "https://raw2.seadn.io/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/a85f2e7c6b41fda17654e4f30282a7/88a85f2e7c6b41fda17654e4f30282a7.svg",
+      "display_image_url": "https://raw2.seadn.io/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/a85f2e7c6b41fda17654e4f30282a7/88a85f2e7c6b41fda17654e4f30282a7.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://metadata.ens.domains/mainnet/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/11973644198686270417010604664433609177219733341461828073321385380668513329980",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/11973644198686270417010604664433609177219733341461828073321385380668513329980",
+      "updated_at": "2026-12-01T22:48:15.157697",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://metadata.ens.domains/mainnet/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85/0x1a78d7ab143fd0daa79fde8cc629c30c5104b125b9982595af7b027a3e0e233c/image",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Length",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "8"
+        },
+        {
+          "trait_type": "Created Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "1621807198"
+        },
+        {
+          "trait_type": "Domain Level",
+          "display_type": "STRING",
+          "max_value": null,
+          "value": "Base"
+        },
+        {
+          "trait_type": "Length Group",
+          "display_type": "STRING",
+          "max_value": null,
+          "value": "Medium (6-10)"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": "STRING",
+          "max_value": null,
+          "value": "letter"
+        },
+        {
+          "trait_type": "Segment Length",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "8"
+        },
+        {
+          "trait_type": "Expiration Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "1813111991"
+        },
+        {
+          "trait_type": "Registration Date",
+          "display_type": null,
+          "max_value": null,
+          "value": "1781575991"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": "WyIyMDI2LTA3LTExVDA1OjE5OjM1WiIsImY4MmZiYjFmLTFiN2UtMzcxYy04YzUyLTIwNDliYmYwZWI2OCJd"
+}

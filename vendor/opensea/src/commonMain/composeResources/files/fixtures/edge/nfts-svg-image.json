@@ -1,0 +1,35 @@
+{
+  "nfts": [
+    {
+      "identifier": "2",
+      "collection": "buddy-corner",
+      "contract": "0x84c9d454916cd4538629903cbacd9f6b6f69bd00",
+      "token_standard": "erc721",
+      "name": "Buddy Corner",
+      "description": "Buddy Corner is a lock created using contracts from Unlock Labs. Unlock is a protocol for memberships. https://unlock-protocol.com/",
+      "image_url": "https://raw2.seadn.io/arbitrum/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/cb4eeee9cf81981aec5bc69074c9bb/28cb4eeee9cf81981aec5bc69074c9bb.svg",
+      "display_image_url": "https://raw2.seadn.io/arbitrum/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/cb4eeee9cf81981aec5bc69074c9bb/28cb4eeee9cf81981aec5bc69074c9bb.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://locksmith.unlock-protocol.com/api/key/42161/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/2",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x84c9d454916cd4538629903cbacd9f6b6f69bd00/2",
+      "updated_at": "2026-12-01T22:48:16.876647",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://locksmith.unlock-protocol.com/lock/0x84c9d454916cd4538629903cbaCd9f6B6f69Bd00/icon",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Minted",
+          "display_type": null,
+          "max_value": null,
+          "value": "1747244520"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": null
+}

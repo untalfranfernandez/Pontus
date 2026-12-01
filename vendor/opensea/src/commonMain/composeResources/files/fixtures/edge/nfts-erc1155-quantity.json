@@ -1,0 +1,35 @@
+{
+  "nfts": [
+    {
+      "identifier": "1111",
+      "collection": "canvas-161",
+      "contract": "0x32f279f94918f5eca6a75fb0f0a597d91319a111",
+      "token_standard": "erc1155",
+      "name": "CANVAS Arbitrum",
+      "description": "CANVAS\nMultichain Editable Media First NFT Collection\n\nInstead of the old standard artNFT collections, where rarity pre-set by collection creator, with meNFT CANVAS you can:\n1. Claim 50%+1 parts of ID and \"paint\"* it as you want, create unique ID\n& after that you can:\n2. \"Sell\"** remaining 50%-1 parts via Follow button to your Followers\n\nUsing this new Media Web4 standard Allmint, you can publish NFTs in the form of Content (GroupChat, News, Video, etc.) and monetize them through donations such as: Likes, CustomLikes**, Comments\\Reply, CustomComments** on your ID in Social Exchange Economy\n\n* Limited to 2 editable changes, subject to approval by the Creator Collection (rules: no illegal content).\n**Set your own price",
+      "image_url": "https://i2c.seadn.io/arbitrum/0x32f279f94918f5eca6a75fb0f0a597d91319a111/3df6a940bd0cec07efdd44ac7d12de/783df6a940bd0cec07efdd44ac7d12de.png",
+      "display_image_url": "https://i2c.seadn.io/arbitrum/0x32f279f94918f5eca6a75fb0f0a597d91319a111/3df6a940bd0cec07efdd44ac7d12de/783df6a940bd0cec07efdd44ac7d12de.png",
+      "display_animation_url": null,
+      "metadata_url": "https://ipfs2.seadn.io/ipfs/QmPV2GAuifo72dAjTxNE4WhS2mggRokgtDSyuvBY7cc7Xq",
+      "opensea_url": "https://opensea.io/assets/arbitrum/0x32f279f94918f5eca6a75fb0f0a597d91319a111/1111",
+      "updated_at": "2026-12-01T22:48:16.876636",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "ipfs://QmYFNnLmLBuJwHr77HomiHBQsTCNfAxgwfVbKc4nKwSjMt",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "property",
+          "display_type": null,
+          "max_value": null,
+          "value": "List"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 500001,
+      "quantity_string": "500001"
+    }
+  ],
+  "next": null
+}

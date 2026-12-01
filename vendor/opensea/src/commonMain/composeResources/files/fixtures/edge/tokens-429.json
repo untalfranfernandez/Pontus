@@ -1,0 +1,14 @@
+{
+  "status": 429,
+  "headers": {
+    "content-type": "application/json",
+    "retry-after": "30",
+    "x-ratelimit-limit": "120",
+    "x-ratelimit-remaining": "0"
+  },
+  "body": {
+    "errors": [
+      "Rate limit exceeded"
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "nfts": [
+    {
+      "identifier": "8266371545653766123549934842421786436870477047258151632746268628907682110891",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "franfernandez.blockchain",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/ed84a51b78149e7929c7c858ff6fd7/93ed84a51b78149e7929c7c858ff6fd7.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/ed84a51b78149e7929c7c858ff6fd7/93ed84a51b78149e7929c7c858ff6fd7.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/8266371545653766123549934842421786436870477047258151632746268628907682110891",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/8266371545653766123549934842421786436870477047258151632746268628907682110891",
+      "updated_at": "2026-12-01T22:48:48.539158",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.unstoppabledomains.com/metadata/image-src/franfernandez.blockchain.svg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "standard"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "2"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "blockchain"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "13"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        },
+        {
+          "trait_type": "Purchase Price (USD)",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "10"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "9196821981702086900466004921290231828620666363129122065568183946606455574944",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "franfernandez.wallet",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/f9eac327829736a3634c1f01d4acca/b0f9eac327829736a3634c1f01d4acca.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/f9eac327829736a3634c1f01d4acca/b0f9eac327829736a3634c1f01d4acca.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/9196821981702086900466004921290231828620666363129122065568183946606455574944",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/9196821981702086900466004921290231828620666363129122065568183946606455574944",
+      "updated_at": "2026-12-01T22:48:48.539166",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": "https://api.unstoppabledomains.com/metadata/image-src/franfernandez.wallet.svg",
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "standard"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "2"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "wallet"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "13"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        },
+        {
+          "trait_type": "Purchase Price (USD)",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "20"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    },
+    {
+      "identifier": "29750253682520958870430656233911276538720819968234892569100464264853505614383",
+      "collection": "unstoppable-domains-polygon",
+      "contract": "0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f",
+      "token_standard": "erc721",
+      "name": "thestudio.dao",
+      "description": "A CNS or UNS blockchain domain. Use it to resolve your cryptocurrency addresses and decentralized websites.",
+      "image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/5359a7940e0368095e47bce583c328/a65359a7940e0368095e47bce583c328.svg",
+      "display_image_url": "https://raw2.seadn.io/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/5359a7940e0368095e47bce583c328/a65359a7940e0368095e47bce583c328.svg",
+      "display_animation_url": null,
+      "metadata_url": "https://api.unstoppabledomains.com/metadata/29750253682520958870430656233911276538720819968234892569100464264853505614383",
+      "opensea_url": "https://opensea.io/assets/polygon/0xa9a6a3626993d487d2dbda3173cf58ca1a9d9e9f/29750253682520958870430656233911276538720819968234892569100464264853505614383",
+      "updated_at": "2026-12-01T22:48:48.539172",
+      "is_disabled": false,
+      "is_nsfw": false,
+      "original_image_url": null,
+      "original_animation_url": null,
+      "traits": [
+        {
+          "trait_type": "Type",
+          "display_type": null,
+          "max_value": null,
+          "value": "standard"
+        },
+        {
+          "trait_type": "Level",
+          "display_type": null,
+          "max_value": null,
+          "value": "2"
+        },
+        {
+          "trait_type": "Ending",
+          "display_type": null,
+          "max_value": null,
+          "value": "dao"
+        },
+        {
+          "trait_type": "Length",
+          "display_type": null,
+          "max_value": null,
+          "value": "9"
+        },
+        {
+          "trait_type": "Registrar",
+          "display_type": null,
+          "max_value": null,
+          "value": "Unstoppable Domains"
+        },
+        {
+          "trait_type": "Subdomains",
+          "display_type": null,
+          "max_value": null,
+          "value": "0"
+        },
+        {
+          "trait_type": "Character Set",
+          "display_type": null,
+          "max_value": null,
+          "value": "letter"
+        },
+        {
+          "trait_type": "Purchase Price (USD)",
+          "display_type": "NUMBER",
+          "max_value": null,
+          "value": "20"
+        }
+      ],
+      "estimated_value_usd": null,
+      "decimals": null,
+      "quantity": 1,
+      "quantity_string": "1"
+    }
+  ],
+  "next": null
+}

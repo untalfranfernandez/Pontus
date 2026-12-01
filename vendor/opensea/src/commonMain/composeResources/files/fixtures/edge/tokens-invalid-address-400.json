@@ -1,0 +1,12 @@
+{
+  "status": 400,
+  "headers": {
+    "content-type": "application/json",
+    "cache-control": "no-store"
+  },
+  "body": {
+    "errors": [
+      "Unrecognized address 0x123"
+    ]
+  }
+}

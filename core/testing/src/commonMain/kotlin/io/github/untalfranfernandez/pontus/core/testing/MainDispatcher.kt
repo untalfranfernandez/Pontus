@@ -14,10 +14,12 @@ import kotlinx.coroutines.test.setMain
  * so code dispatching to Main runs in virtual time.
  */
 @OptIn(ExperimentalCoroutinesApi::class)
-fun runTestWithMain(testBody: suspend TestScope.() -> Unit): TestResult = runTest {
-    Dispatchers.setMain(StandardTestDispatcher(testScheduler))
+fun runTestWithMain(testBody: suspend TestScope.() -> Unit): TestResult {
+    Dispatchers.setMain(StandardTestDispatcher())
+    // shortcut: try/finally covers only targets where runTest blocks (JVM/Android/Native); revisit for JS/Wasm
     try {
-        testBody()
+        // runTest reuses Main's scheduler when Main is a TestDispatcher, so virtual time stays shared
+        return runTest(testBody = testBody)
     } finally {
         Dispatchers.resetMain()
     }

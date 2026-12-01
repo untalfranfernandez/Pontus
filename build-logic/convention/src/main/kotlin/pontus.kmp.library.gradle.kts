@@ -24,10 +24,9 @@ kotlin {
         }
     }
     targets.withType<KotlinNativeTarget>().configureEach {
-        compilations.configureEach {
-            compileTaskProvider.configure {
-                compilerOptions.freeCompilerArgs.add("-Xpartial-linkage-loglevel=ERROR")
-            }
+        // partial linkage runs at link time, so the flag belongs on the binaries, not the compile tasks
+        binaries.configureEach {
+            freeCompilerArgs += "-Xpartial-linkage-loglevel=ERROR"
         }
     }
     sourceSets {

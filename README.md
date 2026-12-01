@@ -21,10 +21,12 @@ Use the run configurations provided by the run widget in your IDE's toolbar. You
 
 ### Running tests
 
-Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
+Use the run button in your IDE's editor gutter, or run tests from the command line:
 
-- Android tests: `./gradlew :shared:testAndroidHostTest`
-- iOS tests: `./gradlew :shared:iosSimulatorArm64Test`
+- `make test` — JVM + Android host tests (inner loop)
+- `make test-ios` — iOS simulator tests
+- `make verify` — lint + `make test`
+- `make verify-ios` — `make test-ios` + the iOS framework link (needs `opensea.apiKey` in `local.properties`)
 
 ### Setting up a new git worktree
 

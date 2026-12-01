@@ -25,6 +25,8 @@ Use the run button in your IDE's editor gutter, or run tests from the command li
 
 - `make test` — JVM + Android host tests (inner loop)
 - `make test-ios` — iOS simulator tests
+- `make screenshots-record` — re-records the screenshot goldens (Android + iOS); the only way to change them, recorded on an arm64 Mac
+- `make screenshots-verify` — compares screenshots against the goldens (also run by `make test` and `make test-ios`)
 - `make verify` — lint + `make test`
 - `make verify-ios` — `make test-ios` + the iOS framework link (needs `opensea.apiKey` in `local.properties`)
 

@@ -16,7 +16,7 @@ private const val DARK_BACKGROUND = 0xFF1B2A41L
 
 /** Throwaway composable that proves the screenshot pipeline; real components arrive with T10. */
 @Composable
-fun ScreenshotSample(
+internal fun ScreenshotSample(
     darkTheme: Boolean,
     modifier: Modifier = Modifier,
 ) {

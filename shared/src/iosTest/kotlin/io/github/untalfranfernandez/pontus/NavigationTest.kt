@@ -1,5 +1,6 @@
 package io.github.untalfranfernandez.pontus
 
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
@@ -11,6 +12,10 @@ import androidx.navigation3.runtime.NavKey
 import androidx.savedstate.serialization.decodeFromSavedState
 import androidx.savedstate.serialization.encodeToSavedState
 import androidx.navigation3.runtime.rememberNavBackStack
+import androidx.navigationevent.NavigationEventDispatcher
+import androidx.navigationevent.NavigationEventDispatcherOwner
+import androidx.navigationevent.NavigationEventInput
+import androidx.navigationevent.compose.LocalNavigationEventDispatcherOwner
 import org.koin.core.context.stopKoin
 import kotlinx.serialization.PolymorphicSerializer
 import kotlin.test.AfterTest
@@ -49,6 +54,33 @@ class NavigationTest {
         }
         runOnIdle { backStack.popUnlessRoot() }
         onNodeWithText("Search").assertExists()
+        runOnIdle { assertEquals(listOf<NavKey>(Search), backStack.toList()) }
+    }
+
+    @Test
+    fun systemBackEventFromGestureInputPopsToSearch() = runComposeUiTest {
+        // Drives the same path the iOS edge-pan recognizer uses: a NavigationEventInput
+        // dispatching back-completed into the dispatcher NavDisplay registered its handler on.
+        val dispatcher = NavigationEventDispatcher()
+        val owner = object : NavigationEventDispatcherOwner {
+            override val navigationEventDispatcher = dispatcher
+        }
+        val input = object : NavigationEventInput() {
+            fun backCompleted() = dispatchOnBackCompleted()
+        }
+        dispatcher.addInput(input)
+        lateinit var backStack: NavBackStack<NavKey>
+        setContent {
+            CompositionLocalProvider(LocalNavigationEventDispatcherOwner provides owner) {
+                backStack = rememberNavBackStack(routesSavedStateConfiguration, Search)
+                PontusNavHost(backStack)
+            }
+        }
+        onNodeWithText("Open Wallet").performClick()
+        onNodeWithText("Open NFT").assertExists()
+        runOnIdle { input.backCompleted() }
+        waitForIdle()
+        onNodeWithText("Open Wallet").assertExists()
         runOnIdle { assertEquals(listOf<NavKey>(Search), backStack.toList()) }
     }
 

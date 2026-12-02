@@ -38,4 +38,21 @@ I rely on Matt Pocock's skills and some custom skills and Pi extensions that all
 - Refine the architecture.
 - Include additional testing strategies, like mutation, to gather more context automatically and enhance code reliability.
 
+### Token consumption
+
+Tokens spent on this project across all Pi sessions (orchestrator, worktrees and subagents), measured on 2026-12-02 from the Pi session logs. `claude-bridge` serves Anthropic models; `nan` is nan.builders.
+
+| Provider | Model | Calls | Input | Output | Cache read | Cache write | Total |
+|---|---|---:|---:|---:|---:|---:|---:|
+| claude-bridge | claude-opus-5-5 | 833 | 1,774 | 560,084 | 57,759,720 | 1,866,998 | 60,188,576 |
+| claude-bridge | claude-sonnet-5-5 | 747 | 1,494 | 584,718 | 46,290,080 | 1,303,531 | 48,179,823 |
+| claude-bridge | claude-fable-5-2 | 661 | 1,332 | 1,465,962 | 30,490,662 | 4,494,698 | 36,452,654 |
+| nan | deepseek-v4-flash | 998 | 1,223,831 | 534,211 | 30,566,656 | 0 | 32,324,698 |
+| nan | qwen3.8-flash | 16 | 140,307 | 28,402 | 504,320 | 0 | 673,029 |
+| nan | glm5.3 | 79 | 104,749 | 42,654 | 486,080 | 0 | 633,483 |
+| nan | glm5.3-flash | 20 | 148,943 | 10,454 | 92,160 | 0 | 251,557 |
+| **Total** | | **3,354** | **1,622,430** | **3,226,485** | **166,189,678** | **7,665,227** | **178,703,820** |
+
+By provider: claude-bridge 144.8M tokens (81%), nan.builders 33.9M tokens (19%). Cache reads are 93% of the total. Failed or retried requests are not logged, so these figures are a lower bound.
+
 

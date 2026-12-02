@@ -61,7 +61,8 @@ class WalletFixtureAndroidTest {
             showWallet(SampleWallets.NftCollector.address.value)
             waitUntilExactlyOneExists(hasText("100 tokens", substring = true), WAIT_MILLIS)
             onNode(hasScrollAction()).performScrollToIndex(99)
-            waitUntil(timeoutMillis = WAIT_MILLIS) { onAllNodes(hasText("100 tokens", substring = true)).fetchSemanticsNodes().isEmpty() }
+            val hundred = hasText("100 tokens", substring = true)
+            waitUntil(timeoutMillis = WAIT_MILLIS) { onAllNodes(hundred).fetchSemanticsNodes().isEmpty() }
         }
 
     @Test

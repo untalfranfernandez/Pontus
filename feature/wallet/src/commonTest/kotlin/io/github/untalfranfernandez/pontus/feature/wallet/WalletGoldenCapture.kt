@@ -32,10 +32,11 @@ fun goldenFileName(
 @Composable
 fun GoldenFrame(
     darkTheme: Boolean,
+    modifier: Modifier = Modifier,
     content: @Composable () -> Unit,
 ) {
     PontusTheme(darkTheme) {
-        Surface(Modifier.size(360.dp, 640.dp).testTag(GOLDEN_TAG), color = MaterialTheme.colorScheme.background) {
+        Surface(modifier.size(360.dp, 640.dp).testTag(GOLDEN_TAG), color = MaterialTheme.colorScheme.background) {
             content()
         }
     }

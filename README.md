@@ -1,56 +1,37 @@
-This is a Kotlin Multiplatform project targeting Android, iOS.
+This is a Kotlin Multiplatform project targeting Android and iOS.
 
-* [/iosApp](./iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+### OpenSea API key
 
-* [/shared](./shared/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - [commonMain](./shared/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    the [iosMain](./shared/src/iosMain/kotlin) folder would be the right place for such calls.
-    Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./shared/src/jvmMain/kotlin)
-    folder is the appropriate location.
+Place the key in `local.properties` using this format:
+```
+opensea.apiKey=<your key goes here>
+```
 
-### Running the apps
+### Dimensions I focused on
 
-Use the run configurations provided by the run widget in your IDE's toolbar. You can also use these commands and options:
+As I didn't have much time to implement this application, I focused on `Architecture & Extensibility` and `Engineering Rigor & Verification`.
 
-- Android app: `./gradlew :androidApp:assembleDebug`
-- iOS app: open the [/iosApp](./iosApp) directory in Xcode and run it from there.
+I chose these two because I consider them foundational, and they're even more important now, with much of the code being written by coding agents. Clear boundaries and responsibilities are more important than ever, and it's essential to ensure that what's being built is correct from both a technical and product definition perspective.
 
-### Running tests
+### AI Workflow and tools
 
-Use the run button in your IDE's editor gutter, or run tests from the command line:
+I use Pi as a coding agent, using the Claude bridge to access Anthropic models and other models. Pi runs within Herdr, which gives me better control of the agents and allows me to orchestrate sessions like the one used for this.
 
-- `make test` — JVM + Android host tests (inner loop)
-- `make test-ios` — iOS simulator tests
-- `make screenshots-record` — re-records the screenshot goldens (Android + iOS); the only way to change them, recorded on an arm64 Mac
-- `make screenshots-verify` — compares screenshots against the goldens (also run by `make test` and `make test-ios`)
-- `make verify` — lint + `make test`
-- `make verify-ios` — `make test-ios` + the iOS framework link (needs `opensea.apiKey` in `local.properties`)
+I rely on Matt Pocock's skills and some custom skills and Pi extensions that allow me to instruct the agent to pick an issue and deliver it end to end. Sadly, they are not optimized for the nuances of mobile development (and the huge compilation times).
 
-### Setting up a new git worktree
+#### Development timeline
 
-Local configuration such as `local.properties` (SDK path, `opensea.apiKey`) is git-ignored, so a fresh
-`git worktree add` lacks it. From inside the new worktree run:
+- 23:00: Initial prompt is sent.
+- 23:30: Product and technical definitions are finished, tickets are created. Orchestrated implementation is triggered.
+- 23:47 - 01:30: 11 PRs are integrated, with sessions running in parallel.
+- 01:50: Design system is finished.
+- 02:20: First screen is integrated.
 
-    ./scripts/worktree-setup.sh [--force]
+### With more time I would have done:
 
-It copies every git-ignored local-config file from the main worktree (keeping relative paths), skips regenerable
-output (`build/`, `.gradle/`, `.kotlin/`, `.idea/`, `xcuserdata/`, `captures/`, `.cxx/`, `node_modules/`), prints what it
-copied, and never overwrites an existing file unless `--force` is given. Re-running it is safe.
+- Finished the defined tickets.
+- Analyze and evaluate divergences recorded in PRs to iterate on the correct ones.
+- Refine the architecture.
+- Include additional testing strategies, like mutation, to gather more context automatically and enhance code reliability.
 
-### App builds need an OpenSea API key
 
-`:androidApp` build tasks and the iOS framework link fail with `add opensea.apiKey to local.properties` when the key
-is missing. Library modules and their tests build without it.
-
-### Linting
-
-- `make lint` applies fixes (Spotless/ktlint, SwiftLint `--fix`), then fails on anything left: detekt, SwiftLint `--strict`, and Android Lint on `androidApp` and every KMP module. It needs `opensea.apiKey` in `local.properties`, because `:androidApp:lint` triggers the key check.
-- `make hooks` installs a pre-commit hook that formats staged Kotlin files (the hooks dir is shared by all worktrees).
-
----
-
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…

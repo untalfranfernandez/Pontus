@@ -27,6 +27,8 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNotEquals
 
+private const val SEARCH_TITLE = "Look up a wallet"
+
 @OptIn(ExperimentalTestApi::class)
 class NavigationTest {
     @BeforeTest
@@ -61,15 +63,15 @@ class NavigationTest {
                 backStack = rememberNavBackStack(routesSavedStateConfiguration, Search)
                 PontusNavHost(backStack)
             }
-            onNodeWithText("Search").assertExists()
-            onNodeWithText("Open Wallet").performClick()
-            onNodeWithText("Tokens").assertExists()
+            onNodeWithText(SEARCH_TITLE).assertExists()
+            onNodeWithText("Small wallet").performClick()
+            waitUntilExactlyOneExists(hasText("0.9340 ETH"), timeoutMillis = 10_000)
             runOnIdle { backStack.add(NftDetail("ethereum", "0x0", "1")) }
             onNodeWithText("NFT ethereum/0x0/1").assertExists()
             onNodeWithText("Back").performClick()
-            onNodeWithText("Tokens").assertExists()
+            waitUntilExactlyOneExists(hasText("0.9340 ETH"), timeoutMillis = 10_000)
             runOnIdle { backStack.popUnlessRoot() }
-            onNodeWithText("Search").assertExists()
+            onNodeWithText(SEARCH_TITLE).assertExists()
         }
 
     @Test
@@ -86,6 +88,17 @@ class NavigationTest {
         }
 
     @Test
+    fun pushingTheWalletAlreadyOnTopIsIgnoredButAnotherVisitAfterBackWorks() {
+        val backStack = NavBackStack<NavKey>(Search)
+        backStack.pushUnlessOnTop(Wallet("0xaaa"))
+        backStack.pushUnlessOnTop(Wallet("0xaaa"))
+        assertEquals(listOf<NavKey>(Search, Wallet("0xaaa")), backStack.toList())
+        backStack.popUnlessRoot()
+        backStack.pushUnlessOnTop(Wallet("0xaaa"))
+        assertEquals(listOf<NavKey>(Search, Wallet("0xaaa")), backStack.toList())
+    }
+
+    @Test
     fun backOnRootKeepsSearch() =
         runComposeUiTest {
             lateinit var backStack: NavBackStack<NavKey>
@@ -94,7 +107,7 @@ class NavigationTest {
                 PontusNavHost(backStack)
             }
             runOnIdle { backStack.popUnlessRoot() }
-            onNodeWithText("Search").assertExists()
+            onNodeWithText(SEARCH_TITLE).assertExists()
             runOnIdle { assertEquals(listOf<NavKey>(Search), backStack.toList()) }
         }
 
@@ -122,11 +135,11 @@ class NavigationTest {
                     PontusNavHost(backStack)
                 }
             }
-            onNodeWithText("Open Wallet").performClick()
-            onNodeWithText("Tokens").assertExists()
+            onNodeWithText("Small wallet").performClick()
+            waitUntilExactlyOneExists(hasText("0.9340 ETH"), timeoutMillis = 10_000)
             runOnIdle { input.backCompleted() }
             waitForIdle()
-            onNodeWithText("Open Wallet").assertExists()
+            onNodeWithText(SEARCH_TITLE).assertExists()
             runOnIdle { assertEquals(listOf<NavKey>(Search), backStack.toList()) }
         }
 

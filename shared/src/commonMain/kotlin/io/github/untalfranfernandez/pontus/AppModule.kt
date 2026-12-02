@@ -5,6 +5,7 @@ import io.github.untalfranfernandez.pontus.core.data.HoldingsCache
 import io.github.untalfranfernandez.pontus.core.data.HoldingsRepository
 import io.github.untalfranfernandez.pontus.core.data.InMemoryHoldingsCache
 import io.github.untalfranfernandez.pontus.core.domain.HoldingsSource
+import io.github.untalfranfernandez.pontus.feature.search.SearchViewModel
 import io.github.untalfranfernandez.pontus.vendor.opensea.openSeaFixtureModule
 import io.github.untalfranfernandez.pontus.vendor.opensea.openSeaModule
 import kotlinx.coroutines.CoroutineDispatcher
@@ -17,16 +18,12 @@ import org.koin.plugin.module.dsl.viewModel
 import kotlin.random.Random
 import kotlin.time.Clock
 
-// Placeholders: T13-T16 replace these with real feature ViewModels.
+// Placeholders: T15-T16 replace these with real feature ViewModels.
 abstract class PlaceholderViewModel(
     val platform: Platform,
 ) : ViewModel() {
     val instanceId = Random.nextLong()
 }
-
-class SearchViewModel(
-    platform: Platform,
-) : PlaceholderViewModel(platform)
 
 class NftDetailViewModel(
     platform: Platform,

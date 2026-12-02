@@ -20,3 +20,9 @@ fun captureGolden(
         roborazziOptions = RoborazziOptions(compareOptions = RoborazziOptions.CompareOptions(changeThreshold = 0.01f)),
     )
 }
+
+/** Light and dark goldens of the scene with the same name. */
+fun captureGoldens(name: String) {
+    captureGolden(name, darkTheme = false) { GoldenScene(name) }
+    captureGolden(name, darkTheme = true) { GoldenScene(name) }
+}

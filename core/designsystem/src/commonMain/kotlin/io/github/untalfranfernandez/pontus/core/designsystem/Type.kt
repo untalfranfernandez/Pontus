@@ -49,7 +49,10 @@ private val Caption = Step(FontWeight.Normal, 12.sp, 16.sp)
 private val Overline = Step(FontWeight.Medium, 11.sp, 14.sp)
 private val OverlineTracking = 0.5.sp
 
-private fun Step.style(family: FontFamily) = TextStyle(fontFamily = family, fontWeight = weight, fontSize = size, lineHeight = line)
+private fun Step.style(family: FontFamily): TextStyle {
+    val fontSize = size
+    return TextStyle(fontFamily = family, fontWeight = weight, fontSize = fontSize, lineHeight = line)
+}
 
 // Scale from docs/design/opensea-design-system.md section 3:
 // displayL=displaySmall, titleL=titleLarge, titleM=titleMedium, titleS=titleSmall,
@@ -65,6 +68,9 @@ internal fun pontusTypography(): Typography {
         bodyMedium = Body.style(inter),
         labelLarge = Label.style(inter),
         bodySmall = Caption.style(inter),
-        labelSmall = Overline.style(pontusMonoFontFamily()).copy(letterSpacing = OverlineTracking),
+        labelSmall =
+            Overline
+                .style(pontusMonoFontFamily())
+                .copy(letterSpacing = OverlineTracking),
     )
 }

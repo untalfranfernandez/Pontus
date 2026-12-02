@@ -16,7 +16,8 @@ import kotlin.test.assertIs
 
 private const val PNG_1X1 =
     "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGP4z8DwHwAFAAH/q842iQAAAABJRU5ErkJggg=="
-private const val SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><rect width="8" height="8" fill="red"/></svg>"""
+private const val SVG =
+    """<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><rect width="8" height="8"/></svg>"""
 
 /** Criterion 7: one PNG, one SVG and one 404 give success, success, error. Run by a per-platform test. */
 suspend fun assertImageLoaderResults(context: PlatformContext) {

@@ -1,5 +1,9 @@
 This is a Kotlin Multiplatform project targeting Android and iOS.
 
+### iOS screen recording
+
+[Watch the iOS screen recording](docs/media/ios-screen-recording.mp4)
+
 ### OpenSea API key
 
 Place the key in `local.properties` using this format:

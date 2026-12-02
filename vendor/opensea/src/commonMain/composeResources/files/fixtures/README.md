@@ -21,7 +21,8 @@ live price moves also reshuffle which rows land on which `tokens-page*.json`. Te
 the committed files, never re-record to make a test pass.
 
 After re-recording, update the recording date and the counts in this README (token and NFT
-pages per wallet), since neither is derived from the files at test time.
+pages per wallet), since neither is derived from the files at test time. The vitalik token page count is also
+hard-coded in `FixtureEngine.kt` (`VITALIK_TOKEN_PAGES`); update it too.
 
 ## Request → file mapping
 
@@ -34,7 +35,8 @@ The fixture engine picks the file by request path. Addresses are lowercased.
 | `GET /api/v2/account/<empty>/tokens?...` | `empty/tokens.json` |
 | `GET /api/v2/chain/<chain>/account/<wallet>/nfts?limit=50` | `<wallet>/nfts-<chain>.json` |
 | `GET /api/v2/chain/ethereum/account/<vitalik>/nfts?limit=50&next=<cursor>` | `vitalik/nfts-ethereum-page2.json` |
-| any 429/500/400 case | the matching file in `edge/` (see below) |
+| `GET /api/v2/chain/polygon/account/<chain-failure>/nfts?limit=50` | `edge/nfts-polygon-500.json` (see `FixtureWallets.ChainFailure` below) |
+| anything else | logged 404, no file |
 
 Token requests were recorded with `limit=100` (the documented max) and the five supported
 chains repeated as `chains=ethereum&chains=polygon&chains=base&chains=arbitrum&chains=optimism`.
@@ -69,14 +71,16 @@ shape stays real.
 
 The names carry the rule: files ending in `-<status>.json` (`400`, `429`, `500`) are
 `{status, headers, body}` envelopes, `*malformed*` is invalid JSON on purpose, and every
-other file is a raw 200 body. Edge files are loaded by name in adapter tests (T7); whether
-fixture mode also triggers them by request path is T12's decision.
+other file is a raw 200 body. Fixture mode reaches edge files only through `FixtureWallets.ChainFailure`
+(`0xfa11fa11fa11fa11fa11fa11fa11fa11fa11fa11`): it serves vitalik's files except polygon NFTs, which
+come from `edge/nfts-polygon-500.json`. Every other edge file is loaded by name in adapter tests (T7).
+A request no fixture covers returns a logged 404.
 
 | File | Covers |
 |---|---|
 | `tokens-invalid-address-400.json` | HTTP 400 for a malformed address, `{"errors":["Unrecognized address 0x123"]}` |
 | `tokens-429.json` | HTTP 429 with `Retry-After: 30` and the rate-limit headers |
-| `nfts-polygon-500.json` | HTTP 500 on one chain only (replaces `nfts-polygon.json` for vitalik; every other chain still succeeds) |
+| `nfts-polygon-500.json` | HTTP 500 on one chain only (served for `FixtureWallets.ChainFailure` polygon NFTs; that wallet gets vitalik's files on every other chain) |
 | `tokens-malformed.json` | truncated JSON body that cannot parse (name contains `malformed`) |
 | `tokens-unknown-chain.json` | token row with a chain slug the app does not support (`zora`) |
 | `tokens-huge-quantity.json` | balance far beyond 2^64, kept as the strings OpenSea really returns |

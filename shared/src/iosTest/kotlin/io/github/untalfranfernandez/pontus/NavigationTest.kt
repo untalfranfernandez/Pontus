@@ -33,6 +33,22 @@ class NavigationTest {
     fun stopGraph() = stopKoin()
 
     @Test
+    fun fixtureGraphShowsFixtureMarker() =
+        runComposeUiTest {
+            stopKoin()
+            initKoin(Vendor.Fixture)
+            setContent { App() }
+            onNodeWithTag("fixtureMarker").assertExists()
+        }
+
+    @Test
+    fun liveGraphHasNoFixtureMarker() =
+        runComposeUiTest {
+            setContent { App() }
+            onNodeWithTag("fixtureMarker").assertDoesNotExist()
+        }
+
+    @Test
     fun searchToWalletToNftDetailAndBackTwiceReturnsToSearch() =
         runComposeUiTest {
             setContent { App() }

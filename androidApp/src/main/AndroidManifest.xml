@@ -3,7 +3,6 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
-        android:name=".PontusApplication"
         android:enableOnBackInvokedCallback="true"
         tools:targetApi="33"
         android:allowBackup="true"

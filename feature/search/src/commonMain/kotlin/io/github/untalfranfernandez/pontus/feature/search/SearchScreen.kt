@@ -33,7 +33,7 @@ import io.github.untalfranfernandez.pontus.core.designsystem.SearchField
 import io.github.untalfranfernandez.pontus.core.designsystem.SectionHeader
 import io.github.untalfranfernandez.pontus.core.domain.SampleWallet
 
-private val MIN_ROW_HEIGHT = 48.dp
+private val MinRowHeight = 48.dp
 
 /** [onNavigate] receives the lowercase address of the Wallet to open. */
 @Composable
@@ -109,7 +109,7 @@ private fun SampleWalletRow(
     Row(
         Modifier
             .fillMaxWidth()
-            .heightIn(min = MIN_ROW_HEIGHT)
+            .heightIn(min = MinRowHeight)
             .clickable(role = Role.Button, onClick = onClick)
             .padding(horizontal = PontusSpacing.l, vertical = PontusSpacing.s),
         verticalAlignment = Alignment.CenterVertically,

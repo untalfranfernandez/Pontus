@@ -7,6 +7,7 @@ import androidx.activity.enableEdgeToEdge
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
+        initKoinOnce(intent.getStringExtra("vendor"))
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
 

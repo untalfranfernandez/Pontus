@@ -18,10 +18,6 @@ import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpStatusCode
 import io.ktor.http.headersOf
 import kotlinx.coroutines.test.runTest
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.int
-import kotlinx.serialization.json.jsonObject
-import kotlinx.serialization.json.jsonPrimitive
 import org.koin.dsl.koinApplication
 import java.io.File
 import java.io.IOException
@@ -57,14 +53,7 @@ private fun engineOf(
 }
 
 /** Serves an `{status, headers, body}` envelope fixture. */
-private fun envelopeEngine(path: String): MockEngine {
-    val envelope = Json.parseToJsonElement(fixture(path)).jsonObject
-    return engineOf(
-        envelope.getValue("body").toString(),
-        HttpStatusCode.fromValue(envelope.getValue("status").jsonPrimitive.int),
-        envelope.getValue("headers").jsonObject.mapValues { it.value.jsonPrimitive.content },
-    )
-}
+private fun envelopeEngine(path: String): MockEngine = MockEngine { respondEnvelope(path, fixture(path)) }
 
 private fun sourceOn(engine: MockEngine): HoldingsSource = OpenSeaHoldingsSource(engine, "test-key")
 

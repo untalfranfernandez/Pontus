@@ -1,13 +1,16 @@
 package io.github.untalfranfernandez.pontus
 
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
@@ -18,12 +21,21 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
+import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 
 @Composable
-fun App() {
+fun App(modifier: Modifier = Modifier) {
     MaterialTheme {
-        PontusNavHost(rememberNavBackStack(routesSavedStateConfiguration, Search))
+        Box(modifier) {
+            PontusNavHost(rememberNavBackStack(routesSavedStateConfiguration, Search))
+            if (koinInject<Vendor>() == Vendor.Fixture) {
+                Text(
+                    "Fixture data",
+                    Modifier.align(Alignment.TopEnd).safeDrawingPadding().padding(8.dp).testTag("fixtureMarker"),
+                )
+            }
+        }
     }
 }
 

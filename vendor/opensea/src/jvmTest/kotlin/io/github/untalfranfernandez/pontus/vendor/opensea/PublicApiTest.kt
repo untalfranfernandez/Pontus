@@ -9,7 +9,7 @@ private val publicDeclaration = Regex("""^(@\S+\s+)*public\s""")
 
 class PublicApiTest {
     @Test
-    fun onlyOpenSeaModuleIsPublic() {
+    fun onlyModulesAndFixtureEngineArePublic() {
         // explicitApi() makes every other top-level declaration carry `internal`/`private`, so a public one
         // opens a line, at most after its annotations; modifiers like `suspend`/`inline` come after `public`.
         val publicDeclarations =
@@ -19,7 +19,16 @@ class PublicApiTest {
                 .flatMap { file -> file.readLines().filter(publicDeclaration::containsMatchIn) }
                 .toList()
 
-        assertEquals(1, publicDeclarations.size, publicDeclarations.toString())
-        assertTrue(publicDeclarations.single().startsWith("public fun openSeaModule("), publicDeclarations.toString())
+        val expected =
+            listOf(
+                "public fun openSeaModule(",
+                "public fun fixtureEngine(",
+                "public fun openSeaFixtureModule(",
+                "public object FixtureWallets",
+            )
+        assertEquals(expected.size, publicDeclarations.size, publicDeclarations.toString())
+        expected.forEach { prefix ->
+            assertTrue(publicDeclarations.any { it.startsWith(prefix) }, "$prefix in $publicDeclarations")
+        }
     }
 }

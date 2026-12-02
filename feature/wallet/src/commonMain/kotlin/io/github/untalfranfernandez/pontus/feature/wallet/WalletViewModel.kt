@@ -11,10 +11,13 @@ import io.github.untalfranfernandez.pontus.core.domain.HoldingsError
 import io.github.untalfranfernandez.pontus.core.domain.Token
 import io.github.untalfranfernandez.pontus.core.domain.WalletAddress
 import io.github.untalfranfernandez.pontus.core.domain.toCompactString
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
 
 /** Rows within this many of the end trigger the next page. */
 internal const val LOAD_MORE_THRESHOLD = 10
@@ -22,7 +25,7 @@ private const val STOP_TIMEOUT_MILLIS = 5_000L
 private const val FIAT_DECIMALS = 2
 
 /** A token as a row shows it. */
-data class TokenItem(
+internal data class TokenItem(
     val name: String,
     val amount: String,
     val fiat: String?,
@@ -30,7 +33,7 @@ data class TokenItem(
     val chainId: String,
 )
 
-sealed interface TokensUi {
+internal sealed interface TokensUi {
     data object Loading : TokensUi
 
     data object Empty : TokensUi
@@ -47,26 +50,37 @@ sealed interface TokensUi {
 }
 
 /** [tokenCount] and [nftCount] are null until their section loaded; NFTs count the loaded chains only. */
-data class WalletUiState(
+internal data class WalletUiState(
     val address: String,
     val tokens: TokensUi,
     val refreshing: Boolean,
-    val tokenCount: Int?,
     val nftCount: Int?,
-)
+) {
+    val tokenCount: Int?
+        get() =
+            when (tokens) {
+                is TokensUi.Loaded -> tokens.items.size
+                TokensUi.Empty -> 0
+                else -> null
+            }
+}
 
-class WalletViewModel(
+internal class WalletViewModel(
     private val address: WalletAddress,
     private val repository: HoldingsRepository,
 ) : ViewModel() {
+    // a refresh from Failed has no refreshing section: the pull itself holds the indicator until the load settles
+    private val refreshRequested = MutableStateFlow(false)
+
     val state: StateFlow<WalletUiState> =
         repository
             .holdings(address)
-            .map { it.toUi(address.text()) }
-            .stateIn(
+            .combine(refreshRequested) { holdings, requested ->
+                holdings.toUi(address.text()).let { it.copy(refreshing = it.refreshing || requested) }
+            }.stateIn(
                 viewModelScope,
                 SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
-                WalletUiState(address.text(), TokensUi.Loading, false, null, null),
+                WalletUiState(address.text(), TokensUi.Loading, false, null),
             )
 
     /** Call for each row as it is shown; near the end of the list it loads the next page. */
@@ -79,7 +93,16 @@ class WalletViewModel(
         }
     }
 
-    fun refresh() = repository.refresh(address)
+    fun refresh() {
+        refreshRequested.value = true
+        repository.refresh(address)
+        viewModelScope.launch {
+            // the refresh runs on the repository's dispatcher: wait for it to start, then to settle
+            repository.holdings(address).first { it.isBusy() }
+            repository.holdings(address).first { !it.isBusy() }
+            refreshRequested.value = false
+        }
+    }
 
     fun retry() = repository.retryTokens(address)
 
@@ -119,12 +142,11 @@ private fun HoldingsState.toUi(address: String): WalletUiState {
                 }
             },
         refreshing = (section as? SectionState.Loaded)?.refreshing == true || loadedNfts.any { it.refreshing },
-        tokenCount = (section as? SectionState.Loaded)?.items?.size,
         nftCount = loadedNfts.takeIf { it.isNotEmpty() }?.sumOf { it.items.size },
     )
 }
 
-internal fun HoldingsError.userMessage(): String =
+private fun HoldingsError.userMessage(): String =
     when (this) {
         is HoldingsError.InvalidAddress -> "That address looks invalid"
         is HoldingsError.Unauthorized -> "Access denied"
@@ -145,3 +167,8 @@ private fun FiatValue.display(): String {
     val cents = amount.substringAfter('.', "").take(FIAT_DECIMALS).padEnd(FIAT_DECIMALS, '0')
     return "$${amount.substringBefore('.')}.$cents"
 }
+
+private fun HoldingsState.isBusy(): Boolean =
+    (listOf(tokens) + nfts.values).any {
+        it is SectionState.Loading || (it as? SectionState.Loaded<*>)?.refreshing == true
+    }

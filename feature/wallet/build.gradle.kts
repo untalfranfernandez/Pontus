@@ -1,5 +1,4 @@
 plugins {
-    id("pontus.cmp.feature")
     id("pontus.screenshots")
 }
 
@@ -26,3 +25,6 @@ kotlin {
         }
     }
 }
+
+// Fixture UI tests leave Robolectric state that blanks the golden captures that follow in the same JVM
+tasks.withType<Test>().configureEach { forkEvery = 1 }

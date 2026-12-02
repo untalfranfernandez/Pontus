@@ -162,6 +162,24 @@ class NavigationTest {
             assertNotEquals(first, viewModelText())
         }
 
+    @Test
+    fun poppingBackToAWalletKeepsItsOwnContent() =
+        runComposeUiTest {
+            stopKoin()
+            initKoin(Vendor.Fixture)
+            lateinit var backStack: NavBackStack<NavKey>
+            setContent {
+                backStack =
+                    rememberNavBackStack(routesSavedStateConfiguration, Wallet(SampleWallets.SmallWallet.address.value))
+                PontusNavHost(backStack)
+            }
+            waitUntilExactlyOneExists(hasText("0.9340 ETH"), timeoutMillis = 10_000)
+            runOnIdle { backStack.add(Wallet(SampleWallets.EmptyWallet.address.value)) }
+            waitUntilExactlyOneExists(hasText("No tokens"), timeoutMillis = 10_000)
+            runOnIdle { backStack.popUnlessRoot() }
+            waitUntilExactlyOneExists(hasText("0.9340 ETH"), timeoutMillis = 10_000)
+        }
+
     private fun androidx.compose.ui.test.ComposeUiTest.viewModelText(): String =
         onNodeWithTag("viewModelId")
             .fetchSemanticsNode()

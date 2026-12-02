@@ -32,6 +32,8 @@ private val address = EvmAddress.of("0x14c8959F87ae2daef4161dBB667e4000244d9cCC"
 private val nftContract = EvmAddress.of("0x0000000000000000000000000000000000000001")
 private val cursor = PageCursor("page-2")
 private const val PAGE = 100
+private const val INVALID = "That address looks invalid"
+private const val RATE_LIMITED = "Too many requests. Try again soon"
 
 private fun token(symbol: String) =
     Token(
@@ -101,25 +103,32 @@ class WalletViewModelTest {
             assertEquals("$1543.49", loaded.items.first().fiat)
         }
 
-    @Test
-    fun everyHoldingsErrorHasItsOwnMessage() {
-        val expected =
-            mapOf(
-                HoldingsError.InvalidAddress() to "That address looks invalid",
-                HoldingsError.Unauthorized() to "Access denied",
-                HoldingsError.RateLimited() to "Too many requests. Try again soon",
-                HoldingsError.Network() to "Connection problem",
-                HoldingsError.Server() to "Server error. Try again",
-                HoldingsError.Unexpected() to "Something went wrong",
-            )
-        expected.forEach { (error, message) ->
-            runTestWithMain {
-                val vm = viewModel(FakeSource(tokensPage = { throw error }))
-                advanceUntilIdle()
-                assertEquals(TokensUi.Failed(message), vm.tokens(), error::class.simpleName)
-            }
-        }
+    private fun assertErrorMessage(
+        error: HoldingsError,
+        message: String,
+    ) = runTestWithMain {
+        val vm = viewModel(FakeSource(tokensPage = { throw error }))
+        advanceUntilIdle()
+        assertEquals(TokensUi.Failed(message), vm.tokens())
     }
+
+    @Test
+    fun invalidAddressShowsItsMessage() = assertErrorMessage(HoldingsError.InvalidAddress(), INVALID)
+
+    @Test
+    fun unauthorizedShowsItsMessage() = assertErrorMessage(HoldingsError.Unauthorized(), "Access denied")
+
+    @Test
+    fun rateLimitedShowsItsMessage() = assertErrorMessage(HoldingsError.RateLimited(), RATE_LIMITED)
+
+    @Test
+    fun networkShowsItsMessage() = assertErrorMessage(HoldingsError.Network(), "Connection problem")
+
+    @Test
+    fun serverShowsItsMessage() = assertErrorMessage(HoldingsError.Server(), "Server error. Try again")
+
+    @Test
+    fun unexpectedShowsItsMessage() = assertErrorMessage(HoldingsError.Unexpected(), "Something went wrong")
 
     @Test
     fun retryReloadsFailedTokens() =
@@ -146,6 +155,7 @@ class WalletViewModelTest {
             val vm = viewModel(FakeSource())
             advanceUntilIdle()
             assertEquals(TokensUi.Empty, vm.tokens())
+            assertEquals(0, vm.state.value.tokenCount)
         }
 
     @Test
@@ -299,5 +309,29 @@ class WalletViewModelTest {
             advanceUntilIdle()
             assertEquals(false, vm.state.value.refreshing)
             assertEquals(1, assertIs<TokensUi.Loaded>(vm.tokens()).items.size)
+        }
+
+    @Test
+    fun refreshFromFailedReportsRefreshingUntilTheLoadSettles() =
+        runTestWithMain {
+            var calls = 0
+            val gate = CompletableDeferred<Unit>()
+            val source =
+                FakeSource(tokensPage = {
+                    if (++calls == 1) throw HoldingsError.Network()
+                    gate.await()
+                    Page(listOf(token("A")), null)
+                })
+            val vm = viewModel(source)
+            advanceUntilIdle()
+            assertIs<TokensUi.Failed>(vm.tokens())
+            assertEquals(false, vm.state.value.refreshing)
+            vm.refresh()
+            advanceUntilIdle()
+            assertEquals(true, vm.state.value.refreshing)
+            gate.complete(Unit)
+            advanceUntilIdle()
+            assertEquals(false, vm.state.value.refreshing)
+            assertIs<TokensUi.Loaded>(vm.tokens())
         }
 }

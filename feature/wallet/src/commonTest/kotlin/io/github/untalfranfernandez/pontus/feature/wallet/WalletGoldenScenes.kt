@@ -6,9 +6,9 @@ private const val ADDRESS = "0xd8da6bf26964af9d7eed9e03e53415d37aa96045"
 
 private val tokens =
     listOf(
-        TokenItem("Ethereum", "12.3456 ETH", "$20,401.87", null, "ethereum"),
-        TokenItem("USD Coin", "5,000.0000 USDC", "$5,000.00", null, "base"),
-        TokenItem("Polygon", "1,204.5000 POL", "$310.12", null, "polygon"),
+        TokenItem("Ethereum", "12.3456 ETH", "$20401.87", null, "ethereum"),
+        TokenItem("USD Coin", "5.0K USDC", "$5000.00", null, "base"),
+        TokenItem("Polygon", "1.2K POL", "$310.12", null, "polygon"),
         TokenItem("Arbitrum", "88.0000 ARB", null, null, "arbitrum"),
         TokenItem("Optimism", "<0.0001 OP", "$0.00", null, "optimism"),
     )
@@ -18,7 +18,6 @@ private fun state(tokensUi: TokensUi) =
         address = ADDRESS,
         tokens = tokensUi,
         refreshing = false,
-        tokenCount = (tokensUi as? TokensUi.Loaded)?.items?.size,
         nftCount = (tokensUi as? TokensUi.Loaded)?.let { 12 },
     )
 

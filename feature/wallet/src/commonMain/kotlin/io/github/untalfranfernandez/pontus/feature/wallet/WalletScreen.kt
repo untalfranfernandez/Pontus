@@ -93,7 +93,7 @@ private fun LoadedWalletRoute(
 
 @Suppress("LongParameterList") // one callback per user action, like the design-system components
 @Composable
-fun WalletScreen(
+internal fun WalletScreen(
     state: WalletUiState,
     onRefresh: () -> Unit,
     onRetry: () -> Unit,
@@ -116,6 +116,7 @@ fun WalletScreen(
             WalletHeader(state) {
                 scope.launch {
                     clipboard.setText(AnnotatedString(state.address))
+                    snackbarHostState.currentSnackbarData?.dismiss()
                     snackbarHostState.showSnackbar("Address copied")
                 }
             }
@@ -203,7 +204,7 @@ private fun LazyListScope.tokenItems(
 
         is TokensUi.Loaded -> {
             itemsIndexed(tokens.items) { index, token ->
-                LaunchedEffect(index) { onItemAppear(index) }
+                LaunchedEffect(index, tokens.loadingMore) { onItemAppear(index) }
                 TokenRow(token.name, token.amount, token.fiat, token.imageUrl, token.chainId)
             }
             if (tokens.loadingMore) item { SkeletonRow() }

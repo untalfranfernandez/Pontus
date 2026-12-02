@@ -27,13 +27,13 @@ private const val HALF_CELL = 0.5f
 private val DefaultSize = 40.dp
 
 /** 5x5 mirrored grid, [cells] row-major, plus a [hue] in 0..359. */
-data class IdenticonPattern(
+internal data class IdenticonPattern(
     val cells: List<Boolean>,
     val hue: Int,
 )
 
 /** FNV-1a 32-bit of the lowercased address: 15 bits fill the left 3 columns, the rest picks the hue. */
-fun identiconPattern(address: String): IdenticonPattern {
+internal fun identiconPattern(address: String): IdenticonPattern {
     var hash = FNV_OFFSET
     address.lowercase().forEach { hash = (hash xor it.code.toUInt()) * FNV_PRIME }
     val cells =

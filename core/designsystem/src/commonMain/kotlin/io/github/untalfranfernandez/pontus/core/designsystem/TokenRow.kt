@@ -16,25 +16,22 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 
 private val IconSize = 40.dp
 private val BadgeOffset = 2.dp
 
-/** Where a token icon comes from: a null [imageUrl] draws the placeholder. */
-class AssetImage(
-    val imageUrl: String?,
-    val chainId: String,
-)
-
 /** No change-% slot: the domain Token carries none (D6). [fiat] null drops the value, it is not replaced by a dash. */
+@Suppress("LongParameterList") // flat like NftCard: a wrapper class for the icon would defeat Compose skipping
 @Composable
 fun TokenRow(
     name: String,
     amount: String,
     fiat: String?,
-    image: AssetImage,
+    imageUrl: String?,
+    chainId: String,
     modifier: Modifier = Modifier,
 ) {
     val large = isLargeFont()
@@ -42,17 +39,25 @@ fun TokenRow(
     val maxLines = if (large) Int.MAX_VALUE else 1
     val colors = MaterialTheme.colorScheme
     Row(
-        modifier.fillMaxWidth().padding(horizontal = PontusSpacing.l, vertical = PontusSpacing.m),
+        modifier
+            .semantics(mergeDescendants = true) {}
+            .fillMaxWidth()
+            .padding(horizontal = PontusSpacing.l, vertical = PontusSpacing.m),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(PontusSpacing.m),
     ) {
         Box(Modifier.size(IconSize)) {
-            PontusImage(image.imageUrl, Modifier.fillMaxSize().clip(CircleShape))
-            ChainBadge(image.chainId, null, Modifier.align(Alignment.BottomEnd).offset(BadgeOffset, BadgeOffset))
+            PontusImage(imageUrl, Modifier.fillMaxSize().clip(CircleShape))
+            ChainBadge(chainId, null, Modifier.align(Alignment.BottomEnd).offset(BadgeOffset, BadgeOffset))
         }
         val fiatText: @Composable () -> Unit = {
             if (fiat != null) {
-                Text(fiat, style = MaterialTheme.typography.titleSmall.copy(fontFamily = mono), maxLines = maxLines)
+                Text(
+                    fiat,
+                    style = MaterialTheme.typography.titleSmall.copy(fontFamily = mono),
+                    maxLines = maxLines,
+                    overflow = TextOverflow.Ellipsis,
+                )
             }
         }
         Column(Modifier.weight(1f)) {
@@ -67,6 +72,7 @@ fun TokenRow(
                 style = MaterialTheme.typography.bodySmall.copy(fontFamily = mono),
                 color = colors.onSurfaceVariant,
                 maxLines = maxLines,
+                overflow = TextOverflow.Ellipsis,
             )
             if (large) fiatText()
         }

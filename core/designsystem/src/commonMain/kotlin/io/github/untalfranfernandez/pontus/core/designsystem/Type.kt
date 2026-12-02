@@ -56,7 +56,9 @@ private fun Step.style(family: FontFamily): TextStyle {
 
 // Scale from docs/design/opensea-design-system.md section 3:
 // displayL=displaySmall, titleL=titleLarge, titleM=titleMedium, titleS=titleSmall,
-// body=bodyMedium, label=labelLarge, caption=bodySmall, overline=labelSmall (mono).
+// body=bodyMedium (also bodyLarge, Material's default Text style), label=labelLarge, caption=bodySmall,
+// overline=labelSmall (mono).
+// Unmapped Material slots reuse the nearest step so a bare Text() is never the platform font.
 @Composable
 internal fun pontusTypography(): Typography {
     val inter = interFontFamily()
@@ -65,8 +67,15 @@ internal fun pontusTypography(): Typography {
         titleLarge = TitleL.style(inter),
         titleMedium = TitleM.style(inter),
         titleSmall = TitleS.style(inter),
+        bodyLarge = Body.style(inter),
         bodyMedium = Body.style(inter),
+        displayLarge = DisplayL.style(inter),
+        displayMedium = DisplayL.style(inter),
+        headlineLarge = TitleL.style(inter),
+        headlineMedium = TitleL.style(inter),
+        headlineSmall = TitleM.style(inter),
         labelLarge = Label.style(inter),
+        labelMedium = Label.style(inter),
         bodySmall = Caption.style(inter),
         labelSmall =
             Overline

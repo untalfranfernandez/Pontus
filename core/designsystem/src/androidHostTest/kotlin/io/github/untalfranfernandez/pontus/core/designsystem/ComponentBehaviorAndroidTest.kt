@@ -1,32 +1,12 @@
 package io.github.untalfranfernandez.pontus.core.designsystem
 
-import androidx.compose.ui.test.ExperimentalTestApi
-import androidx.compose.ui.test.v2.runComposeUiTest
-import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
-@OptIn(ExperimentalTestApi::class)
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
+// wider than the 320dp default so the 360.dp golden box is not clipped
 @Config(qualifiers = "w400dp-h900dp")
-class ComponentBehaviorAndroidTest {
-    @Test
-    fun iconButtonsHaveDescriptionRoleAndTouchHeight() = runComposeUiTest { assertIconButtonSemantics() }
-
-    @Test
-    fun tabsExposeRoleAndSelectedState() = runComposeUiTest { assertTabSemantics() }
-
-    @Test
-    fun retryIsAButtonWithItsLabel() = runComposeUiTest { assertRetrySemantics() }
-
-    @Test
-    fun tokenRowHasNoTextOverflowAtDoubleFontScale() =
-        runComposeUiTest { assertNoTextOverflowAtDoubleFontScale("token_row_font2x", expectedTextNodes = 3) }
-
-    @Test
-    fun nftCardHasNoTextOverflowAtDoubleFontScale() =
-        runComposeUiTest { assertNoTextOverflowAtDoubleFontScale("nft_card_font2x", expectedTextNodes = 2) }
-}
+class ComponentBehaviorAndroidTest : ComponentBehaviorTests()

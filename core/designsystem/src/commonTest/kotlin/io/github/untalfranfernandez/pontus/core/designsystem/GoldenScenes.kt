@@ -22,11 +22,34 @@ import pontus.core.designsystem.generated.resources.ic_error
 import pontus.core.designsystem.generated.resources.ic_search
 
 const val SAMPLE_ADDRESS = "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
-const val LONG_NAME = "Extraordinarily long collectible name 40"
+const val LONG_NAME = "Extraordinarily long display name for 40"
 const val LONG_AMOUNT = "123456.789012 ETH"
 const val LONG_FIAT = "$1,234,567.89"
 private val CardWidth = 168.dp
 private val Pad = 16.dp
+
+private val scenes: Map<String, @Composable () -> Unit> =
+    mapOf(
+        "type" to { TypeScene() },
+        "icons" to { IconsScene() },
+        "chain_badge" to { ChainBadgeScene() },
+        "buttons" to { ButtonsScene() },
+        "identicon" to { IdenticonScene() },
+        "search_field_empty" to { SearchField("", {}, "Search OpenSea", "Clear", Modifier.padding(Pad)) },
+        "search_field_filled" to { SearchField("vitalik.eth", {}, "Search OpenSea", "Clear", Modifier.padding(Pad)) },
+        "underline_tabs" to { UnderlineTabs(listOf("Tokens", "NFTs", "Activity"), 0, {}) },
+        "address_text" to { AddressText(SAMPLE_ADDRESS, "Copy address", {}, Modifier.padding(Pad)) },
+        "token_row" to { TokenRow("Ether", "0.0047 ETH", "\$14.55", null, "ethereum") },
+        "token_row_no_fiat" to { TokenRow("Mystery token", "1200 MYS", null, null, "unknown-chain") },
+        "token_row_font2x" to { TokenRow(LONG_NAME, LONG_AMOUNT, LONG_FIAT, null, "polygon") },
+        "skeleton_row" to { SkeletonRow() },
+        "nft_card" to { CardBox { NftCard("Renga #6771", "Renga", null, "base") } },
+        "nft_card_font2x" to { CardBox { NftCard(LONG_NAME, "Renga", null, "optimism") } },
+        "skeleton_card" to { CardBox { SkeletonCard() } },
+        "empty_state" to { EmptyState("No results found", "Try another address.", Modifier, "Clear search", {}) },
+        "error_state" to { ErrorState("Something went wrong", "We could not load this wallet.", "Retry", {}) },
+        "section_header" to { SectionHeader("Tokens") },
+    )
 
 /** Scene shown by the golden named [name]; the same scenes run on Android and iOS. */
 @Composable
@@ -34,67 +57,12 @@ fun GoldenScene(
     name: String,
     modifier: Modifier = Modifier,
 ) {
-    Box(modifier) {
-        when (name) {
-            "type", "icons", "chain_badge", "buttons", "identicon" -> FoundationScene(name)
-            "search_field_empty", "search_field_filled", "underline_tabs", "address_text" -> InputScene(name)
-            "token_row", "token_row_no_fiat", "token_row_font2x", "skeleton_row" -> RowScene(name)
-            "nft_card", "nft_card_font2x", "skeleton_card" -> CardScene(name)
-            else -> StateScene(name)
-        }
-    }
+    Box(modifier) { scenes.getValue(name)() }
 }
 
 @Composable
-private fun FoundationScene(name: String) {
-    when (name) {
-        "type" -> TypeScene()
-        "icons" -> IconsScene()
-        "chain_badge" -> ChainBadgeScene()
-        "buttons" -> ButtonsScene()
-        else -> IdenticonScene()
-    }
-}
-
-@Composable
-private fun InputScene(name: String) {
-    when (name) {
-        "search_field_empty" -> SearchField("", {}, "Search OpenSea", "Clear", Modifier.padding(Pad))
-        "search_field_filled" -> SearchField("vitalik.eth", {}, "Search OpenSea", "Clear", Modifier.padding(Pad))
-        "underline_tabs" -> UnderlineTabs(listOf("Tokens", "NFTs", "Activity"), 0, {})
-        else -> AddressText(SAMPLE_ADDRESS, "Copy address", {}, Modifier.padding(Pad))
-    }
-}
-
-@Composable
-private fun RowScene(name: String) {
-    when (name) {
-        "token_row" -> TokenRow("Ether", "0.0047 ETH", "\$14.55", AssetImage(null, "ethereum"))
-        "token_row_no_fiat" -> TokenRow("Mystery token", "1200 MYS", null, AssetImage(null, "unknown-chain"))
-        "token_row_font2x" -> TokenRow(LONG_NAME, LONG_AMOUNT, LONG_FIAT, AssetImage(null, "polygon"))
-        else -> SkeletonRow()
-    }
-}
-
-@Composable
-private fun CardScene(name: String) {
-    Box(Modifier.padding(Pad).width(CardWidth)) {
-        when (name) {
-            "nft_card" -> NftCard("Renga #6771", "Renga", null, "base")
-            "nft_card_font2x" -> NftCard(LONG_NAME, "Renga", null, "optimism")
-            else -> SkeletonCard()
-        }
-    }
-}
-
-@Composable
-private fun StateScene(name: String) {
-    when (name) {
-        "empty_state" -> EmptyState("No results found", "Try another address.", Modifier, "Clear search", {})
-        "error_state" -> ErrorState("Something went wrong", "We could not load this wallet.", "Retry", {})
-        "section_header" -> SectionHeader("Tokens")
-        else -> error("unknown golden scene \$name")
-    }
+private fun CardBox(content: @Composable () -> Unit) {
+    Box(Modifier.padding(Pad).width(CardWidth)) { content() }
 }
 
 /** Every text style of the theme, so the `type` golden proves Inter and JetBrains Mono load. */

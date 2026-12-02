@@ -15,7 +15,7 @@ private const val HEAD = 6
 private const val TAIL = 4
 
 /** "0xd8dA6BF2…A96045" becomes "0xd8dA…6045"; input of 10 characters or fewer is returned unchanged. */
-fun shortAddress(address: String): String =
+internal fun shortAddress(address: String): String =
     if (address.length <= SHORTEN_ABOVE) address else address.take(HEAD) + "…" + address.takeLast(TAIL)
 
 /** Truncated mono address. [onCopy] null hides the copy button; the screen owns the clipboard (D7). */

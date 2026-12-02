@@ -1,6 +1,5 @@
 package io.github.untalfranfernandez.pontus.core.designsystem
 
-import androidx.compose.runtime.Composable
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.v2.runComposeUiTest
@@ -8,26 +7,14 @@ import com.github.takahirom.roborazzi.RoborazziOptions
 import com.github.takahirom.roborazzi.captureRoboImage
 
 @OptIn(ExperimentalTestApi::class)
-fun captureGolden(
+actual fun captureGolden(
     name: String,
     darkTheme: Boolean,
-    fontScale: Float = 1f,
-    content: @Composable () -> Unit,
+    fontScale: Float,
 ) = runComposeUiTest {
-    setContent { GoldenFrame(darkTheme, fontScale, content = content) }
+    setContent { GoldenFrame(darkTheme, fontScale) { GoldenScene(name) } }
     onNodeWithTag(GOLDEN_TAG).captureRoboImage(
         "src/androidHostTest/screenshots/${goldenFileName(name, darkTheme)}",
         roborazziOptions = RoborazziOptions(compareOptions = RoborazziOptions.CompareOptions(changeThreshold = 0.01f)),
     )
-}
-
-/** Light and dark goldens of the scene with the same name. */
-fun captureGoldens(name: String) {
-    captureGolden(name, darkTheme = false) { GoldenScene(name) }
-    captureGolden(name, darkTheme = true) { GoldenScene(name) }
-}
-
-/** Criterion 4 golden: light theme at 200% font scale. */
-fun captureDoubleFontScaleGolden(name: String) {
-    captureGolden(name, darkTheme = false, fontScale = DOUBLE_FONT_SCALE) { GoldenScene(name) }
 }

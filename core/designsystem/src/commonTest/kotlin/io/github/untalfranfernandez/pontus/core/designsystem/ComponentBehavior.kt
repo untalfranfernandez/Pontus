@@ -1,6 +1,7 @@
 package io.github.untalfranfernandez.pontus.core.designsystem
 
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
@@ -15,6 +16,7 @@ import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.unit.dp
 import kotlin.test.assertEquals
@@ -24,6 +26,7 @@ import kotlin.test.assertTrue
 private val MinTouchHeight = 48.dp
 const val DOUBLE_FONT_SCALE = 2f
 private const val NAME_LENGTH = 40
+private const val LONG_FONT_SCALE = 1.3f
 
 private val isButton = SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Button)
 
@@ -70,14 +73,7 @@ fun ComposeUiTest.assertNoTextOverflowAtDoubleFontScale(
     assertEquals(NAME_LENGTH, LONG_NAME.length)
     setContent { GoldenFrame(darkTheme = false, fontScale = DOUBLE_FONT_SCALE) { GoldenScene(scene, Modifier) } }
     val rootBounds = onNodeWithTag(GOLDEN_TAG).fetchSemanticsNode().boundsInRoot
-    val texts =
-        onAllNodes(SemanticsMatcher.keyIsDefined(SemanticsActions.GetTextLayoutResult), useUnmergedTree = true)
-            .fetchSemanticsNodes()
-            .map { node ->
-                val layouts = mutableListOf<TextLayoutResult>()
-                node.config[SemanticsActions.GetTextLayoutResult].action!!(layouts)
-                layouts.single() to node.boundsInRoot
-            }
+    val texts = textLayouts()
     assertEquals(expectedTextNodes, texts.size)
     texts.forEach { (layout, bounds) ->
         val text = layout.layoutInput.text.text
@@ -89,4 +85,65 @@ fun ComposeUiTest.assertNoTextOverflowAtDoubleFontScale(
     texts.forEachIndexed { i, (_, a) ->
         texts.drop(i + 1).forEach { (_, b) -> assertFalse(a.overlaps(b), "$a overlaps $b") }
     }
+}
+
+@OptIn(ExperimentalTestApi::class)
+private fun ComposeUiTest.textLayouts(): List<Pair<TextLayoutResult, Rect>> =
+    onAllNodes(SemanticsMatcher.keyIsDefined(SemanticsActions.GetTextLayoutResult), useUnmergedTree = true)
+        .fetchSemanticsNodes()
+        .map { node ->
+            val layouts = mutableListOf<TextLayoutResult>()
+            node.config[SemanticsActions.GetTextLayoutResult].action!!(layouts)
+            layouts.single() to node.boundsInRoot
+        }
+
+/**
+ * Criterion 4: below the stacking threshold (fontScale 1.3) a long amount and fiat share one line with the name,
+ * so each text either fits or is ellipsized: none is silently clipped.
+ */
+@OptIn(ExperimentalTestApi::class)
+fun ComposeUiTest.assertTokenRowEllipsizesWhenNotStacked() {
+    setContent {
+        GoldenFrame(darkTheme = false, fontScale = LONG_FONT_SCALE) {
+            TokenRow(LONG_NAME, LONG_AMOUNT, LONG_FIAT, null, "polygon")
+        }
+    }
+    val rootBounds = onNodeWithTag(GOLDEN_TAG).fetchSemanticsNode().boundsInRoot
+    val texts = textLayouts()
+    assertEquals(3, texts.size)
+    texts.forEach { (layout, bounds) ->
+        val text = layout.layoutInput.text.text
+        // didOverflowWidth/Height are unreliable here (maxLines = 1 trips the height one, shrink-wrap the width one)
+        val last = layout.lineCount - 1
+        val fits = layout.getLineEnd(last) == text.length && layout.getLineRight(last) <= layout.size.width
+        assertTrue(layout.isLineEllipsized(last) || fits, "$text is clipped without an ellipsis")
+        assertTrue(bounds.right <= rootBounds.right, "$bounds leaves $rootBounds")
+    }
+}
+
+/** SearchField's clear button emits "". */
+@OptIn(ExperimentalTestApi::class)
+fun ComposeUiTest.assertSearchClearEmitsEmptyString() {
+    val emitted = mutableListOf<String>()
+    setContent { PontusTheme(darkTheme = false) { SearchField("abc", { emitted += it }, "Search", "Clear search") } }
+    onNodeWithContentDescription("Clear search").performClick()
+    assertEquals(listOf(""), emitted)
+}
+
+/** Clicking a tab reports its index. */
+@OptIn(ExperimentalTestApi::class)
+fun ComposeUiTest.assertTabClickSelectsIndex() {
+    val selected = mutableListOf<Int>()
+    setContent { PontusTheme(darkTheme = false) { UnderlineTabs(listOf("Tokens", "NFTs"), 0, { selected += it }) } }
+    onNodeWithText("NFTs").performClick()
+    assertEquals(listOf(1), selected)
+}
+
+/** AddressText's copy button calls onCopy. */
+@OptIn(ExperimentalTestApi::class)
+fun ComposeUiTest.assertAddressCopyCallsOnCopy() {
+    var copies = 0
+    setContent { PontusTheme(darkTheme = false) { AddressText(SAMPLE_ADDRESS, "Copy address", { copies++ }) } }
+    onNodeWithContentDescription("Copy address").performClick()
+    assertEquals(1, copies)
 }

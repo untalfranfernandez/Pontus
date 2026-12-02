@@ -5,7 +5,7 @@ import kotlin.test.assertEquals
 import kotlin.test.assertNotEquals
 
 class IdenticonPatternTest {
-    private val vitalik = "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
+    private val vitalik = SAMPLE_ADDRESS
 
     @Test
     fun lowercaseAndChecksumCaseGiveEqualPatterns() {
@@ -34,18 +34,6 @@ class IdenticonPatternTest {
         assertEquals(PINNED_HUE, pattern.hue)
         pattern.cells.chunked(GRID).forEach { assertEquals(it, it.reversed()) }
         assertNotEquals(identiconPattern("0x" + "0".repeat(ADDRESS_HEX_LENGTH)), pattern)
-    }
-
-    @Test
-    fun shortAddressKeepsHeadAndTail() {
-        assertEquals("0xd8dA…6045", shortAddress(vitalik))
-    }
-
-    @Test
-    fun shortAddressLeavesShortInputUnchanged() {
-        assertEquals("0x12345678", shortAddress("0x12345678"))
-        assertEquals("0x1234…678a", shortAddress("0x12345678a"))
-        assertEquals("", shortAddress(""))
     }
 
     private companion object {

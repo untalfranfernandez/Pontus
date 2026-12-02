@@ -10,7 +10,11 @@ import io.ktor.client.HttpClient
 private const val PLACEHOLDER_COLOR = 0x338A939BL
 private const val ERROR_COLOR = 0x33EB5757L
 
-/** [httpClient] must carry no auth header: NFT image hosts are third parties (D1). */
+/**
+ * The app must install the result as the Coil singleton (e.g. `setSingletonImageLoaderFactory`),
+ * or [PontusImage] uses Coil's default.
+ * [httpClient] must carry no auth header: NFT image hosts are third parties (D1).
+ */
 fun pontusImageLoader(
     context: PlatformContext,
     httpClient: HttpClient,

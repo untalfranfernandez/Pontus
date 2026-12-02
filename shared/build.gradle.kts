@@ -34,9 +34,12 @@ kotlin {
             implementation(libs.androidx.lifecycle.runtimeCompose)
             implementation(libs.androidx.lifecycle.viewmodelNavigation3)
             implementation(libs.navigation3.ui)
-            implementation(project(":core:designsystem"))
             implementation(project(":vendor:opensea"))
+            implementation(project(":core:data"))
+            implementation(project(":core:designsystem"))
             implementation(project(":feature:search"))
+            implementation(project(":feature:wallet"))
+            implementation(libs.kotlinx.coroutines.core)
             implementation(libs.koin.core)
             implementation(libs.koin.composeViewmodel)
         }

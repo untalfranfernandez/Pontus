@@ -19,6 +19,7 @@ import kotlinx.coroutines.flow.emitAll
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.joinAll
 import kotlinx.coroutines.launch
 import kotlin.time.Clock
 import kotlin.time.Duration.Companion.seconds
@@ -53,14 +54,14 @@ class HoldingsRepository(
             }
         }.flowOn(confined)
 
-    /** Bypasses the cache for every section of [address] and refetches page 1. */
-    fun refresh(address: WalletAddress) {
+    /** Bypasses the cache for every section of [address] and refetches page 1; the job ends when they settle. */
+    fun refresh(address: WalletAddress): Job =
         actions.launch {
             val session = sessions[address] ?: return@launch
             session.loadTokens(force = true)
             chains.forEach { session.loadNfts(it, force = true) }
+            session.joinSections()
         }
-    }
 
     /** Refetches the NFTs of [chain], only when that section failed. */
     fun retry(
@@ -140,6 +141,8 @@ class HoldingsRepository(
         private val loadMoreJobs = mutableMapOf<HoldingsKey, Job>()
 
         fun close() = job.cancel()
+
+        suspend fun joinSections() = sectionJobs.values.toList().joinAll()
 
         fun start() {
             loadTokens(force = false)

@@ -1,26 +1,29 @@
 package io.github.untalfranfernandez.pontus
 
 import androidx.lifecycle.ViewModel
+import io.github.untalfranfernandez.pontus.core.data.HoldingsCache
+import io.github.untalfranfernandez.pontus.core.data.HoldingsRepository
+import io.github.untalfranfernandez.pontus.core.data.InMemoryHoldingsCache
+import io.github.untalfranfernandez.pontus.core.domain.HoldingsSource
 import io.github.untalfranfernandez.pontus.feature.search.SearchViewModel
 import io.github.untalfranfernandez.pontus.vendor.opensea.openSeaFixtureModule
 import io.github.untalfranfernandez.pontus.vendor.opensea.openSeaModule
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.Dispatchers
 import org.koin.core.context.startKoin
 import org.koin.core.module.Module
 import org.koin.dsl.module
 import org.koin.mp.KoinPlatform
 import org.koin.plugin.module.dsl.viewModel
 import kotlin.random.Random
+import kotlin.time.Clock
 
-// Placeholders: T14-T16 replace these with real feature ViewModels.
+// Placeholders: T15-T16 replace these with real feature ViewModels.
 abstract class PlaceholderViewModel(
     val platform: Platform,
 ) : ViewModel() {
     val instanceId = Random.nextLong()
 }
-
-class WalletViewModel(
-    platform: Platform,
-) : PlaceholderViewModel(platform)
 
 class NftDetailViewModel(
     platform: Platform,
@@ -30,8 +33,12 @@ val appModule =
     module {
         single<Platform> { getPlatform() }
         viewModel<SearchViewModel>()
-        viewModel<WalletViewModel>()
         viewModel<NftDetailViewModel>()
+        single<HoldingsCache> { InMemoryHoldingsCache() }
+        single<Clock> { Clock.System }
+        single<CoroutineDispatcher> { Dispatchers.Default }
+        // [vendorModules] binds the source, out of sight of the compile-time check; getAll defers the lookup to runtime
+        single { HoldingsRepository(getAll<HoldingsSource>().single(), get(), get(), get()) }
     }
 
 /** Binds the chosen [Vendor] and the `HoldingsSource` behind it. */

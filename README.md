@@ -30,10 +30,11 @@ I rely on Matt Pocock's skills and some custom skills and Pi extensions that all
 - 23:47 - 01:30: 11 PRs are integrated, with sessions running in parallel.
 - 01:50: Design system is finished.
 - 02:20: First screen is integrated.
+- 03:10: Demo recording status.
 
 ### With more time I would have done:
 
-- Finished the defined tickets.
+- Finished the defined tickets, including the NFT list and the NFT viewer.
 - Analyze and evaluate divergences recorded in PRs to iterate on the correct ones.
 - Refine the architecture.
 - Include additional testing strategies, like mutation, to gather more context automatically and enhance code reliability.

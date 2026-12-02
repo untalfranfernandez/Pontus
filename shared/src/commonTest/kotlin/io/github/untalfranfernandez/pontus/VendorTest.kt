@@ -1,5 +1,7 @@
 package io.github.untalfranfernandez.pontus
 
+import org.koin.core.context.startKoin
+import org.koin.core.context.stopKoin
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
@@ -16,5 +18,15 @@ class VendorTest {
     fun unknownValueFailsNamingIt() {
         val error = assertFailsWith<IllegalArgumentException> { Vendor.parse("fixtur") }
         assertTrue("fixtur" in error.message.orEmpty())
+    }
+
+    @Test
+    fun unknownValueFailsEvenWhenKoinAlreadyRuns() {
+        startKoin { }
+        try {
+            assertFailsWith<IllegalArgumentException> { initKoinOnce("fixtur") }
+        } finally {
+            stopKoin()
+        }
     }
 }

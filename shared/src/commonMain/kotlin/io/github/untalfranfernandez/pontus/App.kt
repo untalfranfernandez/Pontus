@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -30,10 +31,17 @@ fun App(modifier: Modifier = Modifier) {
         Box(modifier) {
             PontusNavHost(rememberNavBackStack(routesSavedStateConfiguration, Search))
             if (koinInject<Vendor>() == Vendor.Fixture) {
-                Text(
-                    "Fixture data",
-                    Modifier.align(Alignment.TopEnd).safeDrawingPadding().padding(8.dp).testTag("fixtureMarker"),
-                )
+                Surface(
+                    Modifier
+                        .align(Alignment.TopEnd)
+                        .safeDrawingPadding()
+                        .padding(8.dp)
+                        .testTag("fixtureMarker"),
+                    color = MaterialTheme.colorScheme.tertiaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
+                ) {
+                    Text("Fixture data", Modifier.padding(horizontal = 8.dp, vertical = 4.dp))
+                }
             }
         }
     }

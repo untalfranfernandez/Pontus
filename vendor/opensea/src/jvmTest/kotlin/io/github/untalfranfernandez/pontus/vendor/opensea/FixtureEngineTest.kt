@@ -87,6 +87,11 @@ class FixtureEngineTest {
             val first = source.nfts(SampleWallets.NftCollector.address, Chains.Ethereum, null)
             val second = source.nfts(SampleWallets.NftCollector.address, Chains.Ethereum, assertNotNull(first.next))
             assertTrue(second.items.isNotEmpty())
+            val cursor = Regex("\"next\": \"([^\"]+)\"").find(recorded("vitalik/nfts-ethereum.json"))!!.groupValues[1]
+            assertEquals(
+                recorded("vitalik/nfts-ethereum-page2.json"),
+                body("$BASE/chain/ethereum/account/$vitalik/nfts?limit=50&next=$cursor"),
+            )
         }
 
     @Test
@@ -113,6 +118,13 @@ class FixtureEngineTest {
         runTest {
             val other = "0x1111111111111111111111111111111111111111"
             assertEquals(HttpStatusCode.NotFound, client.get("$BASE/account/$other/tokens?$TOKEN_QUERY").status)
+            assertEquals(1, logged.size)
+        }
+
+    @Test
+    fun unknownChainSlugOnKnownWalletReturns404() =
+        runTest {
+            assertEquals(HttpStatusCode.NotFound, client.get("$BASE/chain/zora/account/$vitalik/nfts?limit=50").status)
             assertEquals(1, logged.size)
         }
 

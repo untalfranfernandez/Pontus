@@ -7,6 +7,11 @@ plugins {
 
 kotlin {
     explicitApi()
+    android {
+        androidResources {
+            enable = true // packs composeResources (the fixtures) into the APK
+        }
+    }
     sourceSets {
         commonMain.dependencies {
             implementation(project(":core:domain"))

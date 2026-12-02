@@ -57,5 +57,6 @@ fun initKoin(vendor: Vendor = Vendor.Live) {
  * Does nothing when Koin already runs, so the first launch decides the vendor for the process.
  */
 fun initKoinOnce(vendor: String?) {
-    if (KoinPlatform.getKoinOrNull() == null) initKoin(Vendor.parse(vendor))
+    val parsed = Vendor.parse(vendor) // before the guard, so an unknown value always fails fast
+    if (KoinPlatform.getKoinOrNull() == null) initKoin(parsed)
 }

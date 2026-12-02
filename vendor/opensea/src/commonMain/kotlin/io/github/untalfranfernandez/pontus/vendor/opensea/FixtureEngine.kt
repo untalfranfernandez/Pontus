@@ -1,5 +1,6 @@
 package io.github.untalfranfernandez.pontus.vendor.opensea
 
+import io.github.untalfranfernandez.pontus.core.domain.SampleWallets
 import io.ktor.client.engine.HttpClientEngine
 import io.ktor.client.engine.mock.MockEngine
 import io.ktor.client.engine.mock.MockRequestHandleScope
@@ -21,15 +22,15 @@ import pontus.vendor.opensea.generated.resources.Res
 private const val FIXTURES = "files/fixtures"
 private val jsonHeaders = headersOf(HttpHeaders.ContentType, "application/json")
 private val tokensPath = Regex("^/api/v2/account/(0x[0-9a-f]{40})/tokens$")
-private val nftsPath = Regex("^/api/v2/chain/([a-z]+)/account/(0x[0-9a-f]{40})/nfts$")
+private val nftsPath = Regex("^/api/v2/chain/(ethereum|polygon|base|arbitrum|optimism)/account/(0x[0-9a-f]{40})/nfts$")
 private val envelopeName = Regex("-\\d{3}\\.json$")
 
 // Folder per wallet address (lowercase), as in fixtures/README.md.
 private val folderByAddress =
     mapOf(
-        "0x14c8959f87ae2daef4161dbb667e4000244d9ccc" to "small",
-        "0xd8da6bf26964af9d7eed9e03e53415d37aa96045" to "vitalik",
-        "0x869f114c48cc2d7aa5c35d0566dcf90690cc3488" to "empty",
+        SampleWallets.SmallWallet.address.value to "small",
+        SampleWallets.NftCollector.address.value to "vitalik",
+        SampleWallets.EmptyWallet.address.value to "empty",
         FixtureWallets.ChainFailure to "vitalik",
     )
 private const val VITALIK_TOKEN_PAGES = 8

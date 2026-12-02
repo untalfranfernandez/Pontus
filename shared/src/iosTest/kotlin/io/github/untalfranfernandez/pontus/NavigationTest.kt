@@ -24,6 +24,8 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNotEquals
 
+private const val SEARCH_TITLE = "Look up a wallet"
+
 @OptIn(ExperimentalTestApi::class)
 class NavigationTest {
     @BeforeTest
@@ -52,15 +54,26 @@ class NavigationTest {
     fun searchToWalletToNftDetailAndBackTwiceReturnsToSearch() =
         runComposeUiTest {
             setContent { App() }
-            onNodeWithText("Search").assertExists()
-            onNodeWithText("Open Wallet").performClick()
+            onNodeWithText(SEARCH_TITLE).assertExists()
+            onNodeWithText("Small wallet").performClick()
             onNodeWithText("Open NFT").performClick()
             onNodeWithText("NFT ethereum/0x0/1").assertExists()
             onNodeWithText("Back").performClick()
             onNodeWithText("Open NFT").assertExists()
             onNodeWithText("Back").performClick()
-            onNodeWithText("Search").assertExists()
+            onNodeWithText(SEARCH_TITLE).assertExists()
         }
+
+    @Test
+    fun pushingTheWalletAlreadyOnTopIsIgnoredButAnotherVisitAfterBackWorks() {
+        val backStack = NavBackStack<NavKey>(Search)
+        backStack.pushUnlessOnTop(Wallet("0xaaa"))
+        backStack.pushUnlessOnTop(Wallet("0xaaa"))
+        assertEquals(listOf<NavKey>(Search, Wallet("0xaaa")), backStack.toList())
+        backStack.popUnlessRoot()
+        backStack.pushUnlessOnTop(Wallet("0xaaa"))
+        assertEquals(listOf<NavKey>(Search, Wallet("0xaaa")), backStack.toList())
+    }
 
     @Test
     fun backOnRootKeepsSearch() =
@@ -71,7 +84,7 @@ class NavigationTest {
                 PontusNavHost(backStack)
             }
             runOnIdle { backStack.popUnlessRoot() }
-            onNodeWithText("Search").assertExists()
+            onNodeWithText(SEARCH_TITLE).assertExists()
             runOnIdle { assertEquals(listOf<NavKey>(Search), backStack.toList()) }
         }
 
@@ -97,11 +110,11 @@ class NavigationTest {
                     PontusNavHost(backStack)
                 }
             }
-            onNodeWithText("Open Wallet").performClick()
+            onNodeWithText("Small wallet").performClick()
             onNodeWithText("Open NFT").assertExists()
             runOnIdle { input.backCompleted() }
             waitForIdle()
-            onNodeWithText("Open Wallet").assertExists()
+            onNodeWithText(SEARCH_TITLE).assertExists()
             runOnIdle { assertEquals(listOf<NavKey>(Search), backStack.toList()) }
         }
 

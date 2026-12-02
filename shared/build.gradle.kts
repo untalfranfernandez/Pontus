@@ -35,6 +35,7 @@ kotlin {
             implementation(libs.androidx.lifecycle.viewmodelNavigation3)
             implementation(libs.navigation3.ui)
             implementation(project(":vendor:opensea"))
+            implementation(project(":feature:search"))
             implementation(libs.koin.core)
             implementation(libs.koin.composeViewmodel)
         }

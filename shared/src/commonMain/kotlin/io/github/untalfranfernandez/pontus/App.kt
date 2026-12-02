@@ -22,6 +22,8 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
+import io.github.untalfranfernandez.pontus.feature.search.SearchScreen
+import io.github.untalfranfernandez.pontus.feature.search.SearchViewModel
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 
@@ -52,6 +54,11 @@ fun NavBackStack<NavKey>.popUnlessRoot() {
     if (size > 1) removeLastOrNull()
 }
 
+/** Ignores a repeated push of the route already on top (double tap); going back and visiting again still works. */
+fun NavBackStack<NavKey>.pushUnlessOnTop(route: NavKey) {
+    if (lastOrNull() != route) add(route)
+}
+
 @Composable
 fun PontusNavHost(backStack: NavBackStack<NavKey>) {
     NavDisplay(
@@ -66,9 +73,7 @@ fun PontusNavHost(backStack: NavBackStack<NavKey>) {
             entryProvider {
                 entry<Search> {
                     val viewModel = koinViewModel<SearchViewModel>()
-                    PlaceholderScreen("Search", viewModel, "Open Wallet", null) {
-                        backStack.add(Wallet("0x0000000000000000000000000000000000000000"))
-                    }
+                    SearchScreen(onNavigate = { backStack.pushUnlessOnTop(Wallet(it)) }, viewModel = viewModel)
                 }
                 entry<Wallet> { route ->
                     val viewModel = koinViewModel<WalletViewModel>()

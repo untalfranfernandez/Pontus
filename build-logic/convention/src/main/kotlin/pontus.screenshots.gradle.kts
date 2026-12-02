@@ -51,3 +51,10 @@ tasks.withType<KotlinNativeSimulatorTest>().configureEach {
     roborazziProperties(name).forEach { (key, value) -> environment("SIMCTL_CHILD_$key", value) }
     outputs.upToDateWhen { false }
 }
+
+// `./gradlew screenshotTests` selects this task in every module that applies the plugin, so Makefile needs no module list.
+tasks.register("screenshotTests") {
+    group = "verification"
+    description = "Runs the screenshot tests of this module on Android and iOS."
+    dependsOn("testAndroidHostTest", "iosSimulatorArm64Test")
+}

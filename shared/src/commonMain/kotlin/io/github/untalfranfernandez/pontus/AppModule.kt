@@ -1,6 +1,7 @@
 package io.github.untalfranfernandez.pontus
 
 import androidx.lifecycle.ViewModel
+import io.github.untalfranfernandez.pontus.feature.search.SearchViewModel
 import io.github.untalfranfernandez.pontus.vendor.opensea.openSeaFixtureModule
 import io.github.untalfranfernandez.pontus.vendor.opensea.openSeaModule
 import org.koin.core.context.startKoin
@@ -10,16 +11,12 @@ import org.koin.mp.KoinPlatform
 import org.koin.plugin.module.dsl.viewModel
 import kotlin.random.Random
 
-// Placeholders: T13-T16 replace these with real feature ViewModels.
+// Placeholders: T14-T16 replace these with real feature ViewModels.
 abstract class PlaceholderViewModel(
     val platform: Platform,
 ) : ViewModel() {
     val instanceId = Random.nextLong()
 }
-
-class SearchViewModel(
-    platform: Platform,
-) : PlaceholderViewModel(platform)
 
 class WalletViewModel(
     platform: Platform,

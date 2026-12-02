@@ -22,8 +22,8 @@ lint:
 	swiftlint lint --strict iosApp
 	$(GRADLE) --continue detekt lint
 
-# shortcut: module list is hard-coded, register a screenshots task in the plugin when a second module applies it
-SCREENSHOT_TASKS := :core:designsystem:testAndroidHostTest :core:designsystem:iosSimulatorArm64Test
+# Registered by the pontus.screenshots plugin in every module that applies it.
+SCREENSHOT_TASKS := screenshotTests
 
 # Writes the goldens on this Mac (arm64) for Android and iOS.
 screenshots-record:

@@ -80,7 +80,7 @@ A request no fixture covers returns a logged 404.
 |---|---|
 | `tokens-invalid-address-400.json` | HTTP 400 for a malformed address, `{"errors":["Unrecognized address 0x123"]}` |
 | `tokens-429.json` | HTTP 429 with `Retry-After: 30` and the rate-limit headers |
-| `nfts-polygon-500.json` | HTTP 500 on one chain only (replaces `nfts-polygon.json` for vitalik; every other chain still succeeds) |
+| `nfts-polygon-500.json` | HTTP 500 on one chain only (served for `FixtureWallets.ChainFailure` polygon NFTs; that wallet gets vitalik's files on every other chain) |
 | `tokens-malformed.json` | truncated JSON body that cannot parse (name contains `malformed`) |
 | `tokens-unknown-chain.json` | token row with a chain slug the app does not support (`zora`) |
 | `tokens-huge-quantity.json` | balance far beyond 2^64, kept as the strings OpenSea really returns |

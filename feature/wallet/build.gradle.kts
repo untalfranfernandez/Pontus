@@ -26,5 +26,5 @@ kotlin {
     }
 }
 
-// Fixture UI tests leave Robolectric state that blanks the golden captures that follow in the same JVM
+// Without this, golden captures go blank when fixture tests share the JVM (3 of 6 runs failed); cause unknown
 tasks.withType<Test>().configureEach { forkEvery = 1 }

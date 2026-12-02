@@ -3,11 +3,8 @@ package io.github.untalfranfernandez.pontus.feature.wallet
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.ClipboardManager
 import androidx.compose.ui.platform.LocalClipboardManager
-import androidx.compose.ui.semantics.SemanticsProperties
-import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.ComposeUiTest
 import androidx.compose.ui.test.ExperimentalTestApi
-import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -48,12 +45,6 @@ private const val WAIT_MILLIS = 20_000L
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(qualifiers = "w400dp-h900dp")
 class WalletFixtureAndroidTest {
-    private val twoHundredOrMoreTokens =
-        SemanticsMatcher("shows 200+ tokens") { node ->
-            val texts = node.config.getOrNull(SemanticsProperties.Text).orEmpty()
-            texts.any { Regex("^[2-9]\\d\\d tokens").containsMatchIn(it.text) }
-        }
-
     private class FakeClipboard : ClipboardManager {
         var copied: AnnotatedString? = null
 
@@ -107,8 +98,7 @@ class WalletFixtureAndroidTest {
             showWallet(SampleWallets.NftCollector.address.value)
             waitUntilExactlyOneExists(hasText("100 tokens", substring = true), WAIT_MILLIS)
             onNode(hasScrollAction()).performScrollToIndex(99)
-            // instant fixture pages can race a second load-more in, so accept 200 or more
-            waitUntilExactlyOneExists(twoHundredOrMoreTokens, WAIT_MILLIS)
+            waitUntilExactlyOneExists(hasText("200 tokens", substring = true), WAIT_MILLIS)
         }
 
     @Test

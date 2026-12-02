@@ -334,4 +334,34 @@ class WalletViewModelTest {
             assertEquals(false, vm.state.value.refreshing)
             assertIs<TokensUi.Loaded>(vm.tokens())
         }
+
+    @Test
+    fun refreshWithAnInstantSourceEndsNotRefreshing() =
+        runTestWithMain {
+            val vm = viewModel(FakeSource(tokensPage = { Page(listOf(token("A")), null) }))
+            advanceUntilIdle()
+            vm.refresh()
+            advanceUntilIdle()
+            assertEquals(false, vm.state.value.refreshing)
+        }
+
+    @Test
+    fun onItemShownWhileLoadingMoreDoesNotLoadAnotherPage() =
+        runTestWithMain {
+            val gate = CompletableDeferred<Unit>()
+            val source =
+                FakeSource(tokensPage = { c ->
+                    if (c != null) gate.await()
+                    Page(List(PAGE) { token("T$it") }, PageCursor("after-${c?.value}"))
+                })
+            val vm = viewModel(source)
+            advanceUntilIdle()
+            vm.onItemShown(PAGE - 1)
+            advanceUntilIdle()
+            gate.complete(Unit)
+            // what the re-fired scroll effect does while the view model's copy is still stale
+            vm.onItemShown(PAGE - 1)
+            advanceUntilIdle()
+            assertEquals(2, source.tokensCalls.size)
+        }
 }

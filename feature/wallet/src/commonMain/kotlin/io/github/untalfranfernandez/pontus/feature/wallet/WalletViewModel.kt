@@ -15,7 +15,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
@@ -87,7 +86,7 @@ internal class WalletViewModel(
     fun onItemShown(index: Int) {
         val tokens = state.value.tokens
         // an error footer owns the retry: scrolling must not retry behind its back
-        if (tokens !is TokensUi.Loaded || tokens.loadMoreError != null) return
+        if (tokens !is TokensUi.Loaded || tokens.loadMoreError != null || tokens.loadingMore) return
         if (index >= tokens.items.size - LOAD_MORE_THRESHOLD) {
             repository.loadMoreTokens(address)
         }
@@ -95,11 +94,8 @@ internal class WalletViewModel(
 
     fun refresh() {
         refreshRequested.value = true
-        repository.refresh(address)
         viewModelScope.launch {
-            // the refresh runs on the repository's dispatcher: wait for it to start, then to settle
-            repository.holdings(address).first { it.isBusy() }
-            repository.holdings(address).first { !it.isBusy() }
+            repository.refresh(address).join()
             refreshRequested.value = false
         }
     }
@@ -167,8 +163,3 @@ private fun FiatValue.display(): String {
     val cents = amount.substringAfter('.', "").take(FIAT_DECIMALS).padEnd(FIAT_DECIMALS, '0')
     return "$${amount.substringBefore('.')}.$cents"
 }
-
-private fun HoldingsState.isBusy(): Boolean =
-    (listOf(tokens) + nfts.values).any {
-        it is SectionState.Loading || (it as? SectionState.Loaded<*>)?.refreshing == true
-    }

@@ -1,6 +1,5 @@
 package io.github.untalfranfernandez.pontus.feature.search
 
-import androidx.compose.ui.unit.dp
 import io.github.untalfranfernandez.pontus.core.domain.InvalidAddressReason
 
 // shortcut: user-facing strings are Kotlin constants, move to Compose resources when the app is localised.
@@ -9,7 +8,6 @@ internal const val SEARCH_PLACEHOLDER = "Wallet address (0x…)"
 internal const val CLEAR_DESCRIPTION = "Clear address"
 internal const val SUBMIT_LABEL = "View holdings"
 internal const val SAMPLE_WALLETS_TITLE = "Sample wallets"
-internal val MIN_ROW_HEIGHT = 48.dp
 
 internal fun errorMessage(reason: InvalidAddressReason): String =
     when (reason) {

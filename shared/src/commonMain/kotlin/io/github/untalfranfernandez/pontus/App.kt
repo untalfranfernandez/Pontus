@@ -22,6 +22,7 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
+import io.github.untalfranfernandez.pontus.core.designsystem.PontusTheme
 import io.github.untalfranfernandez.pontus.feature.search.SearchScreen
 import io.github.untalfranfernandez.pontus.feature.search.SearchViewModel
 import org.koin.compose.koinInject
@@ -29,7 +30,7 @@ import org.koin.compose.viewmodel.koinViewModel
 
 @Composable
 fun App(modifier: Modifier = Modifier) {
-    MaterialTheme {
+    PontusTheme {
         Box(modifier) {
             PontusNavHost(rememberNavBackStack(routesSavedStateConfiguration, Search))
             if (koinInject<Vendor>() == Vendor.Fixture) {

@@ -24,7 +24,7 @@ data class SearchUiState(
 )
 
 class SearchViewModel : ViewModel() {
-    private val state = MutableStateFlow(stateFor(""))
+    private val state = MutableStateFlow(searchUiState(""))
     val uiState: StateFlow<SearchUiState> = state.asStateFlow()
 
     private val navigationEvents = Channel<String>(Channel.BUFFERED)
@@ -32,25 +32,31 @@ class SearchViewModel : ViewModel() {
     /** One-shot: the lowercase address of the Wallet to open. */
     val navigation: Flow<String> = navigationEvents.receiveAsFlow()
 
-    fun onInputChange(input: String) = state.update { stateFor(input) }
+    fun onInputChange(input: String) = state.update { searchUiState(input) }
 
     fun onSubmit() {
         val parsed = WalletAddress.parse(state.value.input)
-        if (parsed is WalletAddressParseResult.Valid) navigationEvents.trySend((parsed.address as EvmAddress).value)
+        if (parsed is WalletAddressParseResult.Valid) {
+            navigationEvents.trySend(
+                when (val a = parsed.address) {
+                    is EvmAddress -> a.value
+                },
+            )
+        }
     }
 
     fun onSampleWalletClick(wallet: SampleWallet) {
         navigationEvents.trySend(wallet.address.value)
     }
+}
 
-    private fun stateFor(input: String): SearchUiState {
-        val parsed = WalletAddress.parse(input)
-        val reason = (parsed as? WalletAddressParseResult.Invalid)?.reason
-        return SearchUiState(
-            input = input,
-            error = reason.takeIf { it != InvalidAddressReason.Empty },
-            canSubmit = parsed is WalletAddressParseResult.Valid,
-            sampleWallets = SampleWallets.all,
-        )
-    }
+internal fun searchUiState(input: String): SearchUiState {
+    val parsed = WalletAddress.parse(input)
+    val reason = (parsed as? WalletAddressParseResult.Invalid)?.reason
+    return SearchUiState(
+        input = input,
+        error = reason.takeIf { it != InvalidAddressReason.Empty },
+        canSubmit = parsed is WalletAddressParseResult.Valid,
+        sampleWallets = SampleWallets.all,
+    )
 }

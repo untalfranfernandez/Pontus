@@ -134,9 +134,12 @@ internal fun HoldingsError.userMessage(): String =
         is HoldingsError.Unexpected -> "Something went wrong"
     }
 
-private fun Token.toItem() = TokenItem(name, "${amount.toCompactString()} $symbol", fiatValue?.display(), imageUrl, chain.id)
+private fun Token.toItem(): TokenItem {
+    val shownAmount = "${amount.toCompactString()} $symbol"
+    return TokenItem(name, shownAmount, fiatValue?.display(), imageUrl, chain.id)
+}
 
-// shortcut: truncates to cents and knows only the dollar sign, add a currency formatter when fiat totals land
+// shortcut: cents only and just the dollar sign, add a currency formatter with fiat totals
 private fun FiatValue.display(): String {
     if (currency != "USD") return "$amount $currency"
     val cents = amount.substringAfter('.', "").take(FIAT_DECIMALS).padEnd(FIAT_DECIMALS, '0')

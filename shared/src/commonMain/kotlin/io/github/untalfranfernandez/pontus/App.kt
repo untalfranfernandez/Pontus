@@ -22,6 +22,9 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
+import io.github.untalfranfernandez.pontus.core.data.HoldingsRepository
+import io.github.untalfranfernandez.pontus.core.designsystem.PontusTheme
+import io.github.untalfranfernandez.pontus.feature.wallet.WalletRoute
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 
@@ -71,10 +74,7 @@ fun PontusNavHost(backStack: NavBackStack<NavKey>) {
                     }
                 }
                 entry<Wallet> { route ->
-                    val viewModel = koinViewModel<WalletViewModel>()
-                    PlaceholderScreen("Wallet ${route.address}", viewModel, "Open NFT", backStack::popUnlessRoot) {
-                        backStack.add(NftDetail("ethereum", "0x0", "1"))
-                    }
+                    PontusTheme { WalletRoute(route.address, koinInject<HoldingsRepository>()) }
                 }
                 entry<NftDetail> { route ->
                     val viewModel = koinViewModel<NftDetailViewModel>()

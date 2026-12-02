@@ -22,8 +22,9 @@ lint:
 	swiftlint lint --strict iosApp
 	$(GRADLE) --continue detekt lint
 
-# shortcut: module list is hard-coded, register a screenshots task in the plugin when a second module applies it
-SCREENSHOT_TASKS := :core:designsystem:testAndroidHostTest :core:designsystem:iosSimulatorArm64Test
+# shortcut: module list is hard-coded, register a screenshots task in the plugin when a third module applies it
+SCREENSHOT_TASKS := :core:designsystem:testAndroidHostTest :core:designsystem:iosSimulatorArm64Test \
+	:feature:wallet:testAndroidHostTest :feature:wallet:iosSimulatorArm64Test
 
 # Writes the goldens on this Mac (arm64) for Android and iOS.
 screenshots-record:

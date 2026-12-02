@@ -26,7 +26,11 @@ fun AddressText(
     onCopy: (() -> Unit)?,
     modifier: Modifier = Modifier,
 ) {
-    Row(modifier, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(PontusSpacing.xs)) {
+    Row(
+        modifier,
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(PontusSpacing.xs),
+    ) {
         Text(
             shortAddress(address),
             style = MaterialTheme.typography.bodyMedium.copy(fontFamily = pontusMonoFontFamily()),

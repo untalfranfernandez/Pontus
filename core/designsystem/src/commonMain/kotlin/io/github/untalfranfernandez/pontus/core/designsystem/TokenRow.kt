@@ -22,14 +22,19 @@ import androidx.compose.ui.unit.dp
 private val IconSize = 40.dp
 private val BadgeOffset = 2.dp
 
+/** Where a token icon comes from: a null [imageUrl] draws the placeholder. */
+class AssetImage(
+    val imageUrl: String?,
+    val chainId: String,
+)
+
 /** No change-% slot: the domain Token carries none (D6). [fiat] null drops the value, it is not replaced by a dash. */
 @Composable
 fun TokenRow(
     name: String,
     amount: String,
     fiat: String?,
-    imageUrl: String?,
-    chainId: String,
+    image: AssetImage,
     modifier: Modifier = Modifier,
 ) {
     val large = isLargeFont()
@@ -42,8 +47,8 @@ fun TokenRow(
         horizontalArrangement = Arrangement.spacedBy(PontusSpacing.m),
     ) {
         Box(Modifier.size(IconSize)) {
-            PontusImage(imageUrl, Modifier.fillMaxSize().clip(CircleShape))
-            ChainBadge(chainId, null, Modifier.align(Alignment.BottomEnd).offset(BadgeOffset, BadgeOffset))
+            PontusImage(image.imageUrl, Modifier.fillMaxSize().clip(CircleShape))
+            ChainBadge(image.chainId, null, Modifier.align(Alignment.BottomEnd).offset(BadgeOffset, BadgeOffset))
         }
         val fiatText: @Composable () -> Unit = {
             if (fiat != null) {
@@ -51,7 +56,12 @@ fun TokenRow(
             }
         }
         Column(Modifier.weight(1f)) {
-            Text(name, style = MaterialTheme.typography.titleSmall, maxLines = maxLines, overflow = TextOverflow.Ellipsis)
+            Text(
+                name,
+                style = MaterialTheme.typography.titleSmall,
+                maxLines = maxLines,
+                overflow = TextOverflow.Ellipsis,
+            )
             Text(
                 amount,
                 style = MaterialTheme.typography.bodySmall.copy(fontFamily = mono),

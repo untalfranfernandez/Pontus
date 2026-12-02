@@ -22,7 +22,7 @@ import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
 private val MinTouchHeight = 48.dp
-private const val DOUBLE_FONT_SCALE = 2f
+const val DOUBLE_FONT_SCALE = 2f
 private const val NAME_LENGTH = 40
 
 private val isButton = SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Button)

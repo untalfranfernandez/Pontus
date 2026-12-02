@@ -23,6 +23,7 @@ private const val HUES = 360u
 private const val HUE_SHIFT = GRID * HALF
 private const val SATURATION = 0.55f
 private const val VALUE = 0.85f
+private const val HALF_CELL = 0.5f
 private val DefaultSize = 40.dp
 
 /** 5x5 mirrored grid, [cells] row-major, plus a [hue] in 0..359. */
@@ -57,7 +58,7 @@ fun Identicon(
         val cell = this.size.width / (GRID + 1)
         pattern.cells.forEachIndexed { index, filled ->
             if (filled) {
-                val topLeft = Offset(cell * (index % GRID + 0.5f), cell * (index / GRID + 0.5f))
+                val topLeft = Offset(cell * (index % GRID + HALF_CELL), cell * (index / GRID + HALF_CELL))
                 drawRect(color, topLeft, Size(cell, cell))
             }
         }

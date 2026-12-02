@@ -16,9 +16,11 @@ fun ErrorState(
     modifier: Modifier = Modifier,
 ) {
     StateLayout(
-        Res.drawable.ic_error,
-        MaterialTheme.colorScheme.errorContainer,
-        MaterialTheme.colorScheme.onErrorContainer,
+        StateTile(
+            Res.drawable.ic_error,
+            MaterialTheme.colorScheme.errorContainer,
+            MaterialTheme.colorScheme.onErrorContainer,
+        ),
         title,
         message,
         modifier,

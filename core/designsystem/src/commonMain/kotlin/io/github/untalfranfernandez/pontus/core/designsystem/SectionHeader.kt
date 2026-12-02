@@ -16,7 +16,10 @@ fun SectionHeader(
 ) {
     Text(
         title,
-        modifier.fillMaxWidth().padding(horizontal = PontusSpacing.l, vertical = PontusSpacing.m).semantics { heading() },
+        modifier
+            .fillMaxWidth()
+            .padding(horizontal = PontusSpacing.l, vertical = PontusSpacing.m)
+            .semantics { heading() },
         style = MaterialTheme.typography.titleMedium,
     )
 }

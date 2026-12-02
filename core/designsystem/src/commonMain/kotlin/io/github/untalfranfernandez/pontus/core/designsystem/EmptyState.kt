@@ -38,9 +38,11 @@ fun EmptyState(
     onAction: (() -> Unit)? = null,
 ) {
     StateLayout(
-        Res.drawable.ic_empty,
-        MaterialTheme.colorScheme.surfaceContainerHighest,
-        MaterialTheme.colorScheme.onSurface,
+        StateTile(
+            Res.drawable.ic_empty,
+            MaterialTheme.colorScheme.surfaceContainerHighest,
+            MaterialTheme.colorScheme.onSurface,
+        ),
         title,
         message,
         modifier,
@@ -49,12 +51,17 @@ fun EmptyState(
     }
 }
 
+/** Icon tile appearance of an [EmptyState] or [ErrorState]. */
+internal class StateTile(
+    val icon: DrawableResource,
+    val tileColor: Color,
+    val iconColor: Color,
+)
+
 /** Shared by [EmptyState] and [ErrorState]. */
 @Composable
 internal fun StateLayout(
-    icon: DrawableResource,
-    tileColor: Color,
-    iconColor: Color,
+    tile: StateTile,
     title: String,
     message: String,
     modifier: Modifier = Modifier,
@@ -65,8 +72,11 @@ internal fun StateLayout(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(PontusSpacing.m),
     ) {
-        Box(Modifier.size(TileSize).background(tileColor, RoundedCornerShape(TileRadius)), contentAlignment = Alignment.Center) {
-            Icon(painterResource(icon), null, Modifier.size(TileIconSize), iconColor)
+        Box(
+            Modifier.size(TileSize).background(tile.tileColor, RoundedCornerShape(TileRadius)),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(painterResource(tile.icon), null, Modifier.size(TileIconSize), tile.iconColor)
         }
         Text(title, style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center)
         Text(

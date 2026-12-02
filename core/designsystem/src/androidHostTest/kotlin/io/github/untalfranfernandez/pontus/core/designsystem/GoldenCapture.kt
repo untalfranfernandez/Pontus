@@ -26,3 +26,8 @@ fun captureGoldens(name: String) {
     captureGolden(name, darkTheme = false) { GoldenScene(name) }
     captureGolden(name, darkTheme = true) { GoldenScene(name) }
 }
+
+/** Criterion 4 golden: light theme at 200% font scale. */
+fun captureDoubleFontScaleGolden(name: String) {
+    captureGolden(name, darkTheme = false, fontScale = DOUBLE_FONT_SCALE) { GoldenScene(name) }
+}

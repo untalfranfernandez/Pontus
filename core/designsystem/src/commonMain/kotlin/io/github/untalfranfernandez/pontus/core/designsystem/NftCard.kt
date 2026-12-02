@@ -44,7 +44,12 @@ fun NftCard(
                 ChainBadge(chainId, null, Modifier.align(Alignment.TopStart).padding(PontusSpacing.s))
             }
             Column(Modifier.padding(PontusSpacing.m)) {
-                Text(name, style = MaterialTheme.typography.titleSmall, maxLines = maxLines, overflow = TextOverflow.Ellipsis)
+                Text(
+                    name,
+                    style = MaterialTheme.typography.titleSmall,
+                    maxLines = maxLines,
+                    overflow = TextOverflow.Ellipsis,
+                )
                 Text(
                     collection,
                     style = MaterialTheme.typography.bodySmall,

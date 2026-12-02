@@ -55,7 +55,12 @@ fun SearchField(
                     .padding(start = PontusSpacing.m),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Icon(painterResource(Res.drawable.ic_search), null, Modifier.size(LeadingIconSize), colors.onSurfaceVariant)
+                Icon(
+                    painterResource(Res.drawable.ic_search),
+                    null,
+                    Modifier.size(LeadingIconSize),
+                    colors.onSurfaceVariant,
+                )
                 Spacer(Modifier.width(PontusSpacing.s))
                 Box(Modifier.weight(1f)) {
                     if (value.isEmpty()) {

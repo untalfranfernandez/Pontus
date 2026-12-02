@@ -35,7 +35,10 @@ private fun chainLogo(chainId: String): DrawableResource =
         else -> Res.drawable.chain_fallback
     }
 
-/** Round chain logo with a background-coloured ring. Size it through [modifier]; null [contentDescription] is decorative. */
+/**
+ * Round chain logo with a background-coloured ring. Size it through [modifier];
+ * a null [contentDescription] is decorative.
+ */
 @Composable
 fun ChainBadge(
     chainId: String,

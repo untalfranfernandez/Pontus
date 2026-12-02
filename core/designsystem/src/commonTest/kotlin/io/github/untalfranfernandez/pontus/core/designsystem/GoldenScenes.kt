@@ -36,27 +36,64 @@ fun GoldenScene(
 ) {
     Box(modifier) {
         when (name) {
-            "type" -> TypeScene()
-            "icons" -> IconsScene()
-            "chain_badge" -> ChainBadgeScene()
-            "search_field_empty" -> SearchField("", {}, "Search OpenSea", "Clear", Modifier.padding(Pad))
-            "search_field_filled" -> SearchField("vitalik.eth", {}, "Search OpenSea", "Clear", Modifier.padding(Pad))
-            "underline_tabs" -> UnderlineTabs(listOf("Tokens", "NFTs", "Activity"), 0, {})
-            "token_row" -> TokenRow("Ether", "0.0047 ETH", "$14.55", null, "ethereum")
-            "token_row_no_fiat" -> TokenRow("Mystery token", "1200 MYS", null, null, "unknown-chain")
-            "token_row_font2x" -> TokenRow(LONG_NAME, LONG_AMOUNT, LONG_FIAT, null, "polygon")
-            "nft_card" -> Box(Modifier.padding(Pad).width(CardWidth)) { NftCard("Renga #6771", "Renga", null, "base") }
-            "nft_card_font2x" -> Box(Modifier.padding(Pad).width(CardWidth)) { NftCard(LONG_NAME, "Renga", null, "optimism") }
-            "identicon" -> IdenticonScene()
-            "address_text" -> AddressText(SAMPLE_ADDRESS, "Copy address", {}, Modifier.padding(Pad))
-            "skeleton_row" -> SkeletonRow()
-            "skeleton_card" -> Box(Modifier.padding(Pad).width(CardWidth)) { SkeletonCard() }
-            "empty_state" -> EmptyState("No results found", "Try another address.", Modifier, "Clear search", {})
-            "error_state" -> ErrorState("Something went wrong", "We could not load this wallet.", "Retry", {})
-            "section_header" -> SectionHeader("Tokens")
-            "buttons" -> ButtonsScene()
-            else -> error("unknown golden scene $name")
+            "type", "icons", "chain_badge", "buttons", "identicon" -> FoundationScene(name)
+            "search_field_empty", "search_field_filled", "underline_tabs", "address_text" -> InputScene(name)
+            "token_row", "token_row_no_fiat", "token_row_font2x", "skeleton_row" -> RowScene(name)
+            "nft_card", "nft_card_font2x", "skeleton_card" -> CardScene(name)
+            else -> StateScene(name)
         }
+    }
+}
+
+@Composable
+private fun FoundationScene(name: String) {
+    when (name) {
+        "type" -> TypeScene()
+        "icons" -> IconsScene()
+        "chain_badge" -> ChainBadgeScene()
+        "buttons" -> ButtonsScene()
+        else -> IdenticonScene()
+    }
+}
+
+@Composable
+private fun InputScene(name: String) {
+    when (name) {
+        "search_field_empty" -> SearchField("", {}, "Search OpenSea", "Clear", Modifier.padding(Pad))
+        "search_field_filled" -> SearchField("vitalik.eth", {}, "Search OpenSea", "Clear", Modifier.padding(Pad))
+        "underline_tabs" -> UnderlineTabs(listOf("Tokens", "NFTs", "Activity"), 0, {})
+        else -> AddressText(SAMPLE_ADDRESS, "Copy address", {}, Modifier.padding(Pad))
+    }
+}
+
+@Composable
+private fun RowScene(name: String) {
+    when (name) {
+        "token_row" -> TokenRow("Ether", "0.0047 ETH", "\$14.55", AssetImage(null, "ethereum"))
+        "token_row_no_fiat" -> TokenRow("Mystery token", "1200 MYS", null, AssetImage(null, "unknown-chain"))
+        "token_row_font2x" -> TokenRow(LONG_NAME, LONG_AMOUNT, LONG_FIAT, AssetImage(null, "polygon"))
+        else -> SkeletonRow()
+    }
+}
+
+@Composable
+private fun CardScene(name: String) {
+    Box(Modifier.padding(Pad).width(CardWidth)) {
+        when (name) {
+            "nft_card" -> NftCard("Renga #6771", "Renga", null, "base")
+            "nft_card_font2x" -> NftCard(LONG_NAME, "Renga", null, "optimism")
+            else -> SkeletonCard()
+        }
+    }
+}
+
+@Composable
+private fun StateScene(name: String) {
+    when (name) {
+        "empty_state" -> EmptyState("No results found", "Try another address.", Modifier, "Clear search", {})
+        "error_state" -> ErrorState("Something went wrong", "We could not load this wallet.", "Retry", {})
+        "section_header" -> SectionHeader("Tokens")
+        else -> error("unknown golden scene \$name")
     }
 }
 
@@ -80,8 +117,13 @@ private fun TypeScene() {
 @Composable
 private fun IconsScene() {
     Row(Modifier.padding(Pad), horizontalArrangement = Arrangement.spacedBy(PontusSpacing.l)) {
-        listOf(Res.drawable.ic_search, Res.drawable.ic_clear, Res.drawable.ic_copy, Res.drawable.ic_error, Res.drawable.ic_empty)
-            .forEach { Icon(painterResource(it), null, Modifier.size(32.dp), MaterialTheme.colorScheme.onSurface) }
+        listOf(
+            Res.drawable.ic_search,
+            Res.drawable.ic_clear,
+            Res.drawable.ic_copy,
+            Res.drawable.ic_error,
+            Res.drawable.ic_empty,
+        ).forEach { Icon(painterResource(it), null, Modifier.size(32.dp), MaterialTheme.colorScheme.onSurface) }
     }
 }
 

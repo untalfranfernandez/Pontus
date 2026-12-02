@@ -24,7 +24,7 @@ private val IconSize = 40.dp
 private val BadgeOffset = 2.dp
 
 /** No change-% slot: the domain Token carries none (D6). [fiat] null drops the value, it is not replaced by a dash. */
-@Suppress("LongParameterList") // flat like NftCard: a wrapper class for the icon would defeat Compose skipping
+@Suppress("LongParameterList") // flat like NftCard
 @Composable
 fun TokenRow(
     name: String,

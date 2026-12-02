@@ -1,5 +1,6 @@
 package io.github.untalfranfernandez.pontus.core.designsystem
 
+import androidx.compose.foundation.layout.width
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.semantics.Role
@@ -24,6 +25,7 @@ import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
 private val MinTouchHeight = 48.dp
+private val NarrowTabsWidth = 80.dp
 const val DOUBLE_FONT_SCALE = 2f
 private const val NAME_LENGTH = 40
 private const val LONG_FONT_SCALE = 1.3f
@@ -51,6 +53,21 @@ fun ComposeUiTest.assertTabSemantics() {
     val isTab = SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Tab)
     onNodeWithText("Tokens").assert(isTab).assertIsNotSelected()
     onNodeWithText("NFTs").assert(isTab).assertIsSelected()
+}
+
+/** Criterion 6: a tab squeezed below its label width clips on one line instead of wrapping. */
+@OptIn(ExperimentalTestApi::class)
+fun ComposeUiTest.assertTabLabelDoesNotWrap() {
+    setContent {
+        PontusTheme(darkTheme = false) {
+            UnderlineTabs(listOf("Long tab label", "Another label"), 0, {}, Modifier.width(NarrowTabsWidth))
+        }
+    }
+    val layouts = textLayouts()
+    assertEquals(2, layouts.size)
+    layouts.forEach { (layout, _) ->
+        assertEquals(1, layout.lineCount, "'${layout.layoutInput.text.text}' wrapped")
+    }
 }
 
 /** Criterion 6: Retry is a clickable button labelled by its text. */

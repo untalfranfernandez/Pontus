@@ -57,6 +57,8 @@ fun UnderlineTabs(
                         color = if (selected) colors.onSurface else colors.onSurfaceVariant,
                         style = MaterialTheme.typography.labelLarge,
                         fontWeight = if (selected) FontWeight.SemiBold else null,
+                        maxLines = 1,
+                        softWrap = false,
                     )
                 }
             }

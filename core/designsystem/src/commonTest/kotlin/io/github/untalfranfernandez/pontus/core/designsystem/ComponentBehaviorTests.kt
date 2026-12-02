@@ -13,6 +13,9 @@ abstract class ComponentBehaviorTests {
     fun tabsExposeRoleAndSelectedState() = runComposeUiTest { assertTabSemantics() }
 
     @Test
+    fun tabLabelDoesNotWrap() = runComposeUiTest { assertTabLabelDoesNotWrap() }
+
+    @Test
     fun retryIsAButtonWithItsLabel() = runComposeUiTest { assertRetrySemantics() }
 
     @Test
